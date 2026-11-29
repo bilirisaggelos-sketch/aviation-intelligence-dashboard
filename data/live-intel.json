@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:02:11.954886+00:00",
+  "generated_at": "2026-11-29T19:19:04.247338+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -97,6 +97,25 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3779\r\nIssue Time: 2026 Nov 29 1338 UTC\r\n\r\nALERT: Electron 2MeV Integral Flux exceeded 1,000pfu \nThreshold Reached: 2026 Nov 29 1320 UTC\nStation: GOES-19\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-11-29 13:38:38.850",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTK05\r",
       "text": "Space Weather Message Code: ALTK05\r\nSerial Number: 2064\r\nIssue Time: 2026 Nov 28 2103 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Nov 28 2059 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
       "source": "NOAA Space Weather",
@@ -173,33 +192,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5458\r\nIssue Time: 2026 Nov 28 0057 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Nov 28 0056 UTC\nValid To: 2026 Nov 28 2359 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-11-28 00:57:12.993",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Israeli leadership rivals hold talks to break election deadlock",
-      "text": "Israeli leadership rivals hold talks to break election deadlock\nCaretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "text": "Israeli leadership rivals discuss differences but no more talks planned, reports say\nCaretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "source": "BBC",
       "source_type": "osint",
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-11-29T09:15:55+00:00",
+      "timestamp": "2026-11-29T14:47:03+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -241,13 +241,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
         "Middle East Spectator"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -271,31 +270,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "WATCH: Albanian police used drones to drop tear gas on anti-government protesters in Tirana.\nProtesters brought down and destroyed at least one drone.",
+      "text": "Former German Chancellor Olaf Scholz:\nPutin complained that there were plans for medium- and long-range missiles to be stationed in Ukraine, but nobody planned that and nobody wanted it.\nHe wanted to achieve a complete demilitarization of Ukraine, and then he also talked about the genocide of Russians.\nIn other words, all of these were untruths. We talked about that for hours on end. All of these things had been discussed, and all of them weren't true.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-28T21:31:39+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "NEW: Iran used Elon Musk\u2019s Starlink to help wage attacks against U.S. forces early in the war, The Washington Post reports.\nMusk was also furious that the Pentagon flew one-way drones on a cheaper Starshield plan meant only for ground operations.\n[READ MORE](https://clashreport.com/defense/articles/iran-starlink-us-forces-wapo-3j1jll84kd9/)",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-28T21:25:06+00:00",
+      "timestamp": "2026-11-29T17:11:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -432,26 +412,6 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\udde6\ud83c\uddfa\ud83c\uddf8 The satellite system being developed by Russia, a counterpart to Starlink, would pose a threat to the entire world, warned General Vadym Skibitsky, deputy head of Ukrainian military intelligence (HUR), in an interview with The Times.\nAccording to Skibitsky, the \u201cRassvet\u201d system \u2014 the Kremlin\u2019s response to Elon Musk\u2019s network \u2014 would give Putin new and dangerous capabilities. \u201cRussia could equip various types of weapons with receivers for this network and use them around the world. This would allow Moscow to operate maritime drones or unmanned aerial vehicles in regions far beyond the Black Sea: in Europe, Africa, the Middle East or the Far East,\u201d Skibitsky stated.\n\u201cRassvet\u201d is already being used by the Russians to a limited extent, and the Times interviewee emphasises that, according to Moscow\u2019s plans, a constellation of more than 900 satellites is to be created by 2035. Associated mobile terminals on the ground would provide vehicles travelling at speeds of up to 250 km/h with internet access at speeds of 650 megabits per second.\n\u201cIn theory, such a network would allow an operator in St Petersburg to launch a drone, delivered to London by an unsuspecting courier, and fly it over Heathrow Airport using a crystal-clear image transmitted via a satellite link that would be almost completely resistant to conventional electronic warfare measures,\u201d the newspaper writes.\nAccording to the general, the Russians are simultaneously working on the InnoSat project, which envisages the creation of another network consisting of 240 satellites by 2036. Ukrainian military intelligence is trying to prevent the creation of these systems.\nSkibitsky assured that HUR has a list of nearly 50 enterprises involved in the construction of \u201cRassvet\u201d and intends to disrupt their production. The Times interviewee says that his organisation will use \u201call possible means\u201d \u2014 from sabotage to long-range strikes.\nHe also stressed that Western sanctions imposed on these enterprises would be helpful, because Russia uses front companies to purchase satellite imagery from Western entities in the space sector. The photographs then help in targeting Ukrainian targets.\n\u201cWe understand the threat. We know how effective satellite communications can be in combination with strike systems,\u201d Skibitsky declared in the interview published on Wednesday evening.\nThe Ukrainians are working on their own programme called \u201cObriy\u201d. It is intended to help Kyiv reduce its dependence on Elon Musk\u2019s Starlink.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-28T21:33:23+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
@@ -461,23 +421,22 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 BREAKING: Prime Minister Benjamin Netanyahu has confirmed he is willing to let Yashar party leader Gadi Eisenkot serve as prime minister first in a proposed national unity government, with Netanyahu serving as alternate prime minister at the beginning of the term, according to The Jerusalem Post and The Times of Israel.\nNetanyahu stated that while he believes he should naturally lead a unity government as head of the largest party, he is prepared to set aside this principle \"given the magnitude of the existential threat.\" He called for both sides to \"immediately begin genuine, sincere and accelerated negotiations.\"\nThe offer was reportedly conveyed through unofficial channels. However, opposition leader Avigdor Liberman warned the move is \"merely a ploy,\" arguing Netanyahu intends to drag out talks to trigger a repeat election. Eisenkot remains skeptical and is continuing efforts to form a government before his mandate expires on December 6.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\udde8\ud83c\uddf3 China successfully placed four satellites into orbit using a CZ-6C carrier rocket, the China Aerospace Science and Technology Corporation reported.\nThe mission marked the first use of a procedure involving the assembly, testing and transportation of the rocket in a horizontal position.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-28T16:27:27+00:00",
+      "timestamp": "2026-11-29T14:45:42+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "Middle East Spectator"
+        "Mediterranean Man"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -529,13 +488,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Geopolitics Prime",
         "Mediterranean Man"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -711,12 +669,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udca3 Refinery on fire in eastern Saudi Arabia after Houthi strikes\n\u00a0\nOSINT footage showed energy infrastructure on fire in what looks like either an emergency depressurization burn or a full-blown rupture somewhere in the kingdom\u2019s east amid reports that Ansar Allah had targeted multiple enemy facilities in the region.\nThe strikes come amid escalating Saudi attacks on targets inside Yemen, including an assault on the Ras Issa port in Hodeidah, air raids in Mukhra, air, missile and artillery strikes in Saada, and multiple attacks on Sanaa, where least 7 people were injured after bombs hit civilian homes and a snack food factory.\nSunday\u2019s violence follows the Ansar Allah-aligned Armed Forces\u2019 announcement late Saturday that they\u2019d[ launched strikes ](https://t.me/geopolitics_prime/78481)on the King Khalid Airport in Riyadh, targeted two radar installations in Abha and Khamis Mushait, attacked the Jizan refinery and the Hawiyah gas plant, and targeted the Al-Shaqiq and Jizan power stations.\nThe Houthi-Saudi war escalated in July after Saudi forces attacked Sanaa\u2019s airport as a political delegation visiting Iran to pay final respects to Ayatollah Ali Khamenei returned home. Saudi Arabia and a coalition of Gulf allies first invaded Yemen in 2015 in a bid to return a loyal government toppled in a popular revolution a year prior.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddf5\ud83c\uddf0\ud83c\uddf8\ud83c\udde6 Pakistan sends troops to Saudi Arabia under a defense cooperation agreement\nThe military contingent will strengthen Saudi defenses as part of security and military cooperation between the two countries, Pakistan's Ministry of Defense announced on Sunday.\nThe deployment followed a trilateral meeting in Islamabad involving Saudi Arabia, Pakistan, and Turkey, where participants discussed activating a joint defense agreement within the Mecca Alliance and stressed the need to sustain efforts to protect Saudi Arabia's security and sovereignty.\nIn October 2026, Reuters estimated that Pakistan had already deployed 30,000 to 40,000 soldiers to help Saudi Arabia defend its land borders and counter drone and missile attacks. Recently, [Egypt confirmed](https://t.me/geopolitics_prime/77589) it is also sending troops to Saudi Arabia, adding to a growing multinational [military presence](https://t.me/geopolitics_prime/78339) in the kingdom.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T09:59:01+00:00",
+      "timestamp": "2026-11-29T17:33:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -730,32 +688,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u26f4 Mine blast leaves oil tanker burning in Strait of Hormuz\nThree oil tankers entered the prohibited zone in the Strait of Hormuz\u2019s eastern area on Saturday after switching off their identification and navigation systems, Iran\u2019s Navy spokesperson said. \nOne of the tankers struck a naval mine, caught fire and was forced to stop, while the two vessels changed course and headed back toward the Persian Gulf.\nThe Navy did not identify the tankers or provide details about their crews, possible casualties, or the extent of the damage.\nIran has repeatedly reiterated that vessels must coordinate their passage with the Islamic Republic\u2019s Armed Forces, use designated shipping routes and keep navigation systems operational. Iran also made it clear that the Strait of Hormuz would remain closed until Iran\u2019s demands were met.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf7 Minab school strike a \u2018collection of international law violations\u2019 - lawyer\n\ud83d\udde3 \u201cFrom every perspective of international law, it\u2019s clear that the US and Zionist criminals committed this crime in the most heinous manner, massacring innocent Iranian children and civilians,\u201d Mahmoud Rashnavaz, a lawyer representing the victims, stressed, referring to the over-the February 28 missile strike on an elementary school in Minab in southern Iran, which killed 168 people, including 123 children.\nHe noted that the Minab attack violated international rules, treaties, and conventions, as well as customary international law and peremptory norms, including the Additional Protocols to the Geneva Conventions.\nIn other words, the Minab attack involved a whole \u201ccollection of violations of international law,\u201d according to Rashnavaz.\nIn September, a UN fact-finding mission found reasonable grounds to believe that it was the US who carried out the Minab school strike and committed a war crime, citing the failure to take feasible precautions to verify the target\u2019s military status.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T07:35:43+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7 Iran turns Starlink against US forces \u2013 report\nElon Musk was enraged after learning in March, at the height of hostilities in the Middle East, that Iran had used Starlink in operations against US forces, The Washington Post reports.\n\ud83d\udd36 Iran reportedly used Starlink as an alternative communications channel after US efforts to disrupt the systems normally used by Iranian forces\n\ud83d\udd36 On March 1, an Iranian drone strike hit a US military facility at Port Shuaiba in Kuwait. Within hours, SpaceX introduced identity-verification requirements for aircraft traveling at speeds exceeding 100 mph (about 161 km/h)\n\ud83d\udd36 US Central Command (CENTCOM) reportedly submitted a report to the Pentagon detailing Iran\u2019s alleged use of Starlink. However, CENTCOM denied that any such report existed\nOn February 28, the US and Israel launched strikes against targets in Iran, prompting Iranian retaliatory strikes. Although hostilities have since subsided, the conflict remains unresolved, and the risk of renewed fighting persists.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T06:16:48+00:00",
+      "timestamp": "2026-11-29T16:09:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -769,12 +707,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83e\udd1d Iraq assures Iran its airspace will not be used for attacks\nIraq\u2019s National Security Advisor has affirmed that the country will not allow its airspace or territory to be used for military action against Iran or other neighboring countries.\nIran\u2019s top security chief, Mohsen Rezaei, met with the Iraqi official and stressed that foreign powers must not be allowed to negatively impact economic cooperation between the two nations.\nThe Iraqi advisor agreed, reiterating Baghdad's commitment to fully implementing the security agreement and respecting the sovereignty of its neighbors.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddf8\ud83c\uddf4\ud83c\udde6\ud83c\uddea Somalia accuses UAE of using Puntland as launchpad for merc deployments in Sudan\nSomali National Television has released a deep dive investigation detailing the UAE\u2019s alleged use of the Bosaso Airport, Bosaso Port and other facilities in the breakaway Somali region of Puntland to transfer over 6k Colombian mercenaries to Sudan to fight for the Abu Dhabi-backed Rapid Support Forces.\nSupported by photographic, video and documentary evidence, the report alleges that chartered aircraft from 12 different carriers illegally entered Somali airspace and landed at Bosaso some 984 times between 2024 and 2025, using the airport to deliver mercenaries disguised as civilians, and as a transit site for military hardware on route to Sudan.\nThe television report follows a September 2026 UN investigation which found that there were \u201creasonable grounds\u201d to believe that logistics facilitators and recruiters tied to networks in the UAE and Colombia used hubs in Puntland, Chad, and Libya to ship personnel and equipment into RSF-controlled areas in Sudan, including up to 2k Colombian ex-military contractors, drones and heavy weapons.\n\u2757\ufe0f The UAE has vocally denied any involvement.\nThe new reporting follows news that the US has taken a security interest in two of the three suspected large[ UAE military facilities](https://t.me/geopolitics_prime/78084) built in Somalia, and[ a security presentation](https://t.me/geopolitics_prime/76469) by Israel\u2019s prime minister last month denoting Puntland and Somaliland as partners of an Israel-UAE \u2018Hexagon Alliance\u2019.\nSomalia\u2019s federal government controls as little as 20% of the country\u2019s internationally-recognized sovereign territory. The country broke apart in the early 90s after a devastating war against neighboring[ Ethiopia](https://t.me/geopolitics_prime/75647) launched by US-backed military strongman Mohamed Siad Barre.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-28T23:40:11+00:00",
+      "timestamp": "2026-11-29T15:28:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -788,12 +726,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f Houthis claim 5 strikes on strategic Saudi targets in 48 hours\nYemen\u2019s Armed Forces spokesperson Yahya Saree announced that Yemeni forces have carried out five military operations targeting key facilities inside Saudi Arabia over the past 48 hours.\nAccording to the statement, the targeted sites included an airport, radar systems, an oil refinery, a gas plant, and two power stations.\nThe Houthis continue to demonstrate deep-strike capabilities against the kingdom's critical energy and aviation infrastructure. This follows a series of recent attacks that have disrupted Saudi oil exports and forced flight suspensions across the country.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf6 Iran urges Iraq not to become Washington\u2019s \u2018tool\u2019 amid border security talks\n\u00a0\nA high-level Iraqi security delegation traveled to Tehran on Saturday to discuss \u201cissues of strategic importance and high sensitivity,\u201d Iraqi ambassador to Iran Yasser Abdulzahra Al-Hajjaj has revealed.\nKey topics included counterterrorism and smuggling, border control, \u201cother issues of mutual interest and prospects for security cooperation,\u201d the diplomat tweeted.\nThe visit comes amid intense US pressure on Baghdad to [close the border with Iran](https://t.me/geopolitics_prime/77951) to complement Washington\u2019s naval blockade of Iranian commerce with a land blockade, and Tehran\u2019s efforts to convince its neighbor not to give in to American demands.\n\ud83d\udcac \u201cIn the geometry of our foreign policy, sharing a common destiny with our neighbors is a fundamental principle,\u201d Mohammad Mokhber, an advisor to Supreme Leader Khamanei, tweeted hours before the visit began.\n\ud83d\udde3 \u201cIn its darkest days, Iran stood by the people of Iraq with all its might and proved its friendship. This unbreakable bond requires Baghdad to remain vigilant on border issues so that it does not become a tool in the hands of enemies of Islam and an instrument for carrying out the policies of the criminal Trump,\u201d Mokhber added.\nIran invested heavily in Iraq\u2019s security and economic wellbeing after the 2003 US invasion, sending IRGC Quds Force advisors, weapons and intelligence to help train the Popular Mobilization Forces fighters during the 2014-2017 campaign against ISIS, supplying up to 1/3 of Iraq\u2019s electricity and natural gas needs, and investing in road and rail rinks and joint oil and gas development projects.\nIn exchange, Iraqi officials have consistently rejected unilateral US sanctions on Iran, offered a market for Iran\u2019s non-oil exports, and integrated Iranian-supported Shia militias into the state security apparatus.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-28T22:49:01+00:00",
+      "timestamp": "2026-11-29T12:07:12+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -803,26 +741,6 @@
         "Geopolitics Prime"
       ],
       "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcf9 Iran's FM honors fallen sailors in a stark message from the Strait of Hormuz\nOn the occasion of Iranian Navy Day, Foreign Minister Abbas Araghchi has issued a message focusing on the Persian Gulf and the Strait of Hormuz, framing the ongoing maritime standoff as a matter of national sacrifice and strategic power.\n\u2694\ufe0f Araghchi stated that during the recent 40-day war, Iran's intelligent and powerful protection of the Persian Gulf and the Strait of Hormuz played a decisive role in maintaining the country's naval power.\nHe emphasized that Iran's naval forces\u2014spanning both the Army and the IRGC Navy\u2014solidified the country's strategic position in regional and international equations.\nDespite months of a crushing US naval blockade, the loss of the Dena destroyer, and the ongoing conflict, Tehran is using Navy Day to project strength. Araghchi is telling the US that Iran's control over the Strait of Hormuz is non-negotiable\u2014and that it has been paid for in blood.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-28T21:07:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Geopolitics Prime",
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 2
     },
     {
       "title": "Telegram",
