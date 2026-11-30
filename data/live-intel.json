@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:33:40.592461+00:00",
+  "generated_at": "2026-11-30T10:39:45.724533+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -30,25 +30,6 @@
       "icon": "\ud83d\udea8",
       "timestamp": "11/27/2026",
       "location": "ZHU TX",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nPalm Beach, FL, Saturday, November 28, 2026 through Sunday, November 29, 2026 Local\nFacility: ZMA",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "11/27/2026",
-      "location": "ZMA FL",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -97,21 +78,21 @@
       "verified_source_count": 1
     },
     {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, November 29, 2026 through Sunday, November 29, 2026 Local\nFacility: ZAB",
-      "source": "FAA",
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3780\r\nIssue Time: 2026 Nov 30 0951 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3779\nBegin Time: 2026 Nov 29 1320 UTC\nYesterday Maximum 2MeV Flux: 3690 pfu\nMax time: 2026 Nov 29 1635 UTC",
+      "source": "NOAA Space Weather",
       "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "11/24/2026",
-      "location": "ZAB AZ",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-11-30 09:51:54.837",
+      "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
       "verification_confidence": 100,
       "verified_sources": [
-        "Federal Aviation Administration"
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -192,25 +173,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTK04\r",
-      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2699\r\nIssue Time: 2026 Nov 28 0117 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Nov 28 0105 UTC\nSynoptic Period: 0000-0300\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-11-28 01:17:48.273",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
       "text": "Israeli leadership rivals discuss differences but no more talks planned, reports say\nCaretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "source": "BBC",
@@ -264,6 +226,25 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Iran says U.S.-supplied Starlink equipment has become \u201clegitimate spoils,\u201d following reports that Tehran used the technology in drone attacks against U.S. bases. \nForeign Ministry spokesman Esmaeil Baghaei said the equipment was intended to \u201cfoment\u201d unrest but became \u201clegitimate gains,\u201d adding: \u201cHow it is used is up to those who acquired it.\u201d",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-11-30T10:08:15+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -365,6 +346,25 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
+      "text": "\u26a1Recent updates:\n\ud83c\uddf1\ud83c\udde7\ud83c\uddee\ud83c\uddf1Israeli forces refocused on the Ali al-Taher hill, deploying illumination flares while intensifying artillery, heavy machine gun, and helicopter fire along the border, signaling suspected Hezbollah movements.\n\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8Supreme National Security Council Secretary Mohsen Rezaei warned that if Donald Trump resumes the war, Tehran will impose \"the biggest economic crisis of the century\" on America. Meanwhile, in the Strait of Hormuz, Iranian forces targeted a violating vessel, and US forces destroyed an Iranian unmanned surface vehicle that was allegedly attempting to lay sea mines.\n\ud83c\uddf5\ud83c\uddf8\ud83c\uddee\ud83c\uddf1Israeli forces continue ongoing military raids and crackdowns on Palestinian homes across the occupied territories.\n\ud83c\uddee\ud83c\uddf6\ud83c\uddeb\ud83c\uddf7The Iraqi judiciary sentenced seven French ISIS members to life in prison for their affiliation with the terrorist group.\n\ud83c\uddfa\ud83c\uddf8A 7.4-magnitude earthquake struck off the coast of Alaska's Rat Islands, triggering a localized tsunami advisory.\n\ud83c\uddee\ud83c\uddf3A separate 5.5-magnitude earthquake shook the Leh district in northern India's Ladakh region.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-11-30T07:06:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
       "text": "\u26a1\ud83c\udde8\ud83c\uddf3 China successfully placed four satellites into orbit using a CZ-6C carrier rocket, the China Aerospace Science and Technology Corporation reported.\nThe mission marked the first use of a procedure involving the assembly, testing and transportation of the rocket in a horizontal position.",
       "source": "Telegram",
       "source_type": "telegram",
@@ -416,6 +416,25 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 U.S. Central Command announced that its forces struck and destroyed an Iranian Islamic Revolutionary Guard Corps unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz.\nAmerican forces observed the IRGC launch the sea drone before a U.S. military aircraft destroyed it with a precision munition.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-11-30T02:42:22+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
       ],
       "verified_source_count": 1
     },
@@ -535,39 +554,39 @@
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Combat footage from the AEROBOMBER strike drone unit of Ukraine's 30th Separate Mechanized Brigade, named after Prince Kostiantyn Ostrozkyi, striking Russian logistic and military supply vehicles.",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udea8\ud83c\uddee\ud83c\uddf1 Israel\u2019s Elbit Systems heads to US to showcase \u2018battletested\u2019 training simulators\nElbit representatives are taking part in this year\u2019s Interservice/Industry Training, Simulation & Education Conference (I/ITSEC) in Orlando \u2013 the largest event of its kind in the world, to show off the company\u2019s lineup of \u201cadvanced military training and simulation solutions across air, land and naval domains.\u201d\n\ud83d\udc49 Boasting \u201cmore than two million cumulative training hours conducted worldwide using its systems,\u201d the company\u2019s offerings include \u201cflight, naval and ground simulators, mission training centers, live training systems and integrated Live, Virtual and Constructive (LVC) training environments\u201d for \u201cindividual, crew and collective training.\u201d\nElbit explicitly markets the incorporation of real operational and combat-derived data into its simulators as a core selling point, which risks encoding unlawful tactics, algorithmic kill lists, attacks on civilians or use of heavy weapons in populated areas into training doctrine.\nBesides Israel itself, Elbit\u2019s simulators are used by the US, British, Polish, Greek and Albanian militaries, plus a number of undisclosed NATO and Asia-Pacific partners.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T23:51:43+00:00",
+      "timestamp": "2026-11-30T07:48:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "CASELS"
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Hornet drones operated by the Wings of Omega unit, part of the Ukrainian National Guard's Omega Special Operations Center, struck Russian logistics and personnel.",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2694\ufe0f Saudi coalition says Yemen war could end 'tomorrow' \u2014 but it's preparing for a long fight\nThe war in Yemen could end immediately if Ansarallah accepts a UN-backed peace roadmap, coalition spokesman Maj. Gen. Turki al-Maliki told Reuters. Until then, they will maintain 24-hour air support for Saudi-backed government forces.\nWith Ansarallah forces just 35\u201340 miles away from Aden, the coalition vows to do \"whatever it takes\" to protect the interim capital.\n\ud83e\ude96 At the same time, al-Maliki ruled out deploying Saudi ground forces, stating, \"They don't have to bring another army from outside.\"\nHe also denied reports that the kingdom is running short of air defense interceptors.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T23:51:40+00:00",
+      "timestamp": "2026-11-30T02:31:44+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "CASELS"
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -599,25 +618,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-11-29T21:17:56+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf5\ud83c\uddf0\ud83c\uddf8\ud83c\udde6 Pakistan sends troops to Saudi Arabia under a defense cooperation agreement\nThe military contingent will strengthen Saudi defenses as part of security and military cooperation between the two countries, Pakistan's Ministry of Defense announced on Sunday.\nThe deployment followed a trilateral meeting in Islamabad involving Saudi Arabia, Pakistan, and Turkey, where participants discussed activating a joint defense agreement within the Mecca Alliance and stressed the need to sustain efforts to protect Saudi Arabia's security and sovereignty.\nIn October 2026, Reuters estimated that Pakistan had already deployed 30,000 to 40,000 soldiers to help Saudi Arabia defend its land borders and counter drone and missile attacks. Recently, [Egypt confirmed](https://t.me/geopolitics_prime/77589) it is also sending troops to Saudi Arabia, adding to a growing multinational [military presence](https://t.me/geopolitics_prime/78339) in the kingdom.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T17:33:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
