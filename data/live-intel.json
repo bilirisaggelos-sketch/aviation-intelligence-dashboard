@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:44:41.887863+00:00",
+  "generated_at": "2026-12-01T12:21:47.893555+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -98,6 +98,25 @@
     },
     {
       "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3781\r\nIssue Time: 2026 Dec 01 0501 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3780\nBegin Time: 2026 Nov 29 1320 UTC\nYesterday Maximum 2MeV Flux: 2194 pfu\nMax time: 2026 Nov 30 1520 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-01 05:01:48.073",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
       "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3780\r\nIssue Time: 2026 Nov 30 0951 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3779\nBegin Time: 2026 Nov 29 1320 UTC\nYesterday Maximum 2MeV Flux: 3690 pfu\nMax time: 2026 Nov 29 1635 UTC",
       "source": "NOAA Space Weather",
       "source_type": "official",
@@ -173,45 +192,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK05\r",
-      "text": "Space Weather Message Code: WARK05\r\nSerial Number: 2277\r\nIssue Time: 2026 Nov 28 1925 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Nov 28 1922 UTC\nValid To: 2026 Nov 29 0600 UTC\nWarning Conditions: Onset\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-11-28 19:25:01.183",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "text": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks\nBassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-11-30T19:37:09+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "BBC World News",
-        "Clash Report"
-      ],
-      "verified_source_count": 2
-    },
-    {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
       "text": "\u2014 \ud83c\uddee\ud83c\uddf7/\u2622\ufe0f NEW: Satellite imagery shows that Iran has almost fully rebuilt the Parchin military-industrial complex, which was entirely destroyed by U.S.-Israeli attacks during Operation Epic Fury\nIsraeli arms expert Ben Tzion Macales estimates it will be back in operation by the beginning of 2027.\nThe Parchin industrial complex, which totals about 30 square kilometers, handles a large portion of Iran\u2019s solid fuel ballistic missile and AD missile production in tandem with the nearby Khojir facility.\nIt also contains Taleqan-2, a fortified high-explosive testing chamber for the development and design of nuclear warheads.",
@@ -271,12 +251,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Russian cargo ship Baltic Leader is presumed to have sunk off Egypt after a reported attack on Nov. 11.\nTwo sources said small craft and drones likely hit the sanctioned vessel.\n[READ MORE](https://clashreport.com/defense/articles/baltic-leader-russian-ship-sunk-egypt-wk6cgzh33sp)",
+      "text": "A Russian missile strike has hit a bridge across the Dnipro River in Ukraine\u2019s Cherkasy, President Zelensky confirmed.\nRussian military sources reported that a section of the road bridge collapsed following the strike.\nZelensky warned of possible follow-up strikes and urged residents to heed missile attack alerts.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T21:15:35+00:00",
+      "timestamp": "2026-12-01T11:27:45+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -286,26 +266,6 @@
         "Clash Report"
       ],
       "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Lebanon Arrests Former Assad General Wanted for 2013 Chemical Attacks\nBassam al-Hassan is among four former Syrian regime figures wanted by France for war crimes over chemical attacks that killed more than 1,400 people in 2013.\n[READ MORE](https://clashreport.com/world/articles/lebanon-arrests-former-assad-general-wanted-for-2013-chemical-attacks-r418v096t4)",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T20:00:13+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "BBC World News",
-        "Clash Report"
-      ],
-      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -386,6 +346,25 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 \u2014 Missiles launched from Iran toward the Strait of Hormuz.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-01T11:01:27+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
       "text": "\ud83d\udea8 Yemen\u2019s rebel Ansar Allah (Houthi) movement attacked a gas distribution station in the southwestern Saudi city of Khamis Mushait with a drone, sparking fire at the facility, Saudi-led Arab coalition spokesman Turki al-Maliki said.\nAccording to his statement, the incident caused \u201ca limited fire,\u201d which had no effect on the station\u2019s operational capabilities, and there were no civilian casualties. \nThe Houthis confirmed information about the attack, with their military spokesman Yahya Saria saying that the hit was direct and caused \u201cmajor fires.\u201d\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
       "source": "Telegram",
       "source_type": "telegram",
@@ -442,58 +421,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Saudi Arabia is not considering the option of putting its boots on the ground in Yemen to support the government in its fight against rebels from the Ansar Allah (Houthi) movement, spokesman for Saudi-led Arab coalition Turki al-Maliki said.\n\"They [the Yemeni government] don't have to bring another army from outside,\" Reuters quoted al-Maliki as saying.\nIn his words, Yemen\u2019s pro-government forces have sufficient manpower and capabilities to resist the Houthis. However, the Arab coalition will do \"whatever it takes\" to prevent the Houthis from seizing the country\u2019s interim capital of Aden. The kingdom will continue to provide military support to Yemen\u2019s pro-government forces, working in parallel to destroy missile capabilities of the Houthis.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ufe0f\ud83c\uddf7\ud83c\uddfa\ud83c\udde6\ud83c\uddf2 Russian military base n\u00b0102 in Gyumri, Armenia is once again the topic of controversy after PM N.Pachinian put it's very existence in question.\nKremlin spokesman D. Peskov confirmed the future of the base will be addressed during the next encounter between the heads of state scheduled for early december.\nToday, the base, under the command of Col. A. Rouzinsky, garrisons ~3500 soldiers organized into three motorized infantry regiments, a tank battalion and the 998th anti air missile regiment.\n \nIt also commands over the 3624th air base, located at the Erebrouni airfield near Erevan, sheltering MiG-29, Su-30SM, Mi-24P and Mi-8.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T18:53:43+00:00",
+      "timestamp": "2026-12-01T00:02:15+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1Recent updates:\n\u200b\ud83c\uddf1\ud83c\udde7\ud83c\uddfa\ud83c\uddf8A U.S. Air Force C-130 transport aircraft landed at Hamat Air Base in northern Lebanon with its transponder switched off. These military supplies are not for the Lebanese Army, but are being received by the LF.\n\u200b\ud83c\uddf1\ud83c\udde7\ud83c\uddee\ud83c\uddf1In southern Lebanon, two Israeli quadcopter drones exploded inside a house on the outskirts of Mayfadoun with no injuries reported, while Israeli warplanes carried out an airstrike on Kfar Tebnit.\n\u200b\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1\ud83c\uddee\ud83c\uddf7U.S. President Donald Trump told Axios he will meet with his national security team today to discuss next steps regarding Iran, adding that while Benjamin Netanyahu claims Tehran is pursuing chemical weapons, he doubts the threat is imminent.\n+sources told Axios that Netanyahu informed Gadi Eisenkot he is prepared to hand over his position once \"the mission in Iran is completed\"\n\u200b\ud83c\uddee\ud83c\uddf7\ud83c\uddf4\ud83c\uddf2\ud83c\udde6\ud83c\uddea\ud83c\uddfa\ud83c\uddf8Two vessels were targeted within a two hour span in the Gulf the first in the Strait of Hormuz near the Omani coast, and the second off the coast of the United Arab Emirates.\n\u200b\ud83c\uddf7\ud83c\uddfa\ud83c\uddea\ud83c\uddeaRussian Deputy Foreign Minister Alexander Grushko stated that Moscow will factor Estonia's hostile actions into its military planning.\n \n\u200b",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T15:29:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\uddfe\ud83c\uddf1\ud83c\udde7\ud83c\uddea\ud83c\uddfa \u2014 According to Reuters, Bassam al-Hassan, a former high-ranking military adviser to ousted Syrian President Bashar al-Assad, was arrested in Beirut on an arrest warrant issued by France in connection with the use of sarin gas in Syria in 2013.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T15:18:47+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
+        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
@@ -538,126 +479,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 U.S. Central Command announced that its forces struck and destroyed an Iranian Islamic Revolutionary Guard Corps unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz.\nAmerican forces observed the IRGC launch the sea drone before a U.S. military aircraft destroyed it with a precision munition.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Ukrainian long-range drones are attacking Leningrad Region, Russia.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T02:42:22+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea The moment a Saudi one way attack drone struck Sanaa this evening.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T00:18:41+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ufe0f\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddeaThe Saudi led Coalition Forces struck a Houthi ballistic missile launch site in the Saada Governorate use to target Jazan earlier today.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T00:17:20+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddea Footage of one-way attack drones striking a target north of Houthi-controlled Sanaa, Yemen, earlier today.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T00:16:34+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u2757\ufe0fA large-scale Ukrainian drone attack is reportedly underway, with Russian monitoring channels reporting dozens of drones across several regions of Russia and occupied Crimea. The intended targets remain unknown but many drones are heading for the Leningrad region.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T23:59:13+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Footage from Tatarstan, Russia. It is unclear if this is connected to new drone attacks, or footage from the overnight attack in Nizhnekamsk. It is reported the oil refinery has been hit.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T23:57:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Ukraine's military intelligence (HUR) confirmed an overnight long-range drone strike on the KuibyshevAzot chemical plant in Togliatti, Russia's Samara Oblast. One of Russia's largest chemical enterprises, the facility produces raw materials for explosives and ammunition, as well as high-viscosity polyamides used in the missile industry. Multiple explosions and a large-scale fire were recorded at the facility.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-29T23:53:34+00:00",
+      "timestamp": "2026-12-01T04:54:02+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -671,12 +498,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f Saudi Arabia conducts 90 strikes against Houthis in 24 hours \nThe attacks were carried out both with the use of aircrafts and missiles, military spokesman for the \"Ansar Allah\" movement Yahya Saree says.\nThe targeted locations include Sanaa, Taiz, Lahj, Saada, Ibb, Amran, Hajjah, and Al-Dhale.\nThe strikes leaded to civilian casualties, Saree adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udd25 Iraq threatens to suspend OPEC membership over quota dispute \u2013 report\nIraq is considering temporarily suspending its OPEC membership or leaving the group outright after clashing with Saudi Arabia over an independent assessment of its production capacity, The Cradle reports.\nIraq wanted a quota based on 5.9 million bpd but Saudi officials rejected the request. The dispute blocked agreement on 2027 output policy at the November 29 OPEC+ meeting, leaving the group's production plans unresolved.\nAlthough Iraq's Oil Ministry denied it was seeking to suspend or quit, sources described Iraq as \"frustrated\" and \"no longer willing to hold its production expansion plans hostage to Saudi opposition.\"\nIraq is an OPEC founding member and the group's second-largest producer.\n\u27a1\ufe0f Its departure, even temporary, would weaken OPEC's ability to coordinate supply at a moment when the cartel has already [lost the UAE](https://t.me/geopolitics_prime/70643) and is facing pressure from the US\n\u27a1\ufe0f The immediate consequence would be a weaker OPEC with less control over prices. The group's market share would shrink, diluting the impact of its production decisions and making it harder to enforce discipline among remaining members\n\u27a1\ufe0f In addition, if Iraq pumps without a quota, others would face the same temptation. In the near term, more Iraqi barrels without restriction would add supply and pressure prices downward. But a fragmented cartel loses the spare capacity coordination that cushions shocks, leaving the market more vulnerable to spikes when disruption hits\n[Earlier reports](https://t.me/geopolitics_prime/78415) suggested that the Trump administration encouraged Iraq and Venezuela to consider leaving OPEC earlier this year, as the US sought to lower prices and open space for US oil majors in both countries.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T20:31:01+00:00",
+      "timestamp": "2026-12-01T04:50:11+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -690,69 +517,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7 Iran\u2019s Navy hints imminent push to try and break US blockade\n\ud83d\udd0a\u201cWe have plans with considerable capabilities to counter these measures, which will soon be put into operation at sea, and the enemy will see the results for itself,\u201d Navy chief Shahram Irani told Fars.\n\u201cBreaches\u201d in the US naval siege have already recently \u201cwidened, and God willing, this process will culminate in victory,\u201d Irani said, vowing to remove the word \u201cblockade\u201d from the enemy\u2019s vocabulary.\nIrani did not elaborate on the specific measures Iran may have planned, or what sort of \u201cbreaches\u201d he was referring to. \nLast week, he warned that if the US resumed armed aggression, Iran\u2019s response would include a multi-front assault with \u2018[no geographical limits](https://t.me/geopolitics_prime/78435)\u2019.\nIran theoretically has an array of options to challenge the US blockade, including:\n\u27a1\ufe0f blockade-running using large numbers of vessels to physically overwhelm US warships deployed in the Arabian Sea and the Indian Ocean to stop them\n\u27a1\ufe0f high-visibility voyages, including openly sailing tankers flying Iranian flags, AIS on, with journalists or activists onboard to raise the diplomatic costs of US harassment\n\u27a1\ufe0f ship-to-ship transfers to try to disguise cargoes (although CENTCOM has vowed to track these)\n\u27a1\ufe0f convoys with armed escorts, forcing the US to let ships pass or risk renewed war\n\u27a1\ufe0f swarming US ships with drones or other assets to distract them\n\u27a1\ufe0f horizontal escalation threats to target regional energy infrastructure to pressure US Gulf allies to lobby Washington to lift its blockade\n\u27a1\ufe0f a more aggressive closure of Hormuz [to maritime traffic](https://t.me/geopolitics_prime/68699), or expansion of the struggle to other strategic chokepoints, like Bab al-Mandab or the Strait of Malacca\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udde3 US exhausted its military options against Iran \u2014 ex-Indian army officer\nThey [the Americans], if they decide to fight, do not have the munition and the capabilities\u2026 whereas the Iranians can fight,\" former Indian Army officer Pravin Sawhney says to the Cradle.\nThe US announced boosting production lines to build more arms like Tomahawk missiles, but this cannot be done in a hurry and will take years to achieve visible effect.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T19:08:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1\ud83d\udde3\ufe0f What would an Eisenkot-led government mean for Israel\u2019s war with Iran?\n\u00a0\n[Gadi Eisenkot ](https://t.me/geopolitics_prime/78463)moved closer to clinching the prime minister\u2019s seat over the weekend, negotiating with assorted potential coalition partners, and slapping down [Benjamin Netanyahu\u2019s ](https://t.me/geopolitics_prime/78527)proposal for a broad coalition.\nOver the past three weeks, Israeli media have reported that Iran is a major issue in unity talks, with Ynet reporting Monday that Netanyahu asked Eisenkot point blank to agree to immediate strikes. Eisenkot reportedly replied that available intelligence \u201cabsolutely does not justify\u201d one.\nBut that doesn\u2019t make Eisenkot a pacifist. Sources told JPost Monday the former IDF chief of staff is not keen on a solo attack, but is \u201cno more willing than Netanyahu to endorse a [\u2018bad deal\u2019\u201d](https://t.me/geopolitics_prime/76892) (presumably, any Iran-US agreement that permits uranium enrichment, doesn\u2019t place limits on [Iran\u2019s ballistic missile program ](https://t.me/geopolitics_prime/77424)or support for allies, offers sanctions relief, or constrains Israel militarily).\nJPost understands that unlike Netanyahu, Eisenkot would try to \u201caddress such matters\u201d with the US from \u201cbehind the scenes\u201d instead of confronting Washington publicly. However, \u201cif Trump does cut a bad deal with Iran, Eisenkot will try to improve [it], but he will not overturn the table in protest.\u201d\nAdding credence to the report, Eisenkot\u2019s Yashar Party tweeted Monday that it agrees with President Trump\u2019s current stance that Israel should form a government before any new wars.\nEisenkot has until December 6 to put together a coalition, and can request a two-week extension, to December 20, from President Herzog. After that, Herzog would give someone else 28 days to form a government, after which new elections would be called.\nIn Washington, progressive Democrats could try to defund [a new Iran campaign](https://t.me/geopolitics_prime/77376) in the new Congress coming in in January. But [the party\u2019s establishment](https://t.me/geopolitics_prime/78196) wing has already shown signs of dragging its feet on the issue.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T17:02:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udde7\ud83c\udded Houthis put Bahrain\u2019s monarchy on notice: what next?\n\u00a0\nAnsar Allah supreme leader Abdul-Malik al-Houthi affirmed his movement\u2019s \u201csolidarity with the oppressed Bahraini people and their religious scholars\u201d on Sunday, highlighting their \u201cpersecution\u201d at the hands of the country\u2019s monarchy, \u201caligned with Zionists and subservient to America and Britain.\u201d\n\ud83d\udc49 The remarks place the Gulf nation into al-Houthi\u2019s regional solidarity bloc, which also includes Palestine, Lebanon, Iraq and Iran.\nTraditionally, Ansar Allah \u201csolidarity\u201d pledges have not been limited to mere political declarations, with the group launching a full-scale maritime blockade and drone/missile strike campaign against Israel in 2023-2025 in solidarity with Gazans, and limited kinetic actions in support of Iran in 2026.\n\u27a1\ufe0f Bahrain\u2019s addition to the list leaves the kingdom facing a [new geographic source of political, ideological and security pressures,](https://t.me/geopolitics_prime/77925) on top of coercion already being exerted on it by Iran via strikes on US bases and the Hormuz blockade.\nThe kingdom,[ still a part of the Saudi-led coalition in Yemen fighting the Houthis](https://t.me/geopolitics_prime/73248), also faces unique pressures among the Arab Gulf monarchies as the only country with a Shia Muslim majority governed by a Sunni monarchy. This adds sectarian threats to any conflict involving a Shia-majority country, including Iran or Yemen.\n\ud83d\udccd Bahrain\u2019s government cracked down hard on anti-war protesters starting in March, and launched a mass wave of arrests targeting Shia clerics in May amid fears of \u2018IRGC influence\u2019 and suspicions of plots aimed at overthrowing the government.\nIn mid-November,[ a Bahraini court sentenced 64 people, including 57 Shia clerics, to life in prison](https://t.me/geopolitics_prime/78019), and five others to 15-year prison terms, over alleged collaboration with Iran. Rights groups alleged forced confessions under torture, and pointed to a dearth of evidence in support the allegations.\nThe mass sentencing sparked new protests, not only over the clerics\u2019 imprisonment, but the [systemic marginalization of Bahrain\u2019s Shia majority](https://t.me/geopolitics_prime/78452). The Houthis\u2019 addition of Bahrainis to their \u2018solidarity\u2019 list thus adds a new vector of pressure for a monarchy already embattled by sectarian divisions and geopolitical and military turbulence triggered by their alliance with Washington.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T13:37:42+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udde8\ud83c\uddf3 China prepares new twin-seat J-10 fighter for global buyers \u2013 report\nImages of a twin-seat J-10CSE model have surfaced ahead of the upcoming Zhuhai air show, although the fighter jet\u2019s official unveiling and flight status remain unconfirmed, the SCMP reports.\n\ud83d\udd34 The J-10CSE is expected to build on the J-10CE export fighter, already acquired by Pakistan and Uzbekistan\n\ud83d\udd34 The second crew member could take on weapons systems and mission management, making complex operations such as night strikes and coordination with combat drones easier\n\ud83d\udd34 Bangladesh has drafted a purchase proposal, while Indonesia has expressed interest in acquiring at least 42 J-10 fighters\n\ud83d\udd34 The J-10CE's chief designer says the aircraft has at least two to three decades of service life ahead, with further upgrades planned\nChina is looking to turn the J-10 family into a more competitive export offering, challenging established Western fighters such as the US-made F-16, France\u2019s Rafale, and Sweden\u2019s Gripen.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T11:02:01+00:00",
+      "timestamp": "2026-12-01T02:35:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
