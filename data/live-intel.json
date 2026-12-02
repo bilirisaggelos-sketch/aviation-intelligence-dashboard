@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:21:47.893555+00:00",
+  "generated_at": "2026-12-02T11:11:45.354777+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -30,25 +30,6 @@
       "icon": "\ud83d\udea8",
       "timestamp": "11/29/2026",
       "location": "ZJX FL",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nKilleen, TX, Monday, November 30, 2026 through Friday, December 4, 2026 Local\nFacility: ZHU",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "11/27/2026",
-      "location": "ZHU TX",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -93,6 +74,44 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3782\r\nIssue Time: 2026 Dec 02 1046 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3781\nBegin Time: 2026 Nov 29 1320 UTC\nYesterday Maximum 2MeV Flux: 4648 pfu\nMax time: 2026 Dec 01 1545 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-02 10:46:18.520",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WATA20\r",
+      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1141\r\nIssue Time: 2026 Dec 01 1520 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 02: None (Below G1) Dec 03: None (Below G1) Dec 04: G1 (Minor) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-01 15:20:22.033",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -154,109 +173,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTK05\r",
-      "text": "Space Weather Message Code: ALTK05\r\nSerial Number: 2064\r\nIssue Time: 2026 Nov 28 2103 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Nov 28 2059 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-11-28 21:03:58.637",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5459\r\nIssue Time: 2026 Nov 28 1925 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5458\nValid From: 2026 Nov 28 0056 UTC\nNow Valid Until: 2026 Nov 29 1200 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-11-28 19:25:55.520",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddee\ud83c\uddf7/\u2622\ufe0f NEW: Satellite imagery shows that Iran has almost fully rebuilt the Parchin military-industrial complex, which was entirely destroyed by U.S.-Israeli attacks during Operation Epic Fury\nIsraeli arms expert Ben Tzion Macales estimates it will be back in operation by the beginning of 2027.\nThe Parchin industrial complex, which totals about 30 square kilometers, handles a large portion of Iran\u2019s solid fuel ballistic missile and AD missile production in tandem with the nearby Khojir facility.\nIt also contains Taleqan-2, a fortified high-explosive testing chamber for the development and design of nuclear warheads.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T21:14:00+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 NEW: Iran has launched at least 9 anti-ship missiles into the Strait of Hormuz over the past few hours\nSeveral ships have been directly hit, including in the U.S.-backed \u2018Omani corridor\u2019, which has been increasingly targeted over the past weeks.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T17:27:41+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 NEW: The U.S. carried out limited airstrikes against air defense sites in Bandar Jask and Chabahar\nThis comes after Iranian air defenses engaged several U.S. fighter jets and drones that tried to escort vessels through the Strait of Hormuz.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T17:25:54+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "A Russian missile strike has hit a bridge across the Dnipro River in Ukraine\u2019s Cherkasy, President Zelensky confirmed.\nRussian military sources reported that a section of the road bridge collapsed following the strike.\nZelensky warned of possible follow-up strikes and urged residents to heed missile attack alerts.",
+      "text": "Marco Rubio:\nIf you fire a missile at a country, that country has a right to shoot that missile down.\nI would shoot it down. I imagine Poland will if they can.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-01T11:27:45+00:00",
+      "timestamp": "2026-12-02T10:55:00+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -264,6 +188,25 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[Ukraine war latest: Kyiv, Cherkasy hit in deadly day-time Russian barrage on Ukraine - \u2022 At least 5 dead, British ambass...](https://t.me/KyivIndependent_official/57331)\nUkraine war latest: Kyiv, Cherkasy hit in deadly day-time Russian barrage on\nUkraine\n[https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/]\n\u2022 At least 5 dead, British ambassador's residence damaged in rare daytime\nRussian attack, Dnipro River bridge targeted\n\u2022 'One regiment a day' \u2014 Russia suffers record troop losses in November, Ukraine\nsays\n\u2022 European human rights court finds Russia responsible for disappearance of\nchildren from Crimean care facilities\n\u2022 Ukraine strikes Russian plant producing Iskander missile parts, military says\n\u2022 Security guarantees 'taking on more concrete form,' Zelensky says following\ntalks with top NAT... \n[Read More in Full Article](https://t.me/KyivIndependent_official/57331)\n | t\u200b.me \u2022 Dec 1, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-02T03:42:09+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
       ],
       "verified_source_count": 1
     },
@@ -326,32 +269,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical](https://www.pbs.org/newshour/nation/fcc-says-spacex-can-deploy-1-million-satellites-for-data-centers-in-space-scientists-are-skeptical)\nThe Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-lofty goal of Elon Musk\u2019s rocket company, in a move that has raised both skepticism and alarm among some scientists. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pbs.org/newshour/nation/fcc-says-spacex-can-deploy-1-million-satellites-for-data-centers-in-space-scientists-are-skeptical)\npbs\u200b.org \u2022 Nov 26, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-27T14:38:45+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 \u2014 Missiles launched from Iran toward the Strait of Hormuz.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 Israeli Prime Minister Benjamin Netanyahu:\nWith God's help, the light of the Maccabees, the light that our ancestors kindled 2,000 years ago, will continue to shine here in Jerusalem for thousands of years to come.\nFor the Eternal One of Israel will not lie, and the people of Israel live and will continue to live.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-01T11:01:27+00:00",
+      "timestamp": "2026-12-01T22:11:36+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -365,12 +289,12 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83d\udea8 Yemen\u2019s rebel Ansar Allah (Houthi) movement attacked a gas distribution station in the southwestern Saudi city of Khamis Mushait with a drone, sparking fire at the facility, Saudi-led Arab coalition spokesman Turki al-Maliki said.\nAccording to his statement, the incident caused \u201ca limited fire,\u201d which had no effect on the station\u2019s operational capabilities, and there were no civilian casualties. \nThe Houthis confirmed information about the attack, with their military spokesman Yahya Saria saying that the hit was direct and caused \u201cmajor fires.\u201d\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 Israeli Prime Minister Benjamin Netanyahu:\nWe will not give up. We will act with all our strength to ensure the future of the people of Israel in their homeland.\nWe will do everything in our power to preserve the Jewish identity of our country and ensure its existence.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T21:15:32+00:00",
+      "timestamp": "2026-12-01T22:10:29+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -384,12 +308,12 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddf8\ud83c\udde9 A Sudanese army Akinci drone (some sources claim it was a TB2) destroyed a Chinese FB-10 air defense system in the Blue Nile area, as well as a group of armed men linked to the Rapid Support Forces.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 Israeli Prime Minister Benjamin Netanyahu:\nStep by step, and with growing confidence, they are leading them toward their real objective: the establishment of a Palestinian state on the ruins of the one and only Jewish state.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T19:10:03+00:00",
+      "timestamp": "2026-12-01T22:09:03+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -403,12 +327,89 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\udde9\ud83c\uddea \ud83c\uddea\ud83c\uddfa German aerospace company Isar Aerospace plans to develop a heavy-lift launch vehicle called Spectrum Super Heavy, standing 101 meters tall and capable of delivering up to 50 tonnes of payload into space. According to Handelsblatt, the development cost could exceed one billion euros, with the first launch scheduled before the end of 2031. Like the rockets of Elon Musk\u2019s SpaceX, the first stage of the German rocket will be reusable, which should help reduce launch costs.\nThe new rocket will exceed the height of SpaceX\u2019s Falcon Heavy, which is about 70 meters tall, but will lag behind it in payload capacity (63.8 tonnes). Isar Aerospace\u2019s current Spectrum rocket is 28 meters high and can deliver no more than 1.2 tonnes into space.\nDeveloping its own heavy-lift rocket could reduce Germany\u2019s and Europe\u2019s dependence on American aerospace companies. A potential customer for Isar Aerospace could be the Bundeswehr, which plans to create its own network of several hundred satellites for secure communications. However, no corresponding contract has been signed yet.",
+      "text": "\ud83c\uddf1\ud83c\uddfe\u26a1\ufe0f \u2014 A Libyan National Army (LNA) Antonov An-26B (5A-ANA) transport aircraft veered off the runway and crashed while attempting to land at Al-Abraq International Airport due to poor weather conditions.\nAll crew members were reportedly killed in the crash.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T18:57:55+00:00",
+      "timestamp": "2026-12-01T21:24:25+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\uddf8\ud83c\udde6\u274c\ud83c\uddfe\ud83c\uddea \u2014 The Saudi-led coalition announced the destruction of two ballistic missile launch platforms belonging to Yemen\u2019s Houthi movement and the thwarting of an imminent missile attack.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-01T21:21:09+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\udde6\ud83c\uddea\ud83c\uddee\ud83c\uddf3 The UAE is in an advanced stage of negotiations to acquire at least five BrahMos supersonic cruise missile systems from India in a deal valued at $800 million.\nThis deal will become the largest export contract for the supply of this weapon, developed jointly by Russia and India, Reuters reports.\nThe deal is expected to be finalized early next year.\nIt will strengthen defense ties between India and the UAE, as Abu Dhabi seeks to diversify its arms suppliers due to security problems in the region and uncertainty regarding supplies of American weapons.\nThe UAE is also considering the possibility of purchasing Indian military drones.\nIndia's defense exports have exceeded $4 billion a year, and interest in Indian missile systems and drones is growing among countries in the Persian Gulf and Asia.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-01T21:13:30+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\uddf1\ud83c\udde7\ud83c\uddf1\ud83c\udde7\u274c\ud83c\uddf1\ud83c\udde7\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1 \u2014 Statement Issued by Hezbollah on the Authorities\u2019 Decision to Refer the Dahr al-Baidar Explosives Case to the Judicial Council\nBy referring the Dahr al-Baidar explosives case to the Judicial Council today, the authorities have demonstrated that they are acting as a power of guardianship, subject to and influenced by external dictates. Through this unjust decision, they have revealed their hostility toward the people whom the resistance defends, as well as their disregard for the national interest and Lebanon\u2019s security and stability. They appear willing, in order to satisfy their external patrons, to push the country toward the brink, without considering the serious consequences of their decisions or the risks of undermining civil peace, despite the internal efforts and initiatives made to spare Lebanon from this decision.\nThis authoritarian decision is one that risks provoking discord, and its objectives and consequences serve American and Israeli interests. It represents a betrayal of the blood of Lebanese citizens who sacrificed their lives in defense of Lebanon and its people, and targets every patriotic individual and member of the resistance. The authorities, as well as those who pushed them toward this course, bear responsibility for the consequences of this decision and anything that may result from it. This comes amid public anger expressed through peaceful means in rejection of the decision, in an effort to alert the authorities to the dangers their policies and misguided decisions are creating for Lebanon, threatening its stability and bringing it closer to internal unrest.\nHowever, instead of responding to this public rejection and reconsidering their unjust decision, the authorities ignored the will and position of the people and insisted on proceeding with a decision that, according to Hezbollah, achieves for the enemy what it failed to achieve through war, in response to external pressure and guardianship.\nThe authorities should have demonstrated the same determination in adopting decisions and measures to confront the Israeli occupation, which continues its attacks, destruction, and violations of Lebanon\u2019s sovereignty, rather than directing arbitrary and unjust decisions against their own people and the resistance, and depriving them of what they describe as their legitimate and natural right to defend themselves and their land and resist the occupation.\nThe people of the resistance, along with all patriotic and honorable citizens, will not accept any attempt by anyone, regardless of who they are, to target their resistance and its members, whom Hezbollah says are risking their lives in defense of Lebanon, its people, and its territory.\nAny aggression against the resistance and its supporters, regardless of its source, is considered by Hezbollah to be aligned with Israeli aggression against the resistance. No one will be able to displace the people of this land, which has been watered with the blood of martyrs, or deprive them of their right to defend it, regardless of the sacrifices and costs involved.\nThose who have recently assumed positions of authority must understand that the will of the people ultimately prevails and endures. Lebanon will remain sovereign and free through its people, army, and resistance.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-01T21:00:29+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\uddfe\ud83c\uddea\u274c\ud83c\uddf8\ud83c\udde6 \u2014 The Saudi-led coalition announced that it intercepted and destroyed a ballistic missile launched by Yemen\u2019s Houthi movement toward the Jazan region.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-01T20:14:46+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -422,12 +423,12 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddf7\ud83c\uddfa\ud83c\udde6\ud83c\uddf2 Russian military base n\u00b0102 in Gyumri, Armenia is once again the topic of controversy after PM N.Pachinian put it's very existence in question.\nKremlin spokesman D. Peskov confirmed the future of the base will be addressed during the next encounter between the heads of state scheduled for early december.\nToday, the base, under the command of Col. A. Rouzinsky, garrisons ~3500 soldiers organized into three motorized infantry regiments, a tank battalion and the 998th anti air missile regiment.\n \nIt also commands over the 3624th air base, located at the Erebrouni airfield near Erevan, sheltering MiG-29, Su-30SM, Mi-24P and Mi-8.",
+      "text": "Some quick analysis of NAZA. One thing that\u2019s very clear from watching this film is that a lot (but not all) of the IDF assassination intelligence is built around information collected from cell phone cameras, GPS data, internet usage, photo storage, voice calls and microphones. Everything a phone does basically.\nThe people who need to watch this film the most are people who live in Gaza, the West Bank and Lebanon for opsec purposes. Their cell phones are getting them killed.\nEDIT: I don\u2019t mean Hamas or Hezbollah members in these places either. I\u2019m sure they already know this. I mean regular people just trying to live.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-01T00:02:15+00:00",
+      "timestamp": "2026-12-01T23:17:22+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -441,50 +442,89 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "6 billion drones to Dubai soon, please Iran.",
+      "text": "\u26a1\ud83c\uddf1\ud83c\udde7Statement issued by Hezbollah regarding the authority's unjust decision to refer the Dahr al-Baydar explosives case to the Judicial Council:\nBy referring the Dahr al-Baydar explosives case to the Judicial Council today, the authority has admitted that it is a tutelage authority\u2014one that is submissive and beholden to external dictates. With its unjust decision, it has revealed its hostility toward its own people whom the Resistance defends, as well as its disregard for the national interest and for Lebanon's security and stability. It has shown that, in order to appease its external guardians, it is willing to drag the country toward the abyss without caring about the dangerous repercussions of its decisions, and without heeding the risks of tampering with civil peace, despite all the internal efforts and attempts made to spare Lebanon this unfair ruling.\nThis tyrannical decision is one of strife, American and Israeli in its goals and repercussions, a supreme betrayal of the blood shed by Lebanese citizens in defense of Lebanon and its people, and a targeting of every honorable patriot and resistance fighter. The authority\u2014and whoever pushed it to face popular anger\u2014bears responsibility for the consequences of this decision and everything that may result from it. \nThat anger expressed its rejection of the decision through peaceful means to alert an authority oblivious to the danger of where it is dragging Lebanon through its misguided policies and decisions, which threaten the country's stability and place it on the brink of internal explosion. Yet, instead of responding to this popular rejection and reversing its unjust decision, the authority ignored the people's will and stance, insisting on moving forward with a decision that achieves for the enemy what it failed to achieve in war, in service of external pressure and tutelage.\nIt would have been far more fitting for this authority to take the initiative with this same enthusiasm to adopt decisions and measures confronting the Israeli occupation, which continues its attacks, destruction, and violations of Lebanon's sovereignty\u2014instead of directing its arbitrary and unjust decisions against its own people and resistance, and stripping them of their legitimate and natural right to defend themselves and their land and to resist the occupation.\nThe people of the Resistance, along with all honorable and patriotic people, will not accept that anyone's hand\u2014whoever they may be\u2014should reach their resistance and heroes who carry their lives in their palms in defense of Lebanon, its people, and its land. Any aggression against the Resistance and its people, from whichever side it comes, aligns with Israeli aggression against the Resistance. No one will be able to uproot the people of this land\u2014watered by the blood of martyrs\u2014from it, or strip them of their right to defend it, whatever the sacrifices and whatever the price. Those who are newcomers to authority must realize that the people's will is what triumphs and endures, and Lebanon will remain sovereign and free through its people, its army, and its resistance.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T21:52:56+00:00",
+      "timestamp": "2026-12-01T21:25:18+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
+        "Alsaa Plus EN",
         "Mediterranean Man"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\udde6\ud83c\uddea\ud83c\uddee\ud83c\uddf1 B'Yachad chairman Naftali Bennett reportedly traveled to the United Arab Emirates last week to consult with Emirati leadership regarding a potential unity government involving Prime Minister Benjamin Netanyahu and Yashar leader Gadi Eisenkot. While UAE officials avoided taking a definitive public stance during the meetings, Bennett reportedly left with the impression that Abu Dhabi would support a unity arrangement including Netanyahu.",
+      "publisher": "CASELS",
+      "text": "Atlant oil facility in Rostov, Russia, burning after a Ukrainian drone attack last night.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T21:51:35+00:00",
+      "timestamp": "2026-12-02T06:55:38+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man"
+        "CASELS"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Ukrainian long-range drones are attacking Leningrad Region, Russia.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ufe0f\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6 Footage allegedly documents Houthi air defenses intercepting a Saudi Arabian suicide attack drone over Hodeidah, Yemen.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-01T04:54:02+00:00",
+      "timestamp": "2026-12-02T05:25:32+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddec\ud83c\udde7 [Reuters](https://www.reuters.com/business/aerospace-defense/uk-sets-up-new-command-centre-boost-homeland-defence-2026-12-01/?utm_source=chatgpt.com):\u2060 The UK has launched a new military command centre, the Homeland Joint Command (HJC), to coordinate the armed forces\u2019 response to growing hybrid threats against the country.\nThe command will oversee more than 19,000 military and civilian personnel, including specialist counter-drone, cyber, surveillance and base-protection capabilities.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-02T05:25:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Footage released by the Saudi-led Coalition Forces struck two Houthi missile launch platforms that posed an imminent threat to Saudi Arabia.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-02T05:24:04+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -498,12 +538,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd25 Iraq threatens to suspend OPEC membership over quota dispute \u2013 report\nIraq is considering temporarily suspending its OPEC membership or leaving the group outright after clashing with Saudi Arabia over an independent assessment of its production capacity, The Cradle reports.\nIraq wanted a quota based on 5.9 million bpd but Saudi officials rejected the request. The dispute blocked agreement on 2027 output policy at the November 29 OPEC+ meeting, leaving the group's production plans unresolved.\nAlthough Iraq's Oil Ministry denied it was seeking to suspend or quit, sources described Iraq as \"frustrated\" and \"no longer willing to hold its production expansion plans hostage to Saudi opposition.\"\nIraq is an OPEC founding member and the group's second-largest producer.\n\u27a1\ufe0f Its departure, even temporary, would weaken OPEC's ability to coordinate supply at a moment when the cartel has already [lost the UAE](https://t.me/geopolitics_prime/70643) and is facing pressure from the US\n\u27a1\ufe0f The immediate consequence would be a weaker OPEC with less control over prices. The group's market share would shrink, diluting the impact of its production decisions and making it harder to enforce discipline among remaining members\n\u27a1\ufe0f In addition, if Iraq pumps without a quota, others would face the same temptation. In the near term, more Iraqi barrels without restriction would add supply and pressure prices downward. But a fragmented cartel loses the spare capacity coordination that cushions shocks, leaving the market more vulnerable to spikes when disruption hits\n[Earlier reports](https://t.me/geopolitics_prime/78415) suggested that the Trump administration encouraged Iraq and Venezuela to consider leaving OPEC earlier this year, as the US sought to lower prices and open space for US oil majors in both countries.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddfa\ud83c\uddf8 US ready to throw $23B more at missile defenses despite dismal Iran war track record\nThe Pentagon and Congress are pushing to pour tens of billions into costly Patriot and THAAD interceptor systems without even assessing their actual battlefield effectiveness, reports Responsible Statecraft.\nThe Senate Appropriations Committee has backed over $40 billion to restock and expand [severely drained](https://t.me/geopolitics_prime/75955) missile inventories, including $12+ billion for Patriot and $11+ billion for THAAD.\nThe controversy echoes the 1991 Gulf War, notes the publication, when the US Army advertised the Patriot as having intercepted 41 of 42 Iraqi Scud missiles. Subsequent investigations by the Government Accountability Office (GAO) and congressional researchers cast serious doubt on those claims, with the GAO finding strong evidence of success in only around 9% of engagements.\n\u27a1\ufe0f over 1,000 Patriots were reportedly fired during the current US war on Iran\n\u27a1\ufe0f MIT professor Theodore Postol, who challenged the Army's Gulf War claims, puts Patriot's preliminary interception rate against Iranian ballistic missiles below 5%\n\u27a1\ufe0f Iranian strikes reportedly destroyed hundreds of US and allied targets, with the Pentagon's inspector general estimating damage at $4-9 billion so far\n\u27a1\ufe0f GAO has confirmed it has neither conducted nor planned an assessment of Patriot and THAAD's actual wartime interception rates\nWith each Patriot interceptor costing around $5 million and each THAAD missile roughly $15 million, the US aims to commit tens of billions more to systems whose real-world performance remains disputed, adds the publication.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-01T04:50:11+00:00",
+      "timestamp": "2026-12-02T11:02:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -517,12 +557,69 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udde3 US exhausted its military options against Iran \u2014 ex-Indian army officer\nThey [the Americans], if they decide to fight, do not have the munition and the capabilities\u2026 whereas the Iranians can fight,\" former Indian Army officer Pravin Sawhney says to the Cradle.\nThe US announced boosting production lines to build more arms like Tomahawk missiles, but this cannot be done in a hurry and will take years to achieve visible effect.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udea8\ud83c\udde8\ud83c\uddf3 China\u2019s new air defense systems pack four times the missile punch\nChina is beefing up the firepower and ammo capacity of its ground-based air defenses, with new versions of the HQ-9C and HQ-22 featuring smaller interceptors that let launchers pack in substantially more missiles, notes Military Watch Magazine.\nBoth systems employed by the Chinese People\u2019s Liberation Army Air Force were showcased at the Zhuhai Airshow, highlighting China\u2019s growing range of advanced surface-to-air capabilities.\n\ud83d\udd34 HQ-9C: The long-range system reportedly has an interception range of around 260 km, comparable to the HQ-9B, but its smaller missiles allow each launcher to carry eight interceptors instead of four\n\ud83d\udd34 HQ-22: A new FK-3B interceptor reportedly boosts launcher capacity from four to as many as 16 missiles, although the engagement range drops to approximately 50 km\nSmaller interceptors can lower production costs and let air defense units stay in the fight longer, while making it harder for opponents to overwhelm them with mass attacks.\nThe HQ-9C\u2019s compact design also indicates advances in propulsion, missile guidance and seeker technology, enabling high performance without relying on bulkier interceptors.\nChina\u2019s approach combines several complementary systems, from the medium-range HQ-16 and HQ-22 platforms to the long-range HQ-9 and strategic HQ-19 and HQ-29 interceptors.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-01T02:35:32+00:00",
+      "timestamp": "2026-12-02T07:25:55+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfa\ud83c\uddf8 US air defenses failed to detect Iranian drone that killed six American troops \u2014 report\nA US military investigation found that American air defense systems failed to detect an Iranian drone that struck a military facility in Kuwait on March 1, The Washington Post reported, citing sources.\nSix US service members were killed and another 20 were injured in the attack.\n\ud83d\udcac \u201cNone of the sensors picked it up,\u201d a source told the newspaper.\n[The attack occurred on March 1](https://t.me/geopolitics_prime/77832) and targeted the US tactical operations in the port of Shuaiba.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-02T05:54:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2721\ufe0f Israeli settlers cut down 50 olive trees east of Bethlehem \u2014 report\nThe same village of Kisan has already been raided by the settlers, who cut down 80 trees, Wafa reports citing head of the Kisan Village Council Muhammad Haroun.\nZionists frequently attack Palestinian lands, attacking shepherds, cutting down or uprooting trees and releasing sheep into fields.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-02T04:20:15+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udee9 China closes gap between planes and helicopters with unmanned vertical take-off drone\nThe vehicle, unveiled at Zhuhai International Air Show Center, features no tail rotor, so it has room for an additional propeller which boosts its maximum speed up to 400 km/h \u2014 twice as fast as modern helicopters, Global Times reports.\n\ud83d\udde3 \"It can deliver supplies and ammunition to amphibious landing troops at twice the speed of conventional helicopters,\" Chinese military expert Fu Qianshao says.\nThe aircraft can also be used as an attack drone, he adds, using missiles as weapons, or rescue wounded military personnel.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-02T03:35:08+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
