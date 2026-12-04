@@ -1,16 +1,73 @@
 {
-  "generated_at": "2026-12-03T13:32:44.166110+00:00",
+  "generated_at": "2026-12-04T08:25:16.532962+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nLOS ANGELES, CA, Friday, December 4, 2026 through Friday, December 4, 2026 Local\nFacility: ZLA",
+      "text": "FAA SECURITY TFR\nLos Angeles, CA, Friday, December 4, 2026 through Friday, December 4, 2026 Local\nFacility: ZLA",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/04/2026",
+      "location": "ZLA CA",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nKilleen, TX\nFacility: ZHU",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
       "severity": "critical",
       "icon": "\ud83d\udea8",
       "timestamp": "12/03/2026",
-      "location": "ZLA CA",
+      "location": "ZHU TX",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nMemphis, TN, Saturday, December 5, 2026 Local\nFacility: ZME",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/03/2026",
+      "location": "ZME TN",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, December 6, 2026 through Sunday, December 6, 2026 Local\nFacility: ZAB",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/03/2026",
+      "location": "ZAB AZ",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -135,6 +192,25 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5460\r\nIssue Time: 2026 Dec 04 0430 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 04 0429 UTC\nValid To: 2026 Dec 04 2359 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-04 04:30:03.690",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTEF3\r",
       "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3783\r\nIssue Time: 2026 Dec 03 1209 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3782\nBegin Time: 2026 Nov 29 1320 UTC\nYesterday Maximum 2MeV Flux: 2425 pfu\nMax time: 2026 Dec 02 1305 UTC",
       "source": "NOAA Space Weather",
@@ -211,25 +287,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3781\r\nIssue Time: 2026 Dec 01 0501 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3780\nBegin Time: 2026 Nov 29 1320 UTC\nYesterday Maximum 2MeV Flux: 2194 pfu\nMax time: 2026 Nov 30 1520 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-01 05:01:48.073",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "text": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv\nThe volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
       "source": "BBC",
@@ -237,7 +294,7 @@
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-03T12:24:39+00:00",
+      "timestamp": "2026-12-03T22:21:29+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -251,12 +308,12 @@
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 Iran\u2019s Foreign Ministry has issued an urgent statement on the U.S. naval blockade:\n\u2018The Islamic Republic of Iran considers any naval military blockade\u2014including the obstruction or restriction of the routine access of vessels to the ports and coasts of the Islamic Republic of Iran, or the forcible prevention of the export of oil and other goods originating from Iran\u2014to be a blatant attack on the national sovereignty and legitimate rights of the Iranian nation. \nThe security of the Persian Gulf and the Gulf of \u200b\u200bOman, including the Strait of Hormuz, cannot be defined selectively at the expense of depriving a littoral state of its fundamental security interests. Freedom of navigation and the right to sell oil must be respected for all regional countries; it is unacceptable to deprive a nation of its legal rights through the use of force.\nBy resorting to force and other aggressive measures\u2014including economic sanctions and naval blockades\u2014the U.S. regime has clearly and gravely violated Paragraph 4 of Article 2 of the United Nations Charter, as well as the rights of the Iranian nation. \nThese U.S. actions, which are designed and implemented as part of a hostile and unlawful policy, constitute an act of aggression under international law\u2014specifically UN General Assembly Resolution 3314. \nConsequently, countering such actions is an inherent right of the Islamic Republic of Iran under Article 51 of the UN Charter.\nThe prohibition against the use of force and military aggression constitutes a *jus cogens* (non-negotiable) norm. All states, including the littoral states of the Persian Gulf, have a responsibility not only to explicitly condemn this violation by the U.S. but also to refrain from any cooperation or participation in the planning, execution, or continuation of such aggressive acts. It is evident that any country that assists or participates in the implementation of the U.S.\u2019 aggressive naval blockade, as well as the regime\u2019s aggressive economic policies against the Iranian nation, cannot evade responsibility for the consequences of its wrongful act. \nUnder international law, the Islamic Republic of Iran is entitled to take all necessary measures to defend its national interests and security.\u2019",
+      "text": "\u2014 \ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7/\ud83c\udde7\ud83c\udded NEW: Almost two weeks after the event, U.S. officials admitted to the New York Times that Iranian drones destroyed a MIM-104 \u2018Patriot\u2019 radar at an airbase in Bahrain on the 21st of November",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-02T18:55:09+00:00",
+      "timestamp": "2026-12-03T15:09:25+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -270,12 +327,12 @@
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7 NEW: Israel conducted the first flight-test of an \u2018Arrow-4\u2019 interceptor missile, designed to deal with advanced threats such as Iranian cluster warheads or maneuverable warheads outside the atmosphere",
+      "text": "\u2014 \ud83c\uddf8\ud83c\udde6/\ud83c\uddfe\ud83c\uddea NEW: High rise buildings in Riyadh, Saudi Arabia, were directly struck by Yemeni cruise missiles\nThis war could not be going worse for Saudi Arabia.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-02T15:13:11+00:00",
+      "timestamp": "2026-12-03T14:27:39+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -283,6 +340,44 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddf8\ud83c\uddfe/\ud83c\uddf8\ud83c\udde6/\ud83c\uddfe\ud83c\uddea NEW: The Syrian Ministry of Defense announces that several high-ranking officers were killed in Saudi Arabia during an \u2018accident at a naval base\u2019\nAFP disputes the claim, and reports that the Syrian officers were killed by an Ansarallah ballistic missile strike at the base, which the Syrians were visiting during a training exercise.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-03T14:20:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Polish Foreign Minister Sikorski:\nWe need civil protection. Go to Finland, take a look at what the Finns have done over decades.\nThey have shelters for the entire population of Helsinki so that if they are hit by cruise missiles or worse, they have a hiding place.\nWe have neglected doing it. We've only started doing it now.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T07:52:20+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -345,32 +440,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[At least 9 reported killed across Ukraine, while Russia downs near-record number of drones](https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2)\nAt least nine civilians across Ukraine were reported killed on Saturday, while Russia said it downed a near-record number of Ukrainian drones during the night. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://apnews.com/article/russia-ukraine-war-drones-kyiv-moscow-strike-attack-7b90073462b64e1936285ec6bcf62cd2)\napnews\u200b.com \u2022 Nov 28, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-28T15:44:47+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "All infrastructure in the Middle East would be destroyed if Iran\u2019s energy sites were attacked, Chief of Staff Ali Abdollahi stated.\n\u201cIf they attack our oil refineries, we will strike the regional infrastructure in such a way that closing the Strait of Hormuz would be pointless because there would be nothing to export from the Persian Gulf,\u201d the Young Journalists Club (YJC) news agency quoted him as saying.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8 \u2014 President Donald Trump:\nYou're going to see our country continue, maybe like a rocket ship.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-02T19:32:03+00:00",
+      "timestamp": "2026-12-03T20:18:58+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -378,75 +454,18 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 \u2014 Launch of 3 ballistic missiles from Jask toward targets near the Strait of Hormuz.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-02T15:15:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddf7\ud83c\uddfa\ud83c\uddee\ud83c\uddf7 \u2014 NEW: Russian missile experts are helping Iran build key components of intercontinental ballistic missiles that could eventually put the United States and all of Europe within range, according to Western officials cited by The Wall Street Journal.\nEngineers from Russia's state-owned space firm Roscosmos, its rocket-making units, and the country's arms-export agency are working with Iranian officials to master the technology behind the RD-250 engine \u2014 a Soviet-designed engine that powers some Russian and North Korean ICBMs \u2014 with specialists from NPO Energomash providing technical support and Russian companies supplying critical materials.\nIran obtained information on the RD-250 from North Korea in 2011 but struggled to reverse-engineer it, first testing the engine in March 2025. Senior Iranian missile and space officials also traveled to Russia in late June for a joint project on Iran's Simorgh space-launch vehicle and its planned successor, Sarir, which one Western official said would give Iran its fastest path to a missile threatening the U.S.\nUS officials said Moscow is not moving quickly to hand over all the know-how Iran would need, and that an Iranian ICBM could still be years away. There is no evidence Russia is helping with guidance systems or heat shielding, and US and Israeli strikes have damaged Iran's missile program and supply chains. Secretary of State Marco Rubio told reporters: \"There's nothing that any country is doing for Iran that's going to help them change the dynamic of the fight.\"\n\u2b50 Follow",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-02T15:04:34+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8According to a report by the New York Times, based on information provided by U.S. officials, the United States has lost 69 drones since the start of the war with Iran, including 51 MQ-9 Reapers and 18 MQ-1 Gray Eagles. \nThe Reaper losses are equivalent to approximately one-quarter of the entire fleet. The cost of each aircraft exceeds 20 million dollars. In November, Iran struck at least 15 commercial ships and destroyed the radar of a U.S. Patriot air defense battery in Bahrain.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-03T10:31:16+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\uddfb\ud83c\udded\ud83c\uddf9 Salvadoran Air Force MD-500 attack helicopters carried out strikes against Haitian gang members in Port-au-Prince, using machine guns and 70 mm rockets.\nThe attack took place in Carrefour, with gang leader Krisla reportedly being the target.",
+      "text": "\u203c\ufe0fThe Sverdlov plant in Dzerzhinsk, Russia's Nizhny Novgorod region, came under drone attack overnight. Established in 1916 and employing around 5,000 people, the facility is one of Russia's largest manufacturers of industrial and military explosives. It plays a major role in Russia's ammunition production and is subject to extensive international sanctions.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-03T04:07:39+00:00",
+      "timestamp": "2026-12-04T06:00:37+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -460,12 +479,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddf0\ud83c\uddfc\ud83c\uddee\ud83c\uddf7ABC: A U.S. Army investigation into the Iranian drone strike in Kuwait that killed six U.S. soldiers has recommended no disciplinary action. \nThe investigation into the incident shows that soldiers received no advance warning of the incoming strike alongside air defence failures.",
+      "text": "Multiple explosions were reported earlier tonight at the Temryuk Commercial Sea Port in Russia\u2019s Krasnodar Krai, with residents alleging significant air defense activity and damage to at least one cargo vessel at the port, the result of a major drone attack by Ukraine. The Port of Temryuk and other coastal sites on the Taman Peninsula are strategically important for supplying Russian-occupied Crimea.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-03T04:07:21+00:00",
+      "timestamp": "2026-12-04T05:44:25+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -479,12 +498,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8 Over the past 24 hours, 12 US military cargo planes from Ramstein have landed at different locations across the GCC.\nFlight tracking data shows four US Air Force C-17A Globemaster III cargo planes currently in the air. Two are heading towards the Gulf, and two are returning from the GCC to their bases in Europe.\nMeanwhile, three US Air Force refueling tankers from Al Udeid Air Base, two KC-46A Pegasus and one KC-135R Stratotanker, are circling over the Persian Gulf and the UAE.",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfaRussian drones struck an energy plant in Ukraine\u2019s Kherson region this evening. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-03T04:07:01+00:00",
+      "timestamp": "2026-12-04T05:44:14+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -498,12 +517,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1 Israel expands shadow military alliance network across five new countries - report\nSince October 7, 2023, the IDF has been building up its military footprint with international partners beyond publicly acknowledged alliances, reports Israeli media, citing a senior IDF general.\n\ud83d\udd0a\u201cWe have established covert cooperation with more than five new countries,\u201d Maj. Gen. Hidai Zilberman, head of the IDF Planning Directorate, revealed at a Defense Tech conference.\nThe general also disclosed that he had signed a major military cooperation agreement with Moroccan counterparts during a visit to the North African country.\nHe outlined the military's key priorities:\n\ud83d\udd34 stockpiling weapons and ammunition to sustain prolonged warfare and keep troops and aircraft combat-ready\n\ud83d\udd34 expanding domestic arms production, with the ability to ramp up output during a conflict\n\ud83d\udd34 preparing for emerging threats, including drone swarms and advances in electronic warfare\n\ud83d\udd34 strengthening capabilities in space, cyber, electromagnetic warfare and AI\nThe IDF is reportedly working across three planning horizons: immediate readiness, force reconstruction for 2027\u20132030, and longer-term military development extending into 2035.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udd25 Hezbollah fighters gather to streets of Beirut after soldiers beat teenager\nThe situation in the capital of Lebanon is heating up after Lebanese soldiers attacked a teenage boy carrying a Hezbollah flag.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-03T10:18:01+00:00",
+      "timestamp": "2026-12-04T02:31:58+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -517,12 +536,50 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcc9 Japan plans to cut ground force as recruits grow scarce\nJapan is preparing to lower the authorized size of its Ground Self-Defense Force by roughly 10,000 troops over the next decade, the South China Morning Post reports. The current level is 149,000.\n\ud83d\udd34 The proposal is driven by chronic recruitment shortages and a shrinking young population. More than 20,000 positions sit vacant, leaving staffing at about 86 percent, and the recruiting pool keeps contracting as Japan's population ages\n\ud83d\udd34 Drones and artificial intelligence are meant to absorb some of the functions that soldiers currently perform, allowing a smaller ground force to keep watch over the security challenges\nHowever, the proposed cuts may deliver a painful economic blow to rural municipalities as military bases sustain local economies in many of them and a smaller troop presence could accelerate depopulation there.\nThe US, meanwhile, wants Japan to boost defense investments in the upcoming five-year plan, as the Trump administration calls on its allies to allocate 3.5% of GDP to the military. Japan, however, aims to cap defense expenditures below $373 billion to avoid a tax increase.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udd0d US attack on Iran has no goal and no plan \u2014 House Democrats leader\n\ud83d\udde3\"The reckless and costly war of choice in Iran needs to end. It should never have started\u2026 It's been a disaster for the American people, both in terms of undermining our country's national security and, of course, skyrocketing gas prices, food prices and diesel prices,\" leader of the Democrats in the House Of Representatives Hakeem Jeffries says.\nThe Iran war also has no exit strategy, he adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-03T04:47:01+00:00",
+      "timestamp": "2026-12-04T01:01:58+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udd0d Saudi Arabia possibly using Ukrainian drones in Yemen \u2014 report\nThe videos from the region circulating online suggest the coalition is using FP-1 and FP-2 drones made in Ukraine, Clash Report says.\nThough, no official statements came, footage shows possible use of the UAVs to strike the Houthi positions.\nIn March 2026, Zelensky said Ukraine and Saudi Arabia signed a defense cooperation agreement, and that Ukraine was to send specialists to the kingdom to help intercept Iranian-made drones.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-03T22:41:56+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2708\ufe0fChina\u2019s AVIC company showcases cutting-edge LDMF light fighter\nThe corporation showed two models \u2014 a crewed and uncrewed one \u2014 with both labelled \"Light Dual Mode Fighter\".\nNo specifications were published but the available information suggests the aircrafts have internal weapon bays under the fuselage, possibly for short-range missiles.\nThe shape of the models matches the stealth layout of China\u2019s fifth-generation fighters.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-03T21:07:04+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
