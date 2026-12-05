@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-05T07:54:22.876746+00:00",
+  "generated_at": "2026-12-05T16:58:28.835562+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 12, 2026 through Tuesday, December 15, 2026 Local\nFacility: ZMA",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/05/2026",
+      "location": "ZMA FL",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nMIAMI, FL, Friday, December 11, 2026 through Wednesday, December 16, 2026 Local\nFacility: ZMA",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/05/2026",
+      "location": "ZMA FL",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nKapolei, HI, Thursday, December 10, 2026 Local\nFacility: ZHN",
@@ -313,34 +351,35 @@
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-05T03:57:42+00:00",
+      "timestamp": "2026-12-05T12:28:39+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
       "verified_sources": [
         "BBC World News",
-        "Mediterranean Man"
+        "CASELS",
+        "Geopolitics Prime"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 3
     },
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 WATCH: Alleged footage shows the downing of an American F-16 fighter jet in the Strait of Hormuz by Iranian air defenses",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf7/\ud83c\uddee\ud83c\uddf1 Reporter: \u2018Does a new government in Israel, Benjamin Netanyahu not being on the scene, change anything for Iran?\u2019\nAraqchi: \u2018I don't think so, we don't care who is running Israel.\u2019",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:40:02+00:00",
+      "timestamp": "2026-12-05T14:40:34+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "Geopolitics Prime",
+        "Clash Report",
         "Middle East Spectator"
       ],
       "verified_source_count": 2
@@ -348,32 +387,12 @@
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 BREAKING: The Pentagon believes the F-16 jet was shot down by an Iranian surface-to-air missile \u2013 Washington Post / CNN",
+      "text": "\u2014 \ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 NEW: The IRGC has released footage of capturing the \u2018Corsair\u2019 unmanned naval drone",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:28:02+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Geopolitics Prime",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 BREAKING: A U.S. F-16 fighter jets crashed into the Strait of Hormuz earlier today; the pilot was rescued by an unmanned naval vessel \u2013 Wall Street Journal",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:10:41+00:00",
+      "timestamp": "2026-12-05T14:02:50+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -386,39 +405,40 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7/\ud83c\uddf8\ud83c\uddfe NEW: The Islamic Resistance Front in Syria has now officially claimed responsibility for the operation in Daraa Province, which downed an Israeli drone and targeted a helicopter and several Israeli military vehicles",
+      "publisher": "Clash Report",
+      "text": "Q: Does a new government in Israel, Benjamin Netanyahu not being on the scene, change anything for Iran?\nAraghchi: Well, I don't think so, and we don't care who is running Israel.\n[READ MORE](https://clashreport.com/world/articles/araghchi-new-israeli-government-iran-s6vr1bnpskg)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T17:40:40+00:00",
+      "timestamp": "2026-12-05T14:37:11+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
+        "Clash Report",
         "Middle East Spectator"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf1/\ud83c\uddf8\ud83c\uddfe NEW: Resistance fighters are also launches RPGs at Israeli military positions and vehicles in the occupied Golan Heights",
+      "publisher": "Clash Report",
+      "text": "Iran\u2019s Foreign Minister Abbas Araghchi:\nNobody can tell us not to defend ourselves.\nWhen you have a full-scale war, when we are bombed on a daily basis, we retaliate, and sometimes maybe one rocket goes out of hand.\n[READ MORE](https://clashreport.com/world/articles/araghchi-new-israeli-government-iran-s6vr1bnpskg)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T13:18:33+00:00",
+      "timestamp": "2026-12-05T14:27:35+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Middle East Spectator"
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -482,6 +502,25 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 \u2014 Iran\u2019s top military command claims the US F-16 that crashed near the Strait of Hormuz was mistakenly struck by a missile fired from another American F-16.\nTehran blamed a major targeting error and misidentification by CENTCOM, alleging confusion within the US military\u2019s command structure.\nThe claim remains unverified. CENTCOM says the cause of the crash is under investigation. The pilot was rescued and is in good condition.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-05T10:00:06+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
       "text": "\ud83c\uddee\ud83c\uddf7\u2694\ufe0f\ud83c\uddfa\ud83c\uddf8 A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat. \nThe cause of the crash remains unknown.\nSource: WSJ\n\ud83d\udd17 [Clash Report](https://x.com/clashreport/status/2128988615208292384)",
       "source": "Telegram",
       "source_type": "telegram",
@@ -501,7 +540,7 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddea\u274c\ud83c\uddf8\ud83c\udde6 Missile launches from Yemen (Ansarllah) towards Saudi capital Riyadh",
+      "text": "\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddea\u274c\ud83c\uddf8\ud83c\udde6 Missile launches from Yemen (Ansarllah) towards Saudi capital Riyadh\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -577,6 +616,25 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
+      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\uddfe\ud83c\uddee\ud83c\uddf1 events now:\nIsraeli media: The army is preparing to begin sweeping operations in the area it targeted yesterday in southern Syria\nA large Israeli military force consisting of 14 vehicles, two tanks, two excavators, and more than 100 soldiers is opening a road toward the location where clashes occurred yesterday near the border strip with the occupied territories, while helicopters are flying over the area.\nDaraa 24 Network: Clashes have resumed between armed groups and Israeli occupation forces in the same area that witnessed clashes yesterday in the countryside of Daraa, coinciding with the occupation forces bringing in military reinforcements to the area.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-05T10:07:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
       "text": "\u26a1\ufe0f\ud83c\uddf3\ud83c\uddf1\ud83c\uddf0\ud83c\uddf5 Our dutch admin is reportedly \"very jealous\" as his Spotify\u2122\u2122\u2122 Wrapped\u2122\u2122\u2122 did not declare him as the audio twin of the allegedly only person allowed to use Spotify\u2122\u2122\u2122 in North Korea, its Supreme Leader Kim Jong Un.\nHe officially requests Benjamin Netanyahu in person to declare Sweden as a Khamas hideout and start \"bombing the shit out of it\" to take revenge.\nThe SS George Droid\u2122 and SS Kirkunator\u2122 have been deployed.",
       "source": "Telegram",
       "source_type": "telegram",
@@ -605,13 +663,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "BBC World News",
         "Mediterranean Man"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -634,41 +691,24 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\uddfe\ud83c\uddee\ud83c\uddf1Israeli occupation helicopters drop thermal grenades in the airspace of the buffer zone in Daraa Governorate.",
+      "publisher": "CASELS",
+      "text": "A US F-16 fighter jet crashed near the Strait of Hormuz, CBS News reports. The Pentagon suspects an Iranian missile may have downed it. An uncrewed Saronic Corsair boat rescued the pilot.\nTrump commented, saying nobody knows for sure what happened to the F-16, but the pilot is in excellent shape.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T15:26:02+00:00",
+      "timestamp": "2026-12-05T08:01:08+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
       "verified_sources": [
-        "Mediterranean Man"
+        "BBC World News",
+        "CASELS",
+        "Geopolitics Prime"
       ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\uddfe\ud83c\uddee\ud83c\uddf1A military helicopter was attacked by an anti-aircraft missile by militants in southern Syria near the Golan.\n4 militants killed by Israeli army fire after approaching the security zone in southern Syria.\nHebrew Channel Kan:\nThe Israeli army has raised the alert level within the security belt in Syria, and combat helicopters have been called to the scene of the incident and are preparing to attack. Settlers in several Golan settlements were asked to stay in their homes.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T15:19:00+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
+      "verified_source_count": 3
     },
     {
       "title": "Telegram",
@@ -787,12 +827,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8 US soldiers blow apart Army\u2019s account of Iranian drone strike in Kuwait\nSurvivors of the retaliatory [Iranian attack](https://t.me/geopolitics_prime/77832) that targeted US tactical operations at the industrial port of Shuaiba have exposed major shortcomings in the military\u2019s defenses, reports AP.\nThe March 1 attack killed six American soldiers and wounded 35.\nInterviews with soldiers and their sworn statements, included in a redacted copy of the investigation, reportedly contradict key findings in the Army\u2019s internal review.\nSurvivors exposed:\n\ud83d\udd34 inadequate defenses: the facility was poorly fortified against drone attacks; commanders had underestimated the Iranian threat\n\ud83d\udd34 failed detection: the Army acknowledged that its radar system [did not detect the incoming drone](https://t.me/geopolitics_prime/78618), but maintained that it had made every effort to protect personnel\n\ud83d\udd34 medical failures: a lack of immediate professional medical care for the wounded\nThe Army\u2019s full review remains unpublished, with survivors and relatives of those killed seeking accountability and answers about why troops were stationed at such a vulnerable location without adequate protection.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddf8\ud83c\uddfe\ud83d\udd25 Damascus scrambles for US backing as Israel escalates operations near Golan\nSouthern Syria has witnessed an sharp escalation of Israeli artillery attacks over the past 24 hours.\n\ud83d\udd34 IDF shelled the outskirts of Jubata al-Khashab village in northern Quneitra province, Syrian media reported\n\ud83d\udd34 vicinity of Wadi al-Raqad in western Daraa was shelled\n\ud83d\udd34 artillery attack targeted area around al-Mantara Dam in central Quneitra \nIsraeli helicopters also engaged a group of [six armed individuals](https://t.me/geopolitics_prime/78726?single) near the village of Abidin in Daraa, near the Israeli military's Golan Heights \u201csecurity zone.\u201d\n\ud83d\udd34 an IDF Apache helicopter was hit by small-arms fire and IDF quadcopter drone downed\n\ud83d\udd34 all six individuals were killed; their identity and affiliation is unknown\nIsrael stated it would continue operating in its self-declared \u201csecurity zone.\u201d\nIn response, Syria reaffirmed its commitment to de-escalation along the disengagement line, according to Syria's Foreign Ministry as cited by SANA.\n\ud83d\udd34 an investigation has been launched to identify who was behind the armed group\n\ud83d\udd34 emergency communication channels have been opened with the US and international mediators to address the situation\nSince the US- backed ouster of Bashar al-Assad in late 2024, Israel has established a de facto security zone in southern Syria, where its forces regularly [patrol](https://t.me/geopolitics_prime/76551).\nDamascus has repeatedly demanded that Israeli forces withdraw to the buffer zone separating Syria from the Israeli-occupied Golan Heights.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T05:58:01+00:00",
+      "timestamp": "2026-12-05T12:08:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -806,90 +846,33 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcf9 Footage of alleged strikes against US F-16 jet surface\nWhile US President Donald Trump said no one knows exactly what happened, CNN reported the aircraft was shot down by an surface-to-air missile.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 Iran claims US F-16 downed by friendly fire due to \u2018serious operational error\u2019\nThe US fighter jet [that crashed](https://t.me/geopolitics_prime/78736) near the Strait of Hormuz was hit by a missile fired from another American F-16, PressTV cites Iran\u2019s highest operational command as stating.\nIranian air defense systems had gathered technical data confirming the incident, Col. Ebrahim Zolfaghari, spokesman for Iran\u2019s Khatam al-Anbiya Central Headquarters, is cited as saying.\nAvailable evidence indicates that \u201cserious operational error and misidentification\u201d in US targeting and command-and-control systems had led the \u201cdesperate and exhausted\u201d US military to mistakenly target its own aircraft, he added.\nThe statement follows reports that an American F-16 [crashed](https://t.me/geopolitics_prime/78737?single) near the strategic waterway on Dec. 4.\nUS officials suspect an Iranian surface-to-air missile was responsible, according to The Washington Post, while The Wall Street Journal said the aircraft had been conducting a mission in the area.\nThe pilot was rescued \u201cfollowing an emergency ejection near the coast of Oman,\u201d according to a CENTCOM statement.\nThe US Department of War has yet to publicly establish the cause of the crash.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T00:03:23+00:00",
+      "timestamp": "2026-12-05T10:46:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
       "verified_sources": [
-        "Geopolitics Prime",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\u2708\ufe0fA US fighter jet crashes in Strait of Hormuz\nThe pilot of an F-16 jet was rescued via a Saronic Corsair drone boat, the Wall Street Journal reports.\nThe US military gives no cause of the incident, it adds, noting American officials say it\u2019s too early to tell how the nation might react.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:13:07+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Geopolitics Prime",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcca Half of young Americans view Israel as enemy \u2014 survey\nThe findings of The 2026 Reagan National Defense Survey show \"a clear generational divide,\" Times of Israel reports:\n\ud83d\udd34 Half of respondents aged 18-29 said they view Israel as an enemy\n\ud83d\udd34 60% from the same group oppose sending US weapons to Israel\n\ud83d\udd34 Just 43% of them think Israel\u2019s security matters to US security\n\ud83d\udd34 Overall, 58% of US citizens view Israel as an ally, while last year the figure stood at 66%\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T21:45:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
+        "BBC World News",
+        "CASELS",
         "Geopolitics Prime"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 3
     },
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd0d Eisenkot meets Israeli top security chiefs to possibly discuss Iran \u2014 report\nThe meeting was held at the Kirya military HQ, Times of Israel reports, and included:\n\ud83d\udd34 The opposition leader Gadi Eisenkot, currently holding the mandate to form the country\u2019s next government\n \n\ud83d\udd34 Mossad chief Roman Gofman\n\ud83d\udd34 IDF Chief of Staff Lt. Gen. Eyal Zamir\n\ud83d\udd34 Chief of the Military Intelligence Directorate Maj. Gen. Shlomi Binder\n\ud83d\udd34 Defense Minister Israel Katz\nThe discussion was held partly at Eisenkot\u2019s request and partly at Benjamin Netanyahu\u2019s, the report adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\udde8\ud83c\uddf3China spearheads space warfare capabilities with latest satellite launch - report\nChina has taken a potentially game-changing step in military space technology, testing an orbital weapon designed to intercept missiles launched from Earth, Reuters reports, citing sources.\nChina is believed to have attempted to destroy a mid-flight missile using a projectile fired from the Shiyan-33 satellite in a trial in late October.\nKey details:\n\ud83d\udd36 China\u2019s test reportedly involved a satellite named Shiyan-33\n\ud83d\udd36 It was launched aboard a Long March-2C rocket from China\u2019s Jiuquan Satellite Launch Center in March\n\ud83d\udd36 Chinese state media described Shiyan-33\u2019s mission as \u00abscientific experiments related to space environment exploration\u00bb\n\ud83d\udd36 The test reportedly alarmed US officials, who identified the satellite as a potential space weapon\n\ud83d\udd36 Radar data recorded a series of altitude adjustments by the satellite around the time of the test, indicating sophisticated maneuvering capabilities\n\ud83d\udd36 Even an unsuccessful interception attempt would have ostensibly provided China\u2019s military with valuable data for developing orbital weapons systems\nThe report lands as the Trump administration pursues its own [Golden Dome](https://t.me/geopolitics_prime/75757) missile defense project, envisioning hundreds or thousands of orbital interceptors.\nYet the ambitious US initiative is facing [serious financial](https://t.me/geopolitics_prime/70073) and technical hurdles, as estimates of its long-term costs range from $1.2 trillion to $3.6 trillion.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T20:49:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 Pentagon prepares to exempt defense contractors from ban on Chinese critical minerals\nThe US Department of Defense has told defense contractors it plans to issue waivers allowing them to continue sourcing Chinese critical minerals after White House restrictions take effect on January 1, Bloomberg reports.\n\ud83d\udd34 Suppliers have warned the Pentagon they cannot deliver missiles and ammunition without access to Chinese rare earths, highlighting the US military\u2019s continued dependence on Chinese supply chains\n\ud83d\udd34 Washington says it remains committed to reducing that dependence but can grant exemptions under an executive order signed by Trump\nThe move underscores the limits of US efforts to decouple its defense industry from China, as American weapons production remains reliant on critical materials from its strategic rival.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T18:37:01+00:00",
+      "timestamp": "2026-12-05T10:05:28+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
