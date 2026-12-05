@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-05T16:58:28.835562+00:00",
+  "generated_at": "2026-12-05T23:05:10.715395+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nLaurel, MD, Sunday, December 6, 2026 through Monday, December 7, 2026 Local\nFacility: ZDC",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/05/2026",
+      "location": "ZDC MD",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 12, 2026 through Tuesday, December 15, 2026 Local\nFacility: ZMA",
@@ -117,44 +136,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nKilleen, TX\nFacility: ZHU",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/03/2026",
-      "location": "ZHU TX",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMemphis, TN, Saturday, December 5, 2026 Local\nFacility: ZME",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/03/2026",
-      "location": "ZME TN",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, December 6, 2026 through Sunday, December 6, 2026 Local\nFacility: ZAB",
       "source": "FAA",
       "source_type": "official",
@@ -175,25 +156,6 @@
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nMIAMI, FL, Sunday, December 6, 2026 through Wednesday, December 9, 2026 Local\nFacility: ZMA",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/02/2026",
-      "location": "ZMA FL",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 5, 2026 Local\nFacility: ZMA",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
@@ -245,6 +207,25 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5462\r\nIssue Time: 2026 Dec 05 2211 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 05 2210 UTC\nValid To: 2026 Dec 06 1200 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-05 22:11:38.113",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -325,25 +306,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3782\r\nIssue Time: 2026 Dec 02 1046 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3781\nBegin Time: 2026 Nov 29 1320 UTC\nYesterday Maximum 2MeV Flux: 4648 pfu\nMax time: 2026 Dec 01 1545 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-02 10:46:18.520",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "text": "Pilot rescued after US fighter jet downed in Strait of Hormuz\nDonald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "source": "BBC",
@@ -351,87 +313,26 @@
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-05T12:28:39+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
-      "verified_sources": [
-        "BBC World News",
-        "CASELS",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 3
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddee\ud83c\uddf7/\ud83c\uddee\ud83c\uddf1 Reporter: \u2018Does a new government in Israel, Benjamin Netanyahu not being on the scene, change anything for Iran?\u2019\nAraqchi: \u2018I don't think so, we don't care who is running Israel.\u2019",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T14:40:34+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Clash Report",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 NEW: The IRGC has released footage of capturing the \u2018Corsair\u2019 unmanned naval drone",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T14:02:50+00:00",
+      "timestamp": "2026-12-05T19:04:15+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Middle East Spectator"
+        "BBC World News"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Q: Does a new government in Israel, Benjamin Netanyahu not being on the scene, change anything for Iran?\nAraghchi: Well, I don't think so, and we don't care who is running Israel.\n[READ MORE](https://clashreport.com/world/articles/araghchi-new-israeli-government-iran-s6vr1bnpskg)",
+      "text": "Hegseth:\nThe Biden administration in this regard took a nap. No hypersonics. \nWhen we showed up, there wasn't a single one-way attack weaponized drone in our inventory.\nSupply chains moved overseas. They debated weaponizing space while our adversaries just went and did it. Everything delayed. No urgency. \nThey offshored. They outsourced, creating massive liabilities and limitations.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T14:37:11+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Clash Report",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Iran\u2019s Foreign Minister Abbas Araghchi:\nNobody can tell us not to defend ourselves.\nWhen you have a full-scale war, when we are bombed on a daily basis, we retaliate, and sometimes maybe one rocket goes out of hand.\n[READ MORE](https://clashreport.com/world/articles/araghchi-new-israeli-government-iran-s6vr1bnpskg)",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T14:27:35+00:00",
+      "timestamp": "2026-12-05T22:11:49+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -502,12 +403,12 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 \u2014 Iran\u2019s top military command claims the US F-16 that crashed near the Strait of Hormuz was mistakenly struck by a missile fired from another American F-16.\nTehran blamed a major targeting error and misidentification by CENTCOM, alleging confusion within the US military\u2019s command structure.\nThe claim remains unverified. CENTCOM says the cause of the crash is under investigation. The pilot was rescued and is in good condition.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook",
+      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf3 \u2014 China unveiled the YJ-21E/S and YJ-21E hypersonic missiles along with the CH-7 and CH-9 UAVs.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T10:00:06+00:00",
+      "timestamp": "2026-12-05T19:55:54+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -520,96 +421,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddee\ud83c\uddf7\u2694\ufe0f\ud83c\uddfa\ud83c\uddf8 A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat. \nThe cause of the crash remains unknown.\nSource: WSJ\n\ud83d\udd17 [Clash Report](https://x.com/clashreport/status/2128988615208292384)",
+      "publisher": "Mediterranean Man",
+      "text": "O.K, in all seriousness, here is the \"Do\" and \"Do not\" for the Lebanese Army and other security forces.\n1) Due to the *highly* sectarian nature of Lebanon, with the historical precedent of the LAF being essentially disintegrated during these times, an open and bloody clash with the protestors/rioters is *not* the first, second, or third option to be taken, and is the very final one, this is because a sizeable segment of the Army will be Shia's, and those who aren't will be hesitant to shoot or deal roughly with people who might be friends of friends, and so on.\n2) The LAF does not have the proper firepower to kill and clear off the elements that they wish within a short window to prevent something \"else\" from happening (Hezbollah gunmen participating independently, or Sunni gunmen being rather too excited), they do not have the effective methods for a monopoly of violence.\n3) The smart thing for the LAF to do is to withdraw to government ministries, precincts, residencies of government workers and the likes and cordon them off and secure them, alongside areas where a clear government presence is necessary (main arteries of road networks, airports, etc)\nThe riots/protests will eventually die off by themselves *if* no third party involves itself and proper judicial actions are taken in case of what sparked all of this.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:08:21+00:00",
+      "timestamp": "2026-12-05T22:10:46+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddea\u274c\ud83c\uddf8\ud83c\udde6 Missile launches from Yemen (Ansarllah) towards Saudi capital Riyadh\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T22:16:05+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\udde6\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f \u2014 According to The Wall Street Journal, US Secretary of State Marco Rubio told NATO officials privately that Russia is not serious about reaching a peace agreement with Ukraine.\nRubio described the war as a strategic mistake by Russia and urged European leaders to increase military support for Kyiv, a stance that differs from President Trump\u2019s public optimism.\nSpeaking in Brussels, Rubio warned that the conflict risks expanding beyond Ukraine to other countries and NATO members due to missile and drone incidents.\nHe emphasized that the spread of the war poses a serious security concern and highlighted the significant risks of further escalation and sabotage.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T14:30:03+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 Israeli Prime Minister Benjamin:\nWe must move toward unity. Anyone with eyes in their head understands this, and I ask everyone who can contribute to this to contribute immediately.\nThis is what needs to be done right now. Not trying to form a government with Israel's terror-supporting enemies\u2014something that will bring disaster to our country and lead us into depths from which we will not emerge.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T14:03:44+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddf8\ud83c\uddfe\u274c\ud83c\uddee\ud83c\uddf1 \u2014 NEW: An RPG rocket was fired during an exchange of fire towards an Israeli military site in the Golan Heights, Israeli Media.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T13:59:46+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
+        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
@@ -634,91 +459,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddf3\ud83c\uddf1\ud83c\uddf0\ud83c\uddf5 Our dutch admin is reportedly \"very jealous\" as his Spotify\u2122\u2122\u2122 Wrapped\u2122\u2122\u2122 did not declare him as the audio twin of the allegedly only person allowed to use Spotify\u2122\u2122\u2122 in North Korea, its Supreme Leader Kim Jong Un.\nHe officially requests Benjamin Netanyahu in person to declare Sweden as a Khamas hideout and start \"bombing the shit out of it\" to take revenge.\nThe SS George Droid\u2122 and SS Kirkunator\u2122 have been deployed.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:50:02+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 Iran has shot down an American F-16 fighter jet over the Strait of Hormuz region. The pilot was rescued by an unmanned naval vessel.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:45:16+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf3 China has tested a space satellite anti-missle interceptor.\nPer Reuters, China attemped to shoot down a missile launched from Earth using an interceptor fired from an orbiting satellite, the Shiyan-33, in October. It is unknown if the test worked.\nRegardless if it worked or not, this is a new leap in PLA capabilities.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T22:33:59+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "CASELS",
-      "text": "A US F-16 fighter jet crashed near the Strait of Hormuz, CBS News reports. The Pentagon suspects an Iranian missile may have downed it. An uncrewed Saronic Corsair boat rescued the pilot.\nTrump commented, saying nobody knows for sure what happened to the F-16, but the pilot is in excellent shape.",
+      "text": "Lasar's Group of Ukraine's National Guard reported the results of Operation Take Two, conducted in occupied Zaporizhzhia region in late November. The operation targeted a concentration of Russian military equipment, resulting in two tanks destroyed and four more struck. Four military vehicles and a Tigr armored vehicle were also hit, while three Russian soldiers were wounded. The unit used drones of its own development.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T08:01:08+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
-      "verified_sources": [
-        "BBC World News",
-        "CASELS",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 3
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Russia's overnight missile and drone attack killed two people and injured two in Merefa, Kharkiv region. Five people were injured in Kyiv's Darnytskyi district. A missile struck a five-story residential building in Podilsk, Odesa region, with no casualties initially reported. Infrastructure was damaged in Kaniv, forcing authorities to suspend traffic across the dam. Two jet-powered drones were neutralized in Zakarpattia. Most Kh-101 missiles were reportedly intercepted.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T07:47:04+00:00",
+      "timestamp": "2026-12-05T20:59:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -732,12 +479,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Russia launched a large-scale combined attack overnight using Iskander ballistic missiles, Kh-101 cruise missiles, Zircon hypersonic missiles and jet-powered drones. Kyiv and Kaniv were among the main targets, with energy and transport infrastructure reportedly targeted. Five people were injured in Kyiv, four hospitalized. Monitoring channels reported more than ten cruise missiles intercepted. Two jet-powered drones were neutralized in Zakarpattia.",
+      "text": "Ukraine's Air Force reported on the overnight attack.\nShot down:\n0/? Iskander-M/S-400/Zircon ballistic and hypersonic missiles\n25/25 Kh-101 cruise missiles\n92/123 Geran and other type drones\nHits were recorded at 36 locations, downed fragments were recorded at 8 locations.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T07:44:13+00:00",
+      "timestamp": "2026-12-05T19:09:33+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -751,69 +498,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "2 one way attack drones caused large explosions in the Houthi controlled capital of Saana.",
+      "text": "Russia struck civilians with a targeted drone strike near a large Christmas tree in Zaporizhzhia.\nZaryon OSINT (\n\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa A Russian drone struck right next to the Christmas tree in Myttsiv Square, Zaporizhzhia.\n\ud83d\udccd Geolocation: 47.84523, 35.12885\n https://x.com/zarGEOINT/status/2129190521142743170/photo/1",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T03:37:46+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddeaNo less than three Saudi one way attack drones struck Sanaa this Firday evening during Saudi night time strikes against the Houthi controlled capital.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T03:37:22+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Footage shows the moment a Russian Iskander-M ballsitic missile struck Kyiv's Darnytskyi district, setting off very loud explosions.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T03:37:17+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Russia has launched a wave of ballistic missiles at Kyiv, with at least eight launches reported in a matter of minutes, and explosions heard in the city. Three of the eight missiles were reportedly fitted with cluster warheads.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T03:37:09+00:00",
+      "timestamp": "2026-12-05T19:05:59+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -827,12 +517,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf8\ud83c\uddfe\ud83d\udd25 Damascus scrambles for US backing as Israel escalates operations near Golan\nSouthern Syria has witnessed an sharp escalation of Israeli artillery attacks over the past 24 hours.\n\ud83d\udd34 IDF shelled the outskirts of Jubata al-Khashab village in northern Quneitra province, Syrian media reported\n\ud83d\udd34 vicinity of Wadi al-Raqad in western Daraa was shelled\n\ud83d\udd34 artillery attack targeted area around al-Mantara Dam in central Quneitra \nIsraeli helicopters also engaged a group of [six armed individuals](https://t.me/geopolitics_prime/78726?single) near the village of Abidin in Daraa, near the Israeli military's Golan Heights \u201csecurity zone.\u201d\n\ud83d\udd34 an IDF Apache helicopter was hit by small-arms fire and IDF quadcopter drone downed\n\ud83d\udd34 all six individuals were killed; their identity and affiliation is unknown\nIsrael stated it would continue operating in its self-declared \u201csecurity zone.\u201d\nIn response, Syria reaffirmed its commitment to de-escalation along the disengagement line, according to Syria's Foreign Ministry as cited by SANA.\n\ud83d\udd34 an investigation has been launched to identify who was behind the armed group\n\ud83d\udd34 emergency communication channels have been opened with the US and international mediators to address the situation\nSince the US- backed ouster of Bashar al-Assad in late 2024, Israel has established a de facto security zone in southern Syria, where its forces regularly [patrol](https://t.me/geopolitics_prime/76551).\nDamascus has repeatedly demanded that Israeli forces withdraw to the buffer zone separating Syria from the Israeli-occupied Golan Heights.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddf1\ud83c\udde7 Unrest in Lebanon enters 5th night \u2014 heavy gunfire on Beirut airport road\nHeavy gunfire has been reported on the airport road in the Lebanese capital as tensions between protesters and the Lebanese army escalate. \nClashes are also underway in Nabatieh, while motorcyclists rallied in the city of Tyre against the government's decisions.\nHezbollah and its Shiite supporters have been protesting since December 1 against the Lebanese government's push to disarm the group.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T12:08:01+00:00",
+      "timestamp": "2026-12-05T22:23:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -846,33 +536,31 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 Iran claims US F-16 downed by friendly fire due to \u2018serious operational error\u2019\nThe US fighter jet [that crashed](https://t.me/geopolitics_prime/78736) near the Strait of Hormuz was hit by a missile fired from another American F-16, PressTV cites Iran\u2019s highest operational command as stating.\nIranian air defense systems had gathered technical data confirming the incident, Col. Ebrahim Zolfaghari, spokesman for Iran\u2019s Khatam al-Anbiya Central Headquarters, is cited as saying.\nAvailable evidence indicates that \u201cserious operational error and misidentification\u201d in US targeting and command-and-control systems had led the \u201cdesperate and exhausted\u201d US military to mistakenly target its own aircraft, he added.\nThe statement follows reports that an American F-16 [crashed](https://t.me/geopolitics_prime/78737?single) near the strategic waterway on Dec. 4.\nUS officials suspect an Iranian surface-to-air missile was responsible, according to The Washington Post, while The Wall Street Journal said the aircraft had been conducting a mission in the area.\nThe pilot was rescued \u201cfollowing an emergency ejection near the coast of Oman,\u201d according to a CENTCOM statement.\nThe US Department of War has yet to publicly establish the cause of the crash.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udd25 'America and Israel hate us for standing with Palestine': Houthi fighter speaks from the frontline\nA rare public address in English by an Ansar Allah fighter on the frontline, directed at people around the world, has emerged on X.\nThe Yemeni fighter outlined what he sees as the reasons behind Saudi Arabia's war against Yemen:\n\ud83d\udde3 \"Saudi Arabia and [the UAE] are just following America and Israel. Whatever they wanted to do to us, they just keep following them.\"\nThe Ansar Allah soldier urged people around the world to learn more about Yemenis, their past, and that of Saudi Arabia, stressing that Yemen has always stood on the right side of history.\n\ud83d\udde3 \"Our problem with America and Israel is that we are on the right side always, we support Palestine and that is what America and Israel hated. They really hate us when we do this.\"\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T10:46:01+00:00",
+      "timestamp": "2026-12-05T19:50:20+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "BBC World News",
-        "CASELS",
         "Geopolitics Prime"
       ],
-      "verified_source_count": 3
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udde8\ud83c\uddf3China spearheads space warfare capabilities with latest satellite launch - report\nChina has taken a potentially game-changing step in military space technology, testing an orbital weapon designed to intercept missiles launched from Earth, Reuters reports, citing sources.\nChina is believed to have attempted to destroy a mid-flight missile using a projectile fired from the Shiyan-33 satellite in a trial in late October.\nKey details:\n\ud83d\udd36 China\u2019s test reportedly involved a satellite named Shiyan-33\n\ud83d\udd36 It was launched aboard a Long March-2C rocket from China\u2019s Jiuquan Satellite Launch Center in March\n\ud83d\udd36 Chinese state media described Shiyan-33\u2019s mission as \u00abscientific experiments related to space environment exploration\u00bb\n\ud83d\udd36 The test reportedly alarmed US officials, who identified the satellite as a potential space weapon\n\ud83d\udd36 Radar data recorded a series of altitude adjustments by the satellite around the time of the test, indicating sophisticated maneuvering capabilities\n\ud83d\udd36 Even an unsuccessful interception attempt would have ostensibly provided China\u2019s military with valuable data for developing orbital weapons systems\nThe report lands as the Trump administration pursues its own [Golden Dome](https://t.me/geopolitics_prime/75757) missile defense project, envisioning hundreds or thousands of orbital interceptors.\nYet the ambitious US initiative is facing [serious financial](https://t.me/geopolitics_prime/70073) and technical hurdles, as estimates of its long-term costs range from $1.2 trillion to $3.6 trillion.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddf6\ud83c\udde6 Qatar energy minister admits Iran war dealing \u2018detrimental\u2019 blow to country\u2019s economy\nThe Strait of Hormuz crisis has cost Qatar \"billions and billions\" of dollars, Energy Minister Saad Sherida Al Kaabi has admitted, projecting that the damaged LNG trains at Ras Laffan will return to operation by \"mid to end 2029.\"\nIn March, an Iranian missile strike on Ras Laffan Industrial City destroyed two of Qatar\u2019s 14 LNG processing units and one gas-to-liquids facility, taking out 17% of the country\u2019s export capacity.\nThe closure of the Strait of Hormuz further worsened the situation, disrupting Qatar\u2019s LNG exports, which cannot be rerouted through pipelines in the same way as oil. These developments prompted QatarEnergy to declare force majeure on some LNG cargoes, a measure that the company will continue to extend amid ongoing disruptions, the minister told CNBC.\nQatar plans to begin commissioning its North Field East expansion in the first or second quarter of 2027, aiming to increase LNG production capacity from 77 million tonnes per year (mtpa) to 110 mtpa. The country hopes to bring at least three LNG trains online next year.\nMeanwhile, the International Monetary Fund projects that Qatar\u2019s economy will contract by more than 14% in 2026.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T10:05:28+00:00",
+      "timestamp": "2026-12-05T17:37:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
