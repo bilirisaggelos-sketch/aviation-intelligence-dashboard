@@ -1,6 +1,82 @@
 {
-  "generated_at": "2026-12-04T17:19:11.639376+00:00",
+  "generated_at": "2026-12-05T00:05:59.064368+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nKapolei, HI, Thursday, December 10, 2026 Local\nFacility: ZHN",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/04/2026",
+      "location": "ZHN HI",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nU.S MEXICO BORDER, TX, Friday, December 4, 2026 through Saturday, November 13, 2027 UTC\nFacility: ZHU",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/04/2026",
+      "location": "ZHU TX",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\n06 ZAB AZ, TX, Friday, December 4, 2026 through Saturday, November 13, 2027 UTC\nFacility: ZAB",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/04/2026",
+      "location": "ZAB TX",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nU.S. MEXICO BORDER, AZ, Friday, December 4, 2026 through Saturday, November 13, 2027 UTC\nFacility: ZLA",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/04/2026",
+      "location": "ZLA AZ",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nLos Angeles, CA, Friday, December 4, 2026 through Friday, December 4, 2026 Local\nFacility: ZLA",
@@ -173,21 +249,21 @@
       "verified_source_count": 1
     },
     {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nCarmel, IN, Thursday, November 26, 2026 through Thursday, December 24, 2026 Local\nFacility: ZID",
-      "source": "FAA",
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5461\r\nIssue Time: 2026 Dec 04 2313 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5460\nValid From: 2026 Dec 04 0429 UTC\nNow Valid Until: 2026 Dec 05 1200 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
       "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "11/25/2026",
-      "location": "ZID IN",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-04 23:13:08.267",
+      "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
       "verification_confidence": 100,
       "verified_sources": [
-        "Federal Aviation Administration"
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -268,21 +344,83 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WATA20\r",
-      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1141\r\nIssue Time: 2026 Dec 01 1520 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 02: None (Below G1) Dec 03: None (Below G1) Dec 04: G1 (Minor) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 WATCH: Alleged footage shows the downing of an American F-16 fighter jet in the Strait of Hormuz by Iranian air defenses",
+      "source": "Telegram",
+      "source_type": "telegram",
       "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-01 15:20:22.033",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T23:40:02+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "Geopolitics Prime",
+        "Mediterranean Man",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 3
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 BREAKING: The Pentagon believes the F-16 jet was shot down by an Iranian surface-to-air missile \u2013 Washington Post / CNN",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T23:28:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 BREAKING: A U.S. F-16 fighter jets crashed into the Strait of Hormuz earlier today; the pilot was rescued by an unmanned naval vessel \u2013 Wall Street Journal",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T23:10:41+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Mediterranean Man",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 3
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7/\ud83c\uddf8\ud83c\uddfe NEW: The Islamic Resistance Front in Syria has now officially claimed responsibility for the operation in Daraa Province, which downed an Israeli drone and targeted a helicopter and several Israeli military vehicles",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T17:40:40+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
       ],
       "verified_source_count": 1
     },
@@ -298,29 +436,49 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
+        "Geopolitics Prime",
         "Middle East Spectator"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddf8\ud83c\uddfe/\ud83c\uddee\ud83c\uddf1 BREAKING: An unidentified armed group has targeted an Israeli helicopter with a shoulder launched missile in southern Syria",
+      "publisher": "Clash Report",
+      "text": "BIG: The Pentagon suspects an Iranian surface-to-air missile downed a U.S. F-16 near the Strait of Hormuz.\nSource: WaPo\n[READ MORE](https://clashreport.com/defense/articles/us-f16-hormuz-pilot-rescued-tnvczohote)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T13:03:56+00:00",
+      "timestamp": "2026-12-04T23:21:46+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Middle East Spectator"
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "NEW: A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat. \nThe cause of the crash remains unknown.\nSource: WSJ\n[READ MORE](https://clashreport.com/defense/articles/us-f16-hormuz-pilot-rescued-tnvczohote)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T23:03:48+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -384,7 +542,46 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\udde6\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f \u2014 According to The Wall Street Journal, US Secretary of State Marco Rubio told NATO officials privately that Russia is not serious about reaching a peace agreement with Ukraine.\nRubio described the war as a strategic mistake by Russia and urged European leaders to increase military support for Kyiv, a stance that differs from President Trump\u2019s public optimism.\nSpeaking in Brussels, Rubio warned that the conflict risks expanding beyond Ukraine to other countries and NATO members due to missile and drone incidents.\nHe emphasized that the spread of the war poses a serious security concern and highlighted the significant risks of further escalation and sabotage.",
+      "text": "\ud83c\uddee\ud83c\uddf7\u2694\ufe0f\ud83c\uddfa\ud83c\uddf8 A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat. \nThe cause of the crash remains unknown.\nSource: WSJ\n\ud83d\udd17 [Clash Report](https://x.com/clashreport/status/2128988615208292384)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T23:08:21+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddea\u274c\ud83c\uddf8\ud83c\udde6 Missile launches from Yemen (Ansarllah) towards Saudi capital Riyadh",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T22:16:05+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\udde6\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f \u2014 According to The Wall Street Journal, US Secretary of State Marco Rubio told NATO officials privately that Russia is not serious about reaching a peace agreement with Ukraine.\nRubio described the war as a strategic mistake by Russia and urged European leaders to increase military support for Kyiv, a stance that differs from President Trump\u2019s public optimism.\nSpeaking in Brussels, Rubio warned that the conflict risks expanding beyond Ukraine to other countries and NATO members due to missile and drone incidents.\nHe emphasized that the spread of the war poses a serious security concern and highlighted the significant risks of further escalation and sabotage.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -403,7 +600,7 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 Israeli Prime Minister Benjamin:\nWe must move toward unity. Anyone with eyes in their head understands this, and I ask everyone who can contribute to this to contribute immediately.\nThis is what needs to be done right now. Not trying to form a government with Israel's terror-supporting enemies\u2014something that will bring disaster to our country and lead us into depths from which we will not emerge.",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 Israeli Prime Minister Benjamin:\nWe must move toward unity. Anyone with eyes in their head understands this, and I ask everyone who can contribute to this to contribute immediately.\nThis is what needs to be done right now. Not trying to form a government with Israel's terror-supporting enemies\u2014something that will bring disaster to our country and lead us into depths from which we will not emerge.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -422,7 +619,7 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddf8\ud83c\uddfe\u274c\ud83c\uddee\ud83c\uddf1 \u2014 NEW: An RPG rocket was fired during an exchange of fire towards an Israeli military site in the Golan Heights, Israeli Media.",
+      "text": "\ud83c\uddf8\ud83c\uddfe\u274c\ud83c\uddee\ud83c\uddf1 \u2014 NEW: An RPG rocket was fired during an exchange of fire towards an Israeli military site in the Golan Heights, Israeli Media.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\ud83d\udd34",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -435,6 +632,65 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ufe0f\ud83c\uddf3\ud83c\uddf1\ud83c\uddf0\ud83c\uddf5 Our dutch admin is reportedly \"very jealous\" as his Spotify\u2122\u2122\u2122 Wrapped\u2122\u2122\u2122 did not declare him as the audio twin of the allegedly only person allowed to use Spotify\u2122\u2122\u2122 in North Korea, its Supreme Leader Kim Jong Un.\nHe officially requests Benjamin Netanyahu in person to declare Sweden as a Khamas hideout and start \"bombing the shit out of it\" to take revenge.\nThe SS George Droid\u2122 and SS Kirkunator\u2122 have been deployed.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T23:50:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 Iran has shot down an American F-16 fighter jet over the Strait of Hormuz region. The pilot was rescued by an unmanned naval vessel.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T23:45:16+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Mediterranean Man",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 3
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf3 China has tested a space satellite anti-missle interceptor.\nPer Reuters, China attemped to shoot down a missile launched from Earth using an interceptor fired from an orbiting satellite, the Shiyan-33, in October. It is unknown if the test worked.\nRegardless if it worked or not, this is a new leap in PLA capabilities.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T22:33:59+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
@@ -466,25 +722,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-04T15:19:00+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddf1\ud83c\udde7Hezbollah protected the eastern border and the Lebanese army. \nWhile the Lebanese army received American AGM-114 Hellfire missiles in 2014 to protect the border, soldiers were captured by al-Julani's group. Prompting Hezbollah to intervene and carry out the mission that the Lebanese Army had failed to accomplish.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T12:44:34+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -555,12 +792,53 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7\u2694\ufe0f\ud83c\uddfa\ud83c\uddf8 Iran war exposes limits of US air defenses and triggers regional missile race\nThe Iran war has reshaped the Middle East\u2019s missile race, exposing the limits of US-made air defenses, according to Stratfor, a US geopolitical intelligence firm often dubbed the \"shadow CIA.\"\n\ud83d\udc49 US and Israeli-made air-defense systems have come under pressure amid massive Iranian ballistic missile and relatively cheap drone attacks. THAAD and Patriot batteries have rapidly depleted interceptor stocks, highlighting how expensive and difficult they are to replenish. Gulf states and Israel have been forced to confront this reality.\nSaudi Arabia, Turkey, Iran and other regional powers are likely to intensify efforts to upgrade defensive systems, expand offensive capabilities and diversify their arsenals through 2030, moving away from exclusive reliance on Western weapons, Stratfor says.\n\ud83d\udc49 The publication points to reported Saudi-Chinese joint production of ballistic missiles at the Al-Duwadimi complex, about 200 km west of Riyadh, which allegedly dates back to 2021. In mid-September, The Wall Street Journal also reported the alleged use of Chinese DF-15A missiles by Saudi Arabia in Yemen. Riyadh\u2019s growing reliance on Chinese weapons, however, could provoke objections from Washington.\nTurkey has developed a domestic missile lineup encompassing ballistic and cruise missiles, air-defense interceptors and air-to-air missiles, led by companies such as Roketsan and Aselsan. In May, Ankara unveiled its first domestically built Yildirimhan ICBM, while its short-range Tayfun missiles entered serial production in 2026.\n\ud83d\udc49 Iran is likely to retain its lead in regional missile capabilities, Stratfor notes, pointing to the IRGC's November announcement that it was lifting the 2,000-kilometer range restriction. Iran's space program also provides expertise for further missile development.\nMeanwhile, the UAE is negotiating a purchase of at least five BrahMos supersonic cruise missile systems worth $800 million, according to Reuters. Previously, Abu Dhabi acquired South Korean Cheongung-II and Israeli air-defense systems, Al Jazeera reported in 2022.\nStratfor expects Israel to expand production of its Arrow and David's Sling missile-defense systems while increasingly relying on its air force rather than further developing ballistic missile capabilities.\nArtificial intelligence is also expected to become an increasingly important element of regional missile development, according to the intelligence firm.\n\ud83e\udd14 While the expanding arms race could fuel regional conflicts, Stratfor argues that larger military arsenals could ultimately reduce the likelihood of major wars by substantially raising the cost of launching them.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udcf9 Footage of alleged strikes against US F-16 jet surface\nWhile US President Donald Trump said no one knows exactly what happened, CNN reported the aircraft was shot down by an surface-to-air missile.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T17:15:30+00:00",
+      "timestamp": "2026-12-05T00:03:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2708\ufe0fA US fighter jet crashes in Strait of Hormuz\nThe pilot of an F-16 jet was rescued via a Saronic Corsair drone boat, the Wall Street Journal reports.\nThe US military gives no cause of the incident, it adds, noting American officials say it\u2019s too early to tell how the nation might react.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T23:13:07+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Mediterranean Man",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 3
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcca Half of young Americans view Israel as enemy \u2014 survey\nThe findings of The 2026 Reagan National Defense Survey show \"a clear generational divide,\" Times of Israel reports:\n\ud83d\udd34 Half of respondents aged 18-29 said they view Israel as an enemy\n\ud83d\udd34 60% from the same group oppose sending US weapons to Israel\n\ud83d\udd34 Just 43% of them think Israel\u2019s security matters to US security\n\ud83d\udd34 Overall, 58% of US citizens view Israel as an ally, while last year the figure stood at 66%\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T21:45:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -570,6 +848,84 @@
         "Geopolitics Prime"
       ],
       "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udd0d Eisenkot meets Israeli top security chiefs to possibly discuss Iran \u2014 report\nThe meeting was held at the Kirya military HQ, Times of Israel reports, and included:\n\ud83d\udd34 The opposition leader Gadi Eisenkot, currently holding the mandate to form the country\u2019s next government\n \n\ud83d\udd34 Mossad chief Roman Gofman\n\ud83d\udd34 IDF Chief of Staff Lt. Gen. Eyal Zamir\n\ud83d\udd34 Chief of the Military Intelligence Directorate Maj. Gen. Shlomi Binder\n\ud83d\udd34 Defense Minister Israel Katz\nThe discussion was held partly at Eisenkot\u2019s request and partly at Benjamin Netanyahu\u2019s, the report adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T20:49:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 Pentagon prepares to exempt defense contractors from ban on Chinese critical minerals\nThe US Department of Defense has told defense contractors it plans to issue waivers allowing them to continue sourcing Chinese critical minerals after White House restrictions take effect on January 1, Bloomberg reports.\n\ud83d\udd34 Suppliers have warned the Pentagon they cannot deliver missiles and ammunition without access to Chinese rare earths, highlighting the US military\u2019s continued dependence on Chinese supply chains\n\ud83d\udd34 Washington says it remains committed to reducing that dependence but can grant exemptions under an executive order signed by Trump\nThe move underscores the limits of US efforts to decouple its defense industry from China, as American weapons production remains reliant on critical materials from its strategic rival.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T18:37:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddf8\ud83c\uddfe\ud83c\uddee\ud83c\uddf1 Unidentified gunmen open fire on IDF helicopter as Israel tightens grip on southern Syria\nAn Israeli Defense Forces (IDF) Apache helicopter was reportedly hit by small-arms fire during a clash with six gunmen inside the Israeli military's \"security zone\" in southern Syria.\nOn December 4, six armed individuals were spotted entering the zone and subsequently came under IDF attack, amid Israeli suspicions that the group could have been planning a major assault in the Golan Heights.\nAn IDF quadcopter drone used by the military to drop explosives was flown over the gunmen. They opened fire and brought it down, The Times of Israel reports.\nIsraeli Air Force AH-64A Apache helicopters were dispatched from Ramat David Airbase to the area. They engaged the gunmen, flying at low altitude due to difficult weather conditions. One helicopter was hit by gunfire, sustaining \"minor damage\" before landing safely at a helipad in the Golan Heights, according to the Israeli military. All six suspects were reportedly killed.\nThe IDF occupied parts of southern Syria following the fall of President Bashar al-Assad in December 2024.\nThe attack on an Israeli helicopter in southern Syria highlights the extent to which Israeli forces remain exposed to fire despite their military presence in the country. It also comes as the Benjamin Netanyahu interim government refuses to withdraw from occupied territories in Syria, Gaza and Lebanon.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T17:56:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf7\u2694\ufe0f\ud83c\uddfa\ud83c\uddf8 Iran war exposes limits of US air defenses and triggers regional missile race\nThe Iran war has reshaped the Middle East\u2019s missile race, exposing the limits of US-made air defenses, according to Stratfor, a US geopolitical intelligence firm often dubbed the \"shadow CIA.\"\n\ud83d\udc49 US and Israeli-made air-defense systems have come under pressure amid massive Iranian ballistic missile and relatively cheap drone attacks. THAAD and Patriot batteries have rapidly depleted interceptor stocks, highlighting how expensive and difficult they are to replenish. Gulf states and Israel have been forced to confront this reality.\nSaudi Arabia, Turkey, Iran and other regional powers are likely to intensify efforts to upgrade defensive systems, expand offensive capabilities and diversify their arsenals through 2030, moving away from exclusive reliance on Western weapons, Stratfor says.\n\ud83d\udc49 The publication points to reported Saudi-Chinese joint production of ballistic missiles at the Al-Duwadimi complex, about 200 km west of Riyadh, which allegedly dates back to 2021. In mid-September, The Wall Street Journal also reported the alleged use of Chinese DF-15A missiles by Saudi Arabia in Yemen. Riyadh\u2019s growing reliance on Chinese weapons, however, could provoke objections from Washington.\nTurkey has developed a domestic missile lineup encompassing ballistic and cruise missiles, air-defense interceptors and air-to-air missiles, led by companies such as Roketsan and Aselsan. In May, Ankara unveiled its first domestically built Yildirimhan ICBM, while its short-range Tayfun missiles entered serial production in 2026.\n\ud83d\udc49 Iran is likely to retain its lead in regional missile capabilities, Stratfor notes, pointing to the IRGC's November announcement that it was lifting the 2,000-kilometer range restriction. Iran's space program also provides expertise for further missile development.\nMeanwhile, the UAE is negotiating a purchase of at least five BrahMos supersonic cruise missile systems worth $800 million, according to Reuters. Previously, Abu Dhabi acquired South Korean Cheongung-II and Israeli air-defense systems, Al Jazeera reported in 2022.\nStratfor expects Israel to expand production of its Arrow and David's Sling missile-defense systems while increasingly relying on its air force rather than further developing ballistic missile capabilities.\nArtificial intelligence is also expected to become an increasingly important element of regional missile development, according to the intelligence firm.\n\ud83e\udd14 While the expanding arms race could fuel regional conflicts, Stratfor argues that larger military arsenals could ultimately reduce the likelihood of major wars by substantially raising the cost of launching them.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-04T17:15:30+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
