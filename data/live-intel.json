@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:05:59.064368+00:00",
+  "generated_at": "2026-12-05T07:54:22.876746+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -68,25 +68,6 @@
       "icon": "\ud83d\udea8",
       "timestamp": "12/04/2026",
       "location": "ZLA AZ",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nLos Angeles, CA, Friday, December 4, 2026 through Friday, December 4, 2026 Local\nFacility: ZLA",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/04/2026",
-      "location": "ZLA CA",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -212,25 +193,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMAYPORT, FL, Monday, November 30, 2026 through Saturday, December 5, 2026 Local\nFacility: ZJX",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "11/29/2026",
-      "location": "ZJX FL",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nBrunswick, GA, Monday, November 30, 2026 through Friday, December 18, 2026 Local\nFacility: ZJX",
       "source": "FAA",
       "source_type": "official",
@@ -344,6 +306,26 @@
       "verified_source_count": 1
     },
     {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "text": "Pilot rescued after US fighter jet downed in Strait of Hormuz\nDonald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-05T03:57:42+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "BBC World News",
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 2
+    },
+    {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
       "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 WATCH: Alleged footage shows the downing of an American F-16 fighter jet in the Strait of Hormuz by Iranian air defenses",
@@ -355,14 +337,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
         "Geopolitics Prime",
-        "Mediterranean Man",
         "Middle East Spectator"
       ],
-      "verified_source_count": 3
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -396,14 +377,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Geopolitics Prime",
-        "Mediterranean Man",
         "Middle East Spectator"
       ],
-      "verified_source_count": 3
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -436,49 +415,10 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Geopolitics Prime",
         "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "BIG: The Pentagon suspects an Iranian surface-to-air missile downed a U.S. F-16 near the Strait of Hormuz.\nSource: WaPo\n[READ MORE](https://clashreport.com/defense/articles/us-f16-hormuz-pilot-rescued-tnvczohote)",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:21:46+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "NEW: A U.S. F-16 crashed near the Strait of Hormuz on Friday, with its pilot rescued by a Saronic Corsair drone boat. \nThe cause of the crash remains unknown.\nSource: WSJ\n[READ MORE](https://clashreport.com/defense/articles/us-f16-hormuz-pilot-rescued-tnvczohote)",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T23:03:48+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -570,13 +510,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "Geopolitics Prime"
+        "Alsaa Plus EN"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -666,14 +605,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Geopolitics Prime",
-        "Mediterranean Man",
-        "Middle East Spectator"
+        "BBC World News",
+        "Mediterranean Man"
       ],
-      "verified_source_count": 3
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -735,12 +673,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u203c\ufe0fThe Sverdlov plant in Dzerzhinsk, Russia's Nizhny Novgorod region, came under drone attack overnight. Established in 1916 and employing around 5,000 people, the facility is one of Russia's largest manufacturers of industrial and military explosives. It plays a major role in Russia's ammunition production and is subject to extensive international sanctions.",
+      "text": "Russia's overnight missile and drone attack killed two people and injured two in Merefa, Kharkiv region. Five people were injured in Kyiv's Darnytskyi district. A missile struck a five-story residential building in Podilsk, Odesa region, with no casualties initially reported. Infrastructure was damaged in Kaniv, forcing authorities to suspend traffic across the dam. Two jet-powered drones were neutralized in Zakarpattia. Most Kh-101 missiles were reportedly intercepted.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T06:00:37+00:00",
+      "timestamp": "2026-12-05T07:47:04+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -754,12 +692,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Multiple explosions were reported earlier tonight at the Temryuk Commercial Sea Port in Russia\u2019s Krasnodar Krai, with residents alleging significant air defense activity and damage to at least one cargo vessel at the port, the result of a major drone attack by Ukraine. The Port of Temryuk and other coastal sites on the Taman Peninsula are strategically important for supplying Russian-occupied Crimea.",
+      "text": "Russia launched a large-scale combined attack overnight using Iskander ballistic missiles, Kh-101 cruise missiles, Zircon hypersonic missiles and jet-powered drones. Kyiv and Kaniv were among the main targets, with energy and transport infrastructure reportedly targeted. Five people were injured in Kyiv, four hospitalized. Monitoring channels reported more than ten cruise missiles intercepted. Two jet-powered drones were neutralized in Zakarpattia.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T05:44:25+00:00",
+      "timestamp": "2026-12-05T07:44:13+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -773,12 +711,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfaRussian drones struck an energy plant in Ukraine\u2019s Kherson region this evening. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "2 one way attack drones caused large explosions in the Houthi controlled capital of Saana.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T05:44:14+00:00",
+      "timestamp": "2026-12-05T03:37:46+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -786,6 +724,82 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddeaNo less than three Saudi one way attack drones struck Sanaa this Firday evening during Saudi night time strikes against the Houthi controlled capital.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-05T03:37:22+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Footage shows the moment a Russian Iskander-M ballsitic missile struck Kyiv's Darnytskyi district, setting off very loud explosions.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-05T03:37:17+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Russia has launched a wave of ballistic missiles at Kyiv, with at least eight launches reported in a matter of minutes, and explosions heard in the city. Three of the eight missiles were reportedly fitted with cluster warheads.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-05T03:37:09+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfa\ud83c\uddf8 US soldiers blow apart Army\u2019s account of Iranian drone strike in Kuwait\nSurvivors of the retaliatory [Iranian attack](https://t.me/geopolitics_prime/77832) that targeted US tactical operations at the industrial port of Shuaiba have exposed major shortcomings in the military\u2019s defenses, reports AP.\nThe March 1 attack killed six American soldiers and wounded 35.\nInterviews with soldiers and their sworn statements, included in a redacted copy of the investigation, reportedly contradict key findings in the Army\u2019s internal review.\nSurvivors exposed:\n\ud83d\udd34 inadequate defenses: the facility was poorly fortified against drone attacks; commanders had underestimated the Iranian threat\n\ud83d\udd34 failed detection: the Army acknowledged that its radar system [did not detect the incoming drone](https://t.me/geopolitics_prime/78618), but maintained that it had made every effort to protect personnel\n\ud83d\udd34 medical failures: a lack of immediate professional medical care for the wounded\nThe Army\u2019s full review remains unpublished, with survivors and relatives of those killed seeking accountability and answers about why troops were stationed at such a vulnerable location without adequate protection.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-05T05:58:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -821,14 +835,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
         "Geopolitics Prime",
-        "Mediterranean Man",
         "Middle East Spectator"
       ],
-      "verified_source_count": 3
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -886,46 +899,6 @@
         "Geopolitics Prime"
       ],
       "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf8\ud83c\uddfe\ud83c\uddee\ud83c\uddf1 Unidentified gunmen open fire on IDF helicopter as Israel tightens grip on southern Syria\nAn Israeli Defense Forces (IDF) Apache helicopter was reportedly hit by small-arms fire during a clash with six gunmen inside the Israeli military's \"security zone\" in southern Syria.\nOn December 4, six armed individuals were spotted entering the zone and subsequently came under IDF attack, amid Israeli suspicions that the group could have been planning a major assault in the Golan Heights.\nAn IDF quadcopter drone used by the military to drop explosives was flown over the gunmen. They opened fire and brought it down, The Times of Israel reports.\nIsraeli Air Force AH-64A Apache helicopters were dispatched from Ramat David Airbase to the area. They engaged the gunmen, flying at low altitude due to difficult weather conditions. One helicopter was hit by gunfire, sustaining \"minor damage\" before landing safely at a helipad in the Golan Heights, according to the Israeli military. All six suspects were reportedly killed.\nThe IDF occupied parts of southern Syria following the fall of President Bashar al-Assad in December 2024.\nThe attack on an Israeli helicopter in southern Syria highlights the extent to which Israeli forces remain exposed to fire despite their military presence in the country. It also comes as the Benjamin Netanyahu interim government refuses to withdraw from occupied territories in Syria, Gaza and Lebanon.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T17:56:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Geopolitics Prime",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7\u2694\ufe0f\ud83c\uddfa\ud83c\uddf8 Iran war exposes limits of US air defenses and triggers regional missile race\nThe Iran war has reshaped the Middle East\u2019s missile race, exposing the limits of US-made air defenses, according to Stratfor, a US geopolitical intelligence firm often dubbed the \"shadow CIA.\"\n\ud83d\udc49 US and Israeli-made air-defense systems have come under pressure amid massive Iranian ballistic missile and relatively cheap drone attacks. THAAD and Patriot batteries have rapidly depleted interceptor stocks, highlighting how expensive and difficult they are to replenish. Gulf states and Israel have been forced to confront this reality.\nSaudi Arabia, Turkey, Iran and other regional powers are likely to intensify efforts to upgrade defensive systems, expand offensive capabilities and diversify their arsenals through 2030, moving away from exclusive reliance on Western weapons, Stratfor says.\n\ud83d\udc49 The publication points to reported Saudi-Chinese joint production of ballistic missiles at the Al-Duwadimi complex, about 200 km west of Riyadh, which allegedly dates back to 2021. In mid-September, The Wall Street Journal also reported the alleged use of Chinese DF-15A missiles by Saudi Arabia in Yemen. Riyadh\u2019s growing reliance on Chinese weapons, however, could provoke objections from Washington.\nTurkey has developed a domestic missile lineup encompassing ballistic and cruise missiles, air-defense interceptors and air-to-air missiles, led by companies such as Roketsan and Aselsan. In May, Ankara unveiled its first domestically built Yildirimhan ICBM, while its short-range Tayfun missiles entered serial production in 2026.\n\ud83d\udc49 Iran is likely to retain its lead in regional missile capabilities, Stratfor notes, pointing to the IRGC's November announcement that it was lifting the 2,000-kilometer range restriction. Iran's space program also provides expertise for further missile development.\nMeanwhile, the UAE is negotiating a purchase of at least five BrahMos supersonic cruise missile systems worth $800 million, according to Reuters. Previously, Abu Dhabi acquired South Korean Cheongung-II and Israeli air-defense systems, Al Jazeera reported in 2022.\nStratfor expects Israel to expand production of its Arrow and David's Sling missile-defense systems while increasingly relying on its air force rather than further developing ballistic missile capabilities.\nArtificial intelligence is also expected to become an increasingly important element of regional missile development, according to the intelligence firm.\n\ud83e\udd14 While the expanding arms race could fuel regional conflicts, Stratfor argues that larger military arsenals could ultimately reduce the likelihood of major wars by substantially raising the cost of launching them.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-04T17:15:30+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
     },
     {
       "title": "Telegram",
