@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:59:21.860429+00:00",
+  "generated_at": "2026-12-06T13:15:56.615381+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -174,25 +174,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nSan Diego, CA, Friday, December 4, 2026 through Saturday, December 5, 2026 Local\nFacility: ZLA",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "11/30/2026",
-      "location": "ZLA CA",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nBrunswick, GA, Monday, November 30, 2026 through Friday, December 18, 2026 Local\nFacility: ZJX",
       "source": "FAA",
       "source_type": "official",
@@ -207,6 +188,25 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3784\r\nIssue Time: 2026 Dec 06 0733 UTC\r\n\r\nALERT: Electron 2MeV Integral Flux exceeded 1,000pfu \nThreshold Reached: 2026 Dec 06 0705 UTC\nStation: GOES-19\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-06 07:33:34.397",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -287,25 +287,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WATA20\r",
-      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1142\r\nIssue Time: 2026 Dec 02 1703 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 03: None (Below G1) Dec 04: G1 (Minor) Dec 05: G1 (Minor) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-02 17:03:10.203",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "text": "Pilot rescued after US fighter jet downed in Strait of Hormuz\nDonald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "source": "BBC",
@@ -346,12 +327,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Hegseth:\nThe Biden administration in this regard took a nap. No hypersonics. \nWhen we showed up, there wasn't a single one-way attack weaponized drone in our inventory.\nSupply chains moved overseas. They debated weaponizing space while our adversaries just went and did it. Everything delayed. No urgency. \nThey offshored. They outsourced, creating massive liabilities and limitations.",
+      "text": "\ud83d\udcf8 Satellite imagery shows a crater on a ship-shaped target at China's missile test range in Xinjiang's Taklamakan Desert.\nIt shows a Chinese ballistic missile hit on a mock US Arleigh Burke-class destroyer.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T22:11:49+00:00",
+      "timestamp": "2026-12-06T12:23:11+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -519,12 +500,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf5\ud83c\uddf1\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Poland activated its air defence forces and took precautionary measures following Russian drone activity over Ukraine's Volyn Oblast, near the Polish border. \nAuthorities issued airstrike warnings across several counties in the Lublin Voivodeship, while airspace restrictions were imposed around Rzesz\u00f3w Airport until 22:05 local time.\nThe Polish Airforce confirmed that no airspace violations occurred and that the closest Russian drone attack on Ukrainian territory occurred approximately 6 kilometres from the Polish border, near Dorohusk.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u203c\ufe0fUkraine attacked the Redkino Experimental Chemical Plant in Russia's Tver region overnight. The facility supplies specialized chemicals for Russian cruise missile production. Residents reported more than ten explosions, followed by a large fire at the plant.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T00:07:33+00:00",
+      "timestamp": "2026-12-06T09:24:38+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -538,12 +519,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 A missile launch has been reported from Jask.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "Ukraine's 3rd Separate Assault Brigade has successfully relocated an American-made M119 howitzer using an unmanned ground vehicle for the first time. The robotic system transported the artillery piece through an area under constant threat from Russian FPV drones.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T00:06:00+00:00",
+      "timestamp": "2026-12-06T09:22:30+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -557,12 +538,107 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Footage released by the Saudi-led coalition shows strikes on two Houthi ballistic missile launchers in Yemen.\nThe first launcher, struck in Sanaa, had been used in an attack on Jizan, according to the coalition. The second, struck in Dhamar, had been used in an attack on Riyadh.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u2757\ufe0fUK Defence Secretary Wes Streeting has backed Poland's proposal for NATO to shoot down Russian missiles and drones over Ukraine before they enter allied airspace. He accused Moscow of deliberate provocations aimed at testing European resolve and dividing NATO members.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T00:05:53+00:00",
+      "timestamp": "2026-12-06T09:22:25+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Ukraine's Defense Forces attacked the Redkino research chemical plant in Tver region overnight with drones and missiles, or jet drones. More than ten explosions rang out near the site.\nThe plant is part of Russia's defense industry chain and makes fuel components for Kh-55 and Kh-101 cruise missiles, along with fuel products for Russian aviation.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T09:15:05+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Russia launched 127 drones overnight, including 54 jet-powered Shaheds. Ukrainian air defenses shot down or suppressed 117 drones (92.1%), including 43 jet-powered Shaheds (79.6%). Impacts were recorded at 6 locations and falling debris at 5.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T09:14:37+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\uddf4\ud83c\uddf2 Iran has issued a NOTAM warning of potential military hazards extending over international waters in the Persian Gulf, parts of the Gulf of Oman and the northern Arabian Sea.\nThe notice, effective immediately, warns of military activity from sea level up to approximately 10,000 feet and cautions civilian aircraft over misidentification.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T09:14:25+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddf6\ud83c\udde6\u26a1\ufe0f \u2014 The U.S. State Department has approved a possible $432 million Foreign Military Sale (FMS) to Qatar for 400 AIM-9X Sidewinder Block II tactical air-to-air missiles.\nThe proposed package includes:\n\u2022 400 \u00d7 AIM-9X Sidewinder Block II tactical missiles;\n\u2022 60 \u00d7 AIM-9X Sidewinder Block II Tactical Guidance Units;\n\u2022 Missile containers, spare parts and support equipment;\n\u2022 U.S. Government and contractor engineering, technical and logistical support services.\nRTX Corporation, based in Arlington, Virginia, will serve as the principal contractor.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T05:16:27+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Extremely graphic \nA Russian soldier was hit by Ukrainian drone in the face, his head completely decapitated and the content of his brain is all over the sandbags. His friend calmly records it for scientific purpose as he leans in.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T05:15:37+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -576,12 +652,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2721\ufe0f Eisenkot secures coalition deals, poised to replace Netanyahu \u2014 report\nOpposition leader Gadi Eisenkot has struck coalition agreements with his main allies, putting him days away from ousting Prime Minister Benjamin Netanyahu, the NYT reported.\nWith his bloc controlling 48 seats to Netanyahu's 46, Eisenkot aims to swear in a minority government before the December 6 deadline and expand it afterward. The breakthrough came after Naftali Bennett [dropped his resistance and agreed to join the coalition.](https://t.me/geopolitics_prime/78689)\nHis rush to finalize the government is reportedly driven by fears that Netanyahu will launch renewed strikes on Iran to save his political career.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf1 Israeli forces intensify attacks across southern Syria and Lebanon - report\nIsraeli forces have shelled several areas in southern Syria and Lebanon amid continued military operations in both countries, Press TV reports.\nIn western Daraa, artillery struck areas located between Jamleh and Abideen in Syria. The Syrian Observatory for Human Rights documented 145 Israeli incursions and military movements in November, including raids, arrests, and limits on access to farmland.\n\ud83d\udc49 In Lebanon, Israeli artillery hit Wadi al-Salouqi, Wadi Zibqin, and Haddatha, while troops fired near Zawtar al-Sharqiyah, despite a US-mediated agreement reached in July.\nLebanon\u2019s Health Ministry reported that 4,390 people were killed and 12,429 injured in Israeli attacks between March 2 and November 5, while over one million people have been displaced.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T00:04:58+00:00",
+      "timestamp": "2026-12-06T13:08:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -595,12 +671,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf1\ud83c\udde7 Unrest in Lebanon enters 5th night \u2014 heavy gunfire on Beirut airport road\nHeavy gunfire has been reported on the airport road in the Lebanese capital as tensions between protesters and the Lebanese army escalate. \nClashes are also underway in Nabatieh, while motorcyclists rallied in the city of Tyre against the government's decisions.\nHezbollah and its Shiite supporters have been protesting since December 1 against the Lebanese government's push to disarm the group.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf7\ud83d\udd25 Another tanker catches fire after striking mine in Strait of Hormuz \u2014 Iranian Navy\nAn oil tanker caught fire after hitting a naval mine in the eastern Strait of Hormuz, Press TV reported, citing Iran's Navy.\nThe vessel entered a prohibited area after switching off its tracking systems and ignoring navigation warnings. The Iranian Navy warned that vessels violating maritime restrictions risk \u201cirreversible consequences.\u201d\nThe incident follows IRGC reports that [five tankers](https://t.me/geopolitics_prime/78776) struck mines on Saturday and three others on Friday, sparking fires in the strategic waterway. \nIran restricted navigation through the strait following US-Israeli strikes in February. Tehran accuses Washington of violating the June 17 Islamabad agreement by imposing a blockade on Iranian ports.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T22:23:01+00:00",
+      "timestamp": "2026-12-06T12:27:33+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -614,12 +690,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd25 'America and Israel hate us for standing with Palestine': Houthi fighter speaks from the frontline\nA rare public address in English by an Ansar Allah fighter on the frontline, directed at people around the world, has emerged on X.\nThe Yemeni fighter outlined what he sees as the reasons behind Saudi Arabia's war against Yemen:\n\ud83d\udde3 \"Saudi Arabia and [the UAE] are just following America and Israel. Whatever they wanted to do to us, they just keep following them.\"\nThe Ansar Allah soldier urged people around the world to learn more about Yemenis, their past, and that of Saudi Arabia, stressing that Yemen has always stood on the right side of history.\n\ud83d\udde3 \"Our problem with America and Israel is that we are on the right side always, we support Palestine and that is what America and Israel hated. They really hate us when we do this.\"\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf1\ud83c\uddf5\ud83c\uddf8 Israel kills commander of Hamas\u2019 military wing in overnight strike\n\u00a0\nAl-Qassam Brigades commander Nafez Sabih, a 35-year veteran of Hamas\u2019s military wing, was killed in an Israeli airstrike in Gaza City in what Israeli media say was a joint IDF-Shin Bet operation.\nSabih assumed command of Hamas\u2019s military wing in May, and was the fifth top commander to be killed since October 2023.\nA relative confirmed to Al Jazeera that Sabih had been killed, and that a funeral is being organized. Palestinian Civil Defense says at least five others were killed, including a child. IDF footage of the attack shows two missiles slamming into a dense urban neighborhood, creating a massive fireball.\n\ud83d\udde3 \u201cAs we promised, no Hamas leader will be immune,\u201d Benjamin Netanyahu and Defense Minister Katz said in a statement. \u201cWe will settle accounts with each and every one of them. This is the offensive policy of our government, and we will continue to implement it with full determination until Hamas is no longer in Gaza \u2013 and Gaza is demilitarized of every threat.\u201d\nIsrael has carried out over 2.8k airstrikes and shellings since the October 2025 ceasefire, killing 1.7k people and injuring 6.2k others.\nDespite the attacks, targeted assassinations, and punitive measures aimed at [preventing ](https://t.me/geopolitics_prime/78686)Gaza\u2019s reconstruction, Israel\u2019s security establishment recently assessed that Hamas\u2019s governance of the Strip [remains intact](https://t.me/geopolitics_prime/78120), with all 17 of its ministries functioning, and providing services to 22 of 25 municipalities.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T19:50:20+00:00",
+      "timestamp": "2026-12-06T09:36:44+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -633,12 +709,31 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf6\ud83c\udde6 Qatar energy minister admits Iran war dealing \u2018detrimental\u2019 blow to country\u2019s economy\nThe Strait of Hormuz crisis has cost Qatar \"billions and billions\" of dollars, Energy Minister Saad Sherida Al Kaabi has admitted, projecting that the damaged LNG trains at Ras Laffan will return to operation by \"mid to end 2029.\"\nIn March, an Iranian missile strike on Ras Laffan Industrial City destroyed two of Qatar\u2019s 14 LNG processing units and one gas-to-liquids facility, taking out 17% of the country\u2019s export capacity.\nThe closure of the Strait of Hormuz further worsened the situation, disrupting Qatar\u2019s LNG exports, which cannot be rerouted through pipelines in the same way as oil. These developments prompted QatarEnergy to declare force majeure on some LNG cargoes, a measure that the company will continue to extend amid ongoing disruptions, the minister told CNBC.\nQatar plans to begin commissioning its North Field East expansion in the first or second quarter of 2027, aiming to increase LNG production capacity from 77 million tonnes per year (mtpa) to 110 mtpa. The country hopes to bring at least three LNG trains online next year.\nMeanwhile, the International Monetary Fund projects that Qatar\u2019s economy will contract by more than 14% in 2026.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83e\udd14 Eisenkot given deadline to form government and replace Netanyahu\nFormer Israeli military chief Gadi Eisenkot, who is seeking to replace Prime Minister Benjamin Netanyahu, faces a Sunday deadline to form a new government or request a two-week extension from President Isaac Herzog, Reuters reports.\nAfter the October 27 election left neither side with a majority, Eisenkot was tasked with forming a government. His Yashar party and the broader Change Bloc hold 47 of the Knesset\u2019s 120 seats. To secure power, Eisenkot is seeking support from Arab parties and the ultra-Orthodox United Torah Judaism (UTJ) faction.\nEisenkot has also proposed forming an emergency minority government if he cannot secure a broader coalition, with plans to expand it later. Negotiations with UTJ include a proposed new conscription law addressing military service exemptions for ultra-Orthodox Jewish students, a longstanding political dispute.\nIf Eisenkot fails to form a government, he says he will call new elections, potentially ending Netanyahu\u2019s premiership.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T17:37:01+00:00",
+      "timestamp": "2026-12-06T08:15:21+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfa\ud83c\uddf8\ud83e\ude96 Hegseth claims US military campaign has crushed Iran\u2019s capabilities\nUS operations Midnight Hammer and Epic Fury, alongside an \u201ciron-clad blockade,\u201d have weakened Iran\u2019s military and put pressure on its economy, US Defense Secretary Pete Hegseth said.\n\ud83d\udc49 Speaking at the Reagan National Defense Forum in California, he claimed the operations would ensure Iran never develops nuclear weapons. Hegseth praised Trump for acting \u201cfor history\u201d rather than \u201cfor polls\u201d and vowed to maintain US military capabilities in the Middle East to deliver strikes \u201cat any time or place of our choosing.\u201d\nHe also described the US withdrawal from Syria as successful, citing the transfer of eight bases, the relocation of around 8,000 prisoners to Iraq and the return of 2,500 US troops home.\nThe United States and Israel began striking targets in Iran on February 28, prompting Iranian retaliation. Despite the pause in fighting, the conflict remains unresolved, with the risk of renewed hostilities.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T07:34:55+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
