@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-06T13:15:56.615381+00:00",
+  "generated_at": "2026-12-06T21:27:42.173416+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nMAYPORT, FL, Monday, December 7, 2026 through Saturday, December 12, 2026 Local\nFacility: ZJX",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/06/2026",
+      "location": "ZJX FL",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, December 6, 2026 through Sunday, December 6, 2026 Local\nFacility: ZAB",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/06/2026",
+      "location": "ZAB AZ",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nLaurel, MD, Sunday, December 6, 2026 through Monday, December 7, 2026 Local\nFacility: ZDC",
@@ -22,7 +60,7 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 12, 2026 through Tuesday, December 15, 2026 Local\nFacility: ZMA",
+      "text": "FAA SECURITY TFR\nMIAMI, FL, Friday, December 11, 2026 through Wednesday, December 16, 2026 Local\nFacility: ZMA",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
@@ -41,7 +79,7 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMIAMI, FL, Friday, December 11, 2026 through Wednesday, December 16, 2026 Local\nFacility: ZMA",
+      "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 12, 2026 through Tuesday, December 15, 2026 Local\nFacility: ZMA",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
@@ -136,25 +174,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, December 6, 2026 through Sunday, December 6, 2026 Local\nFacility: ZAB",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/03/2026",
-      "location": "ZAB AZ",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nMIAMI, FL, Sunday, December 6, 2026 through Wednesday, December 9, 2026 Local\nFacility: ZMA",
       "source": "FAA",
       "source_type": "official",
@@ -188,6 +207,25 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTTP2\r",
+      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1535\r\nIssue Time: 2026 Dec 06 1846 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 06 1726 UTC\nEstimate Velocity: 521 km/s\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-06 18:46:42.973",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -268,40 +306,61 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3783\r\nIssue Time: 2026 Dec 03 1209 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3782\nBegin Time: 2026 Nov 29 1320 UTC\nYesterday Maximum 2MeV Flux: 2425 pfu\nMax time: 2026 Dec 02 1305 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\ud83c\uddee\ud83c\uddf1\u26a1\ufe0f \u2014 BREAKING: Gadi Eisenkot has informed Israeli President Isaac Herzog that he has formed a government, clearing the way for him to succeed Benjamin Netanyahu as prime minister, subject to a confidence vote in the Knesset.",
+      "source": "Telegram",
+      "source_type": "telegram",
       "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-03 12:09:35.423",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T19:32:06+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "Geopolitics Prime",
+        "Mediterranean Man",
+        "Middle East Spectator"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 3
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "text": "Pilot rescued after US fighter jet downed in Strait of Hormuz\nDonald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-05T19:04:15+00:00",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddf8\ud83c\udde6/\ud83c\uddfe\ud83c\uddea Reuters: \u2018A drone struck Riyadh\u2019s landmark Faisaliyah Tower on Sunday, according to a witness.\nA Reuters reporter in Riyadh saw a drone flying low over the city before slamming into the tower in a busy commercial area. The blast was accompanied by a fireball.\u2019",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T16:09:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "BBC World News"
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddf8\ud83c\udde6/\ud83c\uddfe\ud83c\uddea BREAKING: A Yemeni drone impacted Faisaliyah Tower, Riyadh, just minutes ago \u2013 Reuters",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T16:07:13+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
       ],
       "verified_source_count": 1
     },
@@ -327,12 +386,31 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "\ud83d\udcf8 Satellite imagery shows a crater on a ship-shaped target at China's missile test range in Xinjiang's Taklamakan Desert.\nIt shows a Chinese ballistic missile hit on a mock US Arleigh Burke-class destroyer.",
+      "text": "Israel's Gadi Eisenkot:\nWhile we extended our hand and were willing to wait, others chose to stall for time and weave conspiracies.\nConspiracies aimed at tearing Israeli society apart, undermining democracy, conducting a campaign of delegitimization against parts of Israeli society, and dragging Israel into another election.\nAn election that would most likely produce the same results but allow a caretaker government that has lost the people's trust to remain in power.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T12:23:11+00:00",
+      "timestamp": "2026-12-06T20:41:15+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "CENTCOM says a U.S. Air Force F-16 pilot ejected on December 4 after being mistakenly targeted by another U.S. aircraft following Iranian drone and missile threats near the Strait of Hormuz.\nThe pilot is in good condition, and an investigation is underway.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T20:37:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -403,6 +481,45 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6 According to the Houthis, over the past 24 hours Saudi aviation carried out 128 airstrikes and missile attacks targeting civilian facilities in the capital Sanaa and the provinces of Al-Jawf, Taiz, Saada, Marib, Lahij, and Al-Bayda.\nThe attacks were carried out using F-15 and Typhoon fighter jets that took off from bases in Khamis Mushait and Taif. Missile strikes were launched from the Najran and Jizan areas.\nThese strikes killed and injured civilians, including women and children.\nThe total number of airstrikes and missile attacks carried out by the Saudi-American coalition since the start of the conflict escalation has reached 6,861.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T18:13:39+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6 The Houthis claimed they attacked the Al-Faisaliah skyscraper in Riyadh with a drone and caused \"significant damage\" to the building.\nReuters reported that a drone crashed into the Al-Faisaliah skyscraper in the Saudi capital.\nA day before the incident, the Houthis promised to attack the tower in response to a strike on an oil facility in Sanaa.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T17:54:10+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
       "text": "\ud83c\udde8\ud83c\uddf3\u26a1\ufe0f \u2014 On December 5, a People's Liberation Army Navy (PLAN) task group arrived at the Gaolan Maritime Equipment Display Area in Zhuhai ahead of the 16th China International Aviation and Aerospace Exhibition (Zhuhai Airshow).\nThe task group consists of the Type 075 amphibious assault ship Hubei (34), the Type 054A guided-missile frigate Huangshan (570), and the newly commissioned Type 055 guided-missile destroyer Zhuhai (183).\nThe Hubei carries Z-8C, Z-20J and Z-8D helicopters on its flight deck. The task group also brought embarked aircraft and amphibious equipment.",
       "source": "Telegram",
       "source_type": "telegram",
@@ -438,6 +555,27 @@
         "Mediterranean Man"
       ],
       "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf1 Gadi eisenkot declares the establishment of the new Israeli government with him as prime minister, replacing Benjamin Netanyahu.\nThe first time in 18 years Netanyahu is not in office.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T21:24:03+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Mediterranean Man",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 3
     },
     {
       "title": "Telegram",
@@ -652,6 +790,66 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udea8 Eisenkot declares victory: I have succeeded' in forming a new government\nIsraeli opposition leader Gadi Eisenkot has officially informed President Isaac Herzog that he has successfully formed a new government, moving to replace Prime Minister Benjamin Netanyahu.\nHe is now awaiting the approval of the Knesset and will seek a confidence vote in the coming days to officially swear in the new government.\nThe move follows weeks of intense negotiations to cobble together a coalition after the deadlocked October 27 election. After decades dominating Israeli politics, PM Netanyahu is set to be ousted by a coalition determined to change the country's direction.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T20:18:58+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Mediterranean Man",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 3
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Houthis target one of Riyadh\u2019s defining landmarks in response to Saudis\u2019 Sanaa strikes\n\ud83d\udde3 \u201cOur armed forces have carried out a precise operation targeting the Al Faisaliah Tower in Riyadh, the Saudi enemy\u2019s capital. The strike was direct, by the grace of God, causing significant damage to the tower,\u201d Yahya Saree, spokesman for the Ansar Allah-aligned Yemeni armed forces, said.\nThe Saudi-led coalition confirmed earlier in the day that an unspecified office tower in Riyadh had been struck by a projectile, and that no one was hurt. Foreign journalists and eyewitnesses said Al Faisaliah was the building hit, with smoke said to have risen from the building and emergency services deployed.\nThe strike follows Saree\u2019s warning Saturday that Riyadh financial district buildings would be targeted, including the capital\u2019s Aramco building and Al Faisaliah, with its distinctive tapering spire crowned by a glowing golden glass orb.\nSaree warned \u201call investors and capital owners to leave Saudi Arabia immediately\u201d because it was \u201cunsafe,\u201d and urged employees of the towers to \u201cevacuate immediately\u201d and anyone in their vicinity to stay away \u201cif the enemy carries out its threat to target what it has announced it would target in the Yemeni capital Sanaa.\u201d\nSaudi forces ended up striking Sanaa\u2019s al-Sabaha fuel depot Saturday. A Yemen Petroleum Company source told the Saba News Agency the facility\u2019s storage tanks had been empty for over a year, and held no military value. The coalition launched strikes targeting other sites in Taiz, Dhamar, Hajjah, Saada and Al Bayda the same day, ostensibly as [a \u201cdecisive military response\u201d ](https://t.me/geopolitics_prime/78763)to Houthi attacks.\nAl Faisaliah Tower was completed in 2000, becoming Saudi Arabia\u2019s first true skyscraper. The 267M-tall building cost up to $800M to build, and is home to corporate offices, restaurants, a five-star hotel and elite retail.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T18:06:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\udde8\ud83c\uddf3\ud83d\ude80 China\u2019s upgraded DF-17 hypersonic missiles could challenge US bases in Japan, military analysis says\nAn upgraded version of China\u2019s DF-17 hypersonic missile could penetrate US and Japanese air defenses across the first island chain in a hypothetical conflict, potentially crippling key military installations, according to an analysis published in a Chinese military journal and cited by the South China Morning Post.\n\u2666\ufe0f The missile\u2019s maneuverable hypersonic glide vehicle is designed to evade interception by systems such as THAAD, Patriot PAC-3 and Aegis, the analysis claims\n\u2666\ufe0f A new biconic warhead variant could complement the existing waverider design, offering a heavier payload and greater suitability for mass production\n\u2666\ufe0f But the DF-17\u2019s high cost makes it unsuitable for large-scale use. The authors argue that China would need to combine it with cheaper missiles and suicide drones to sustain high-intensity operations\n\u2666\ufe0f The analysis estimates that striking a major installation such as Kadena Air Base in Okinawa could require 60 to 120 ballistic or cruise missiles\nThe broader argument is that China is seeking to build a cost-effective deterrent capable of challenging US military power in the western Pacific.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T17:25:32+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
       "text": "\ud83c\uddee\ud83c\uddf1 Israeli forces intensify attacks across southern Syria and Lebanon - report\nIsraeli forces have shelled several areas in southern Syria and Lebanon amid continued military operations in both countries, Press TV reports.\nIn western Daraa, artillery struck areas located between Jamleh and Abideen in Syria. The Syrian Observatory for Human Rights documented 145 Israeli incursions and military movements in November, including raids, arrests, and limits on access to farmland.\n\ud83d\udc49 In Lebanon, Israeli artillery hit Wadi al-Salouqi, Wadi Zibqin, and Haddatha, while troops fired near Zawtar al-Sharqiyah, despite a US-mediated agreement reached in July.\nLebanon\u2019s Health Ministry reported that 4,390 people were killed and 12,429 injured in Israeli attacks between March 2 and November 5, while over one million people have been displaced.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
@@ -677,63 +875,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-06T12:27:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1\ud83c\uddf5\ud83c\uddf8 Israel kills commander of Hamas\u2019 military wing in overnight strike\n\u00a0\nAl-Qassam Brigades commander Nafez Sabih, a 35-year veteran of Hamas\u2019s military wing, was killed in an Israeli airstrike in Gaza City in what Israeli media say was a joint IDF-Shin Bet operation.\nSabih assumed command of Hamas\u2019s military wing in May, and was the fifth top commander to be killed since October 2023.\nA relative confirmed to Al Jazeera that Sabih had been killed, and that a funeral is being organized. Palestinian Civil Defense says at least five others were killed, including a child. IDF footage of the attack shows two missiles slamming into a dense urban neighborhood, creating a massive fireball.\n\ud83d\udde3 \u201cAs we promised, no Hamas leader will be immune,\u201d Benjamin Netanyahu and Defense Minister Katz said in a statement. \u201cWe will settle accounts with each and every one of them. This is the offensive policy of our government, and we will continue to implement it with full determination until Hamas is no longer in Gaza \u2013 and Gaza is demilitarized of every threat.\u201d\nIsrael has carried out over 2.8k airstrikes and shellings since the October 2025 ceasefire, killing 1.7k people and injuring 6.2k others.\nDespite the attacks, targeted assassinations, and punitive measures aimed at [preventing ](https://t.me/geopolitics_prime/78686)Gaza\u2019s reconstruction, Israel\u2019s security establishment recently assessed that Hamas\u2019s governance of the Strip [remains intact](https://t.me/geopolitics_prime/78120), with all 17 of its ministries functioning, and providing services to 22 of 25 municipalities.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T09:36:44+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83e\udd14 Eisenkot given deadline to form government and replace Netanyahu\nFormer Israeli military chief Gadi Eisenkot, who is seeking to replace Prime Minister Benjamin Netanyahu, faces a Sunday deadline to form a new government or request a two-week extension from President Isaac Herzog, Reuters reports.\nAfter the October 27 election left neither side with a majority, Eisenkot was tasked with forming a government. His Yashar party and the broader Change Bloc hold 47 of the Knesset\u2019s 120 seats. To secure power, Eisenkot is seeking support from Arab parties and the ultra-Orthodox United Torah Judaism (UTJ) faction.\nEisenkot has also proposed forming an emergency minority government if he cannot secure a broader coalition, with plans to expand it later. Negotiations with UTJ include a proposed new conscription law addressing military service exemptions for ultra-Orthodox Jewish students, a longstanding political dispute.\nIf Eisenkot fails to form a government, he says he will call new elections, potentially ending Netanyahu\u2019s premiership.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T08:15:21+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83e\ude96 Hegseth claims US military campaign has crushed Iran\u2019s capabilities\nUS operations Midnight Hammer and Epic Fury, alongside an \u201ciron-clad blockade,\u201d have weakened Iran\u2019s military and put pressure on its economy, US Defense Secretary Pete Hegseth said.\n\ud83d\udc49 Speaking at the Reagan National Defense Forum in California, he claimed the operations would ensure Iran never develops nuclear weapons. Hegseth praised Trump for acting \u201cfor history\u201d rather than \u201cfor polls\u201d and vowed to maintain US military capabilities in the Middle East to deliver strikes \u201cat any time or place of our choosing.\u201d\nHe also described the US withdrawal from Syria as successful, citing the transfer of eight bases, the relocation of around 8,000 prisoners to Iraq and the return of 2,500 US troops home.\nThe United States and Israel began striking targets in Iran on February 28, prompting Iranian retaliation. Despite the pause in fighting, the conflict remains unresolved, with the risk of renewed hostilities.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T07:34:55+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
