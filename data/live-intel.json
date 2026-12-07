@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:27:42.173416+00:00",
+  "generated_at": "2026-12-07T02:50:29.227883+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -192,25 +192,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nBrunswick, GA, Monday, November 30, 2026 through Friday, December 18, 2026 Local\nFacility: ZJX",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "11/27/2026",
-      "location": "ZJX GA",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Space Weather Message Code: ALTTP2\r",
       "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1535\r\nIssue Time: 2026 Dec 06 1846 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 06 1726 UTC\nEstimate Velocity: 521 km/s\nComment:",
       "source": "NOAA Space Weather",
@@ -306,6 +287,65 @@
       "verified_source_count": 1
     },
     {
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "text": "Eisenkot says he's ready to form Israeli government\nHis declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-07T01:32:32+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "BBC World News",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "text": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says\nThe pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-07T00:45:21+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "BBC World News",
+        "Clash Report"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 Funny, because most outlets (CNN, WP, NBC) agreed the pilot was on a solo mission with no other jets in the area + U.S. officials said it was hit by a surface-to-air missile\nIran said the shootdown was a friendly-fire incident to give Trump an offramp, and it seems they\u2019ve taken it. Truly an embarassing episode for the Americans.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T21:40:45+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
       "text": "\ud83c\uddee\ud83c\uddf1\u26a1\ufe0f \u2014 BREAKING: Gadi Eisenkot has informed Israeli President Isaac Herzog that he has formed a government, clearing the way for him to succeed Benjamin Netanyahu as prime minister, subject to a confidence vote in the Knesset.",
@@ -325,63 +365,6 @@
         "Middle East Spectator"
       ],
       "verified_source_count": 3
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddf8\ud83c\udde6/\ud83c\uddfe\ud83c\uddea Reuters: \u2018A drone struck Riyadh\u2019s landmark Faisaliyah Tower on Sunday, according to a witness.\nA Reuters reporter in Riyadh saw a drone flying low over the city before slamming into the tower in a busy commercial area. The blast was accompanied by a fireball.\u2019",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T16:09:23+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddf8\ud83c\udde6/\ud83c\uddfe\ud83c\uddea BREAKING: A Yemeni drone impacted Faisaliyah Tower, Riyadh, just minutes ago \u2013 Reuters",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T16:07:13+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014 Did you know Iran was the first country in the world to design and use combat drones in warfare?\n\u2014> In the 1980s, Iranians pioneered Mohajer-1 drones fitted with unguided RPG-7 grenades and used them against Saddam Hussein.\nDrone warfare originates in Iran.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T01:56:11+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -414,12 +397,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
+        "BBC World News",
         "Clash Report"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -481,6 +465,63 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf6 Iran is massing forces near the border with Iraqi Kurdistan.\nThe American Arabic-language TV channel Al-Arabiya reports an unusual concentration of Iranian troops on the border with Iraqi Kurdistan.\nAccording to the report, based on information from sources in the Kurdish opposition in Iran, these troop concentrations \u2014 consisting of thousands of soldiers from the Islamic Revolutionary Guard Corps \u2014 have been reinforced with drones and air-defense systems, which indicates preparation for a military confrontation with the US and Israel.\nTo support its claims, Al-Arabiya cites a statement by the commander of the Iranian army\u2019s ground forces, Brigadier General Amir Ali Jashani, in which he says that more than 50 combat and support units have been deployed in various areas along the western border of the Islamic Republic.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T01:49:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "The Chinese FK-3000 short-range air defense (SHORAD) system, developed by the China Aerospace Science and Industry Corporation (CASIC), is on display at the 16th China International Aviation and Aerospace Exhibition in Zhuhai.\nThe system is mounted on a Shaanxi SX2220 6\u00d76 tactical military truck with an armored cab and combines a 30mm automatic cannon with a modular missile launcher.\nIts two missile launcher stations can be configured to carry up to 96 FK-3000/S miniature interceptor missiles using quad-pack canisters. These are designed to engage drones and loitering munitions at ranges of approximately 300 metres to 5\u201312 km. Also, the launchers can accommodate 6\u201312 larger FK-3000/L missiles, depending on the configuration, for engaging helicopters, fixed-wing aircraft and cruise missiles at ranges of up to 22\u201325 km.\nFor close-range engagements, the system relies on its 30mm automatic cannon capable of firing programmable airburst ammunition, as well as high-explosive incendiary and armour-piercing rounds.\nIts sensor suite includes a multi-panel active electronically scanned array (AESA) radar providing 360-degree coverage and capable of detecting aerial targets at ranges of up to approximately 30 km. The radar is designed to track large numbers of low-altitude, slow-moving and small targets with a low radar cross-section (RCS), including small drones.\nThe system is also equipped with an independent electro-optical/infrared (EO/IR) targeting suite comprising a daylight camera, thermal imager and laser rangefinder, allowing it to detect and track targets passively without relying on radar, including in heavily jammed environments.\nDepending on the configuration, the FK-3000 can also incorporate radio-frequency and microwave jamming equipment to disrupt drone navigation and command links without expending interceptor missiles.\nOne of its more unusual features is its ability to control up to two unmanned ground vehicles (UGVs), effectively acting as robotic wingmen. Each auxiliary vehicle carries its own optical sight and up to 24 additional miniature interceptor missiles, providing additional coverage and increasing the available missile inventory by another 48 interceptors.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T00:49:49+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf7 Iran has reached a strategic level in terms of the production of missiles and advanced air defense systems, Deputy Commander of the Islamic Revolution Guards Corps (IRGC, elite units of the Iranian army) Mostafa Izadi said.\n \u201cIn the field of missile weapons and advanced air defense systems, technological development and production capacities have reached a strategic level. The country\u2019s drone production also has the potential to manufacture beyond operational requirements,\u201d he said as quoted by Press TV.\nThe United States has failed to force Iran to surrender, he said, adding that the development of the country\u2019s military capabilities makes it possible for Tehran to guarantee its sovereignty.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-06T23:28:56+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
       "text": "\u26a1\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6 According to the Houthis, over the past 24 hours Saudi aviation carried out 128 airstrikes and missile attacks targeting civilian facilities in the capital Sanaa and the provinces of Al-Jawf, Taiz, Saada, Marib, Lahij, and Al-Bayda.\nThe attacks were carried out using F-15 and Typhoon fighter jets that took off from bases in Khamis Mushait and Taif. Missile strikes were launched from the Najran and Jizan areas.\nThese strikes killed and injured civilians, including women and children.\nThe total number of airstrikes and missile attacks carried out by the Saudi-American coalition since the start of the conflict escalation has reached 6,861.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
@@ -514,45 +555,6 @@
       "verified_sources": [
         "Alsaa Plus EN",
         "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\udde8\ud83c\uddf3\u26a1\ufe0f \u2014 On December 5, a People's Liberation Army Navy (PLAN) task group arrived at the Gaolan Maritime Equipment Display Area in Zhuhai ahead of the 16th China International Aviation and Aerospace Exhibition (Zhuhai Airshow).\nThe task group consists of the Type 075 amphibious assault ship Hubei (34), the Type 054A guided-missile frigate Huangshan (570), and the newly commissioned Type 055 guided-missile destroyer Zhuhai (183).\nThe Hubei carries Z-8C, Z-20J and Z-8D helicopters on its flight deck. The task group also brought embarked aircraft and amphibious equipment.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T00:38:02+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "Reports originating from slop Israeli Telegram channels claiming the U.S. Navy launched 49 BGM-109 TLAM cruise missiles towards Iran's southern coast are absolutely false.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T23:53:27+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "Mediterranean Man"
       ],
       "verified_source_count": 2
     },
@@ -608,13 +610,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
         "Mediterranean Man"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -638,12 +639,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u203c\ufe0fUkraine attacked the Redkino Experimental Chemical Plant in Russia's Tver region overnight. The facility supplies specialized chemicals for Russian cruise missile production. Residents reported more than ten explosions, followed by a large fire at the plant.",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa [The Atlantic](https://www.theatlantic.com/international/2026/12/russia-ukraine-nato-jet-powered-drones/689682/?gift=SCYx-5scVta3-cr_IlgTyYqXIHGx7iNYO9SKa8_t9yg): Ukraine's aging, NATO-donated F-16s have become its best weapon against Russia's new jet-powered Shahed drones, which Russia is reportedly building at 3,000 a month.\nOne F-16 unit has downed more than 2,500 Shaheds and 600 cruise missiles in two years. Ukraine has around 50 of the jets, flown by young pilots averaging just 167 flight hours.\nThe pilots are so short of ammunition that some now fire non-explosive training rounds, but each kill still costs only a few thousand dollars, far less than an air-defense missile.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T09:24:38+00:00",
+      "timestamp": "2026-12-07T02:33:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -657,12 +658,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Ukraine's 3rd Separate Assault Brigade has successfully relocated an American-made M119 howitzer using an unmanned ground vehicle for the first time. The robotic system transported the artillery piece through an area under constant threat from Russian FPV drones.",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8 Flight tracking data shows five US Air Force C-17A Globemaster III cargo planes in the air over Europe and the Mediterranean. Four of them took off from Ramstein Air Base in Germany and are heading towards the Middle East, with two now approaching Israel. The fifth is flying back to Europe from Incirlik Air Base in Turkey.\nMeanwhile, three US refueling tankers, two KC-46A Pegasus and one KC-135 Stratotanker, are operating over Jordan and the UAE.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T09:22:30+00:00",
+      "timestamp": "2026-12-07T02:32:53+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -676,12 +677,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u2757\ufe0fUK Defence Secretary Wes Streeting has backed Poland's proposal for NATO to shoot down Russian missiles and drones over Ukraine before they enter allied airspace. He accused Moscow of deliberate provocations aimed at testing European resolve and dividing NATO members.",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1\ud83c\uddf5\ud83c\uddf8 The IDF has released footage from a GoPro it says belonged to Hamas fighters, showing them using a humanitarian aid warehouse in Gaza as a base to attack Israeli troops.\nAccording to the IDF, the footage was recorded in May 2025 and recovered in eastern Rafah in November 2025. It shows armed men surrounded by boxes marked with the World Central Kitchen logo and \"humanitarian aid,\" leaving the warehouse to fire at soldiers and then fleeing into a tunnel shaft inside the building.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T09:22:25+00:00",
+      "timestamp": "2026-12-07T02:26:09+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -695,12 +696,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Ukraine's Defense Forces attacked the Redkino research chemical plant in Tver region overnight with drones and missiles, or jet drones. More than ten explosions rang out near the site.\nThe plant is part of Russia's defense industry chain and makes fuel components for Kh-55 and Kh-101 cruise missiles, along with fuel products for Russian aviation.",
+      "text": "Eurofighter Typhoon with the German Air Force, serving under the NATO Quick Reaction Alert (QRA) detachment at \u00c4mari Air Base, Estonia, were scrambled earlier today in response to five Russian aircraft operating in international airspace over the Baltic Sea. As part of NATO\u2019s Integrated Air and Missile Defence, the German Air Force seamlessly took over the mission from Finnish F/A-18s and, following a successful escort, handed it over to the Swedish Air Force.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T09:15:05+00:00",
+      "timestamp": "2026-12-07T02:19:33+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -713,77 +714,40 @@
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Russia launched 127 drones overnight, including 54 jet-powered Shaheds. Ukrainian air defenses shot down or suppressed 117 drones (92.1%), including 43 jet-powered Shaheds (79.6%). Impacts were recorded at 6 locations and falling debris at 5.",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udde3 Netanyahu lashes out at Eisenkot: 'Tibi has succeeded'\nBenjamin Netanyahu and his Likud party are launching a furious tirade against Gadi Eisenkot after the opposition leader officially succeeded in forming a new government.\nIn a statement posted on X, Likud attacked Eisenkot directly:\n\ud83d\udcac \"Eisenkot is deliberately choosing a minority government controlled by his terror-supporting partners, the enemies of the state. He never wanted unity.\"\nThe party issued a warning to anyone willing to support the new coalition:\n\"Anyone who lends a hand to this disastrous government through support, resignation or abstention will be remembered with infamy and judged by history. In the face of the immense threats from outside, unity remains the only alternative for saving Israel.\"\nBy framing Eisenkot's democratic coalition\u2014which relies on Arab-backed support to hit the 61-seat threshold\u2014as a \"terror-supporting\" puppet government, Netanyahu is trying to delegitimize the incoming government before it even takes office.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T09:14:37+00:00",
+      "timestamp": "2026-12-06T23:11:58+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "CASELS"
+        "BBC World News",
+        "Geopolitics Prime"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\uddf4\ud83c\uddf2 Iran has issued a NOTAM warning of potential military hazards extending over international waters in the Persian Gulf, parts of the Gulf of Oman and the northern Arabian Sea.\nThe notice, effective immediately, warns of military activity from sea level up to approximately 10,000 feet and cautions civilian aircraft over misidentification.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udea8 Beirut on lockdown: Protesters block airport road, Hezbollah plans to shut down major arteries\nUnrest in Lebanon is escalating rapidly as protests against the government's push to disarm Hezbollah continue across the country.\nProtesters have erected barriers of rubble on the new airport road in Beirut. The route is now completely blocked and under their control.\nSources tell the Middle East Spectator that Hezbollah has decided to close all major roads in Beirut tomorrow after morning prayers.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T09:14:25+00:00",
+      "timestamp": "2026-12-06T22:20:58+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddf6\ud83c\udde6\u26a1\ufe0f \u2014 The U.S. State Department has approved a possible $432 million Foreign Military Sale (FMS) to Qatar for 400 AIM-9X Sidewinder Block II tactical air-to-air missiles.\nThe proposed package includes:\n\u2022 400 \u00d7 AIM-9X Sidewinder Block II tactical missiles;\n\u2022 60 \u00d7 AIM-9X Sidewinder Block II Tactical Guidance Units;\n\u2022 Missile containers, spare parts and support equipment;\n\u2022 U.S. Government and contractor engineering, technical and logistical support services.\nRTX Corporation, based in Arlington, Virginia, will serve as the principal contractor.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T05:16:27+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Extremely graphic \nA Russian soldier was hit by Ukrainian drone in the face, his head completely decapitated and the content of his brain is all over the sandbags. His friend calmly records it for scientific purpose as he leans in.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T05:15:37+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -837,44 +801,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-06T17:25:32+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1 Israeli forces intensify attacks across southern Syria and Lebanon - report\nIsraeli forces have shelled several areas in southern Syria and Lebanon amid continued military operations in both countries, Press TV reports.\nIn western Daraa, artillery struck areas located between Jamleh and Abideen in Syria. The Syrian Observatory for Human Rights documented 145 Israeli incursions and military movements in November, including raids, arrests, and limits on access to farmland.\n\ud83d\udc49 In Lebanon, Israeli artillery hit Wadi al-Salouqi, Wadi Zibqin, and Haddatha, while troops fired near Zawtar al-Sharqiyah, despite a US-mediated agreement reached in July.\nLebanon\u2019s Health Ministry reported that 4,390 people were killed and 12,429 injured in Israeli attacks between March 2 and November 5, while over one million people have been displaced.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T13:08:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7\ud83d\udd25 Another tanker catches fire after striking mine in Strait of Hormuz \u2014 Iranian Navy\nAn oil tanker caught fire after hitting a naval mine in the eastern Strait of Hormuz, Press TV reported, citing Iran's Navy.\nThe vessel entered a prohibited area after switching off its tracking systems and ignoring navigation warnings. The Iranian Navy warned that vessels violating maritime restrictions risk \u201cirreversible consequences.\u201d\nThe incident follows IRGC reports that [five tankers](https://t.me/geopolitics_prime/78776) struck mines on Saturday and three others on Friday, sparking fires in the strategic waterway. \nIran restricted navigation through the strait following US-Israeli strikes in February. Tehran accuses Washington of violating the June 17 Islamabad agreement by imposing a blockade on Iranian ports.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T12:27:33+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
