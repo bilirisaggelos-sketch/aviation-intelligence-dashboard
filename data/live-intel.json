@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:50:29.227883+00:00",
+  "generated_at": "2026-12-07T12:59:36.691451+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -11,25 +11,6 @@
       "icon": "\ud83d\udea8",
       "timestamp": "12/06/2026",
       "location": "ZJX FL",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, December 6, 2026 through Sunday, December 6, 2026 Local\nFacility: ZAB",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/06/2026",
-      "location": "ZAB AZ",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -60,7 +41,7 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMIAMI, FL, Friday, December 11, 2026 through Wednesday, December 16, 2026 Local\nFacility: ZMA",
+      "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 12, 2026 through Tuesday, December 15, 2026 Local\nFacility: ZMA",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
@@ -79,7 +60,7 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 12, 2026 through Tuesday, December 15, 2026 Local\nFacility: ZMA",
+      "text": "FAA SECURITY TFR\nMIAMI, FL, Friday, December 11, 2026 through Wednesday, December 16, 2026 Local\nFacility: ZMA",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
@@ -192,6 +173,25 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3785\r\nIssue Time: 2026 Dec 07 0512 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3784\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 2622 pfu\nMax time: 2026 Dec 06 1745 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-07 05:12:21.717",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTTP2\r",
       "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1535\r\nIssue Time: 2026 Dec 06 1846 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 06 1726 UTC\nEstimate Velocity: 521 km/s\nComment:",
       "source": "NOAA Space Weather",
@@ -268,43 +268,23 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5460\r\nIssue Time: 2026 Dec 04 0430 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 04 0429 UTC\nValid To: 2026 Dec 04 2359 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-04 04:30:03.690",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "text": "Eisenkot says he's ready to form Israeli government\nHis declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "text": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM\nGadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
       "source": "BBC",
       "source_type": "osint",
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-07T01:32:32+00:00",
+      "timestamp": "2026-12-07T12:48:42+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "BBC World News",
-        "Geopolitics Prime"
+        "BBC World News"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -314,17 +294,35 @@
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-07T00:45:21+00:00",
+      "timestamp": "2026-12-07T10:49:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "BBC World News",
-        "Clash Report"
+        "BBC World News"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
+    },
+    {
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "text": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope\nThe Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-07T11:28:46+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "BBC World News"
+      ],
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -357,24 +355,23 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Geopolitics Prime",
         "Mediterranean Man",
         "Middle East Spectator"
       ],
-      "verified_source_count": 3
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Israel's Gadi Eisenkot:\nWhile we extended our hand and were willing to wait, others chose to stall for time and weave conspiracies.\nConspiracies aimed at tearing Israeli society apart, undermining democracy, conducting a campaign of delegitimization against parts of Israeli society, and dragging Israel into another election.\nAn election that would most likely produce the same results but allow a caretaker government that has lost the people's trust to remain in power.",
+      "text": "French Foreign Minister Jean-No\u00ebl Barrot:\nNever in 20 years have we recorded two famines in the same year, in Gaza and Sudan.\nNever have so many civilians \u2014 76,000 in total \u2014 died in massacres or executions since the genocide against the Tutsi in 1994.\nNever have the principles established in 1949 been violated on such a massive scale.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T20:41:15+00:00",
+      "timestamp": "2026-12-07T12:07:54+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -388,22 +385,79 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "CENTCOM says a U.S. Air Force F-16 pilot ejected on December 4 after being mistakenly targeted by another U.S. aircraft following Iranian drone and missile threats near the Strait of Hormuz.\nThe pilot is in good condition, and an investigation is underway.",
+      "text": "Zelensky:\nAfter all these years of war, we in Ukraine have not lost our moral compass. And we have not lost our humanity.\nAnd we have not become the dragon in our fight against the dragon. Our drones do not hunt children.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T20:37:23+00:00",
+      "timestamp": "2026-12-07T12:01:48+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "RAF fighter jets shot down an unidentified drone heading towards Britain\u2019s largest warship, HMS Prince of Wales, in the Red Sea. \nThe drone came from the direction of Houthi-controlled Yemen.\nThe incident, revealed in a Channel 4 documentary, was not classified as a direct attack by the Ministry of Defence, which said the threat was neutralised before it could endanger the carrier.\nSource: BBC\n[READ MORE](https://clashreport.com/defense/articles/raf-drone-hms-prince-of-wales-red-sea-3o0x8s9igx3)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T11:50:52+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "BBC World News",
+        "Alsaa Plus EN",
         "Clash Report"
       ],
       "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "WATCH: Baykar CTO Sel\u00e7uk Bayraktar says manned fighter jets can't compete with unmanned combat aircraft.\nBayraktar argues that once an unmanned fighter can hit aerial targets, \"the others are inevitably forced to retreat beyond and behind the combat zone.\"\nHe says drones are far cheaper and need no training flights:\n\u201cYou can field 10 unmanned aircraft against one manned fighter jet,\" while \"90% of manned sorties go to training.\"\nComparing it to AI beating a chess champion Kasparov, he adds:\n\"You copy the software in milliseconds,\" pilots \"need to move to a more intellectual place.\"",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T11:14:45+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "India\u2019s IG Defence has carried out new flight tests of its KAL kamikaze drone at the Pokhran range in Rajasthan, saying the one-way attack weapon can hit targets up to 1,000 km away and navigate without GPS.\n[READ MORE](https://clashreport.com/defense/articles/india-kal-kamikaze-drone-pokhran-snq2nayln3q)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T10:04:55+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -459,6 +513,45 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Our Wars Today"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\uddec\ud83c\udde7\u2694\ufe0f\ud83c\uddfe\ud83c\uddea RAF fighter jets shot down an unidentified drone that was heading towards the UK's largest warship, HMS Prince of Wales, in the Red Sea.\nThe drone originated from the direction of Yemen, which is controlled by the Houthi group.\nThe incident, revealed in a documentary broadcast by Channel 4, was not classified as a direct attack by the Ministry of Defence, which stated that the threat was neutralized before it could pose a danger to the aircraft carrier.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T12:40:29+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Clash Report"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\udde9\ud83c\uddea\ud83c\uddf7\ud83c\uddfa Russian special services may carry out assassinations in Germany using the Novichok combat poison, according to Stefan Kramer, head of the Thuringia Office for the Protection of the Constitution.\n\u201cThis threat is quite real,\u201d he told the newspaper Handelsblatt. Those at risk include employees and managers of defence companies that supply products to Ukraine.\nThe reason for the warnings was the case of two suspected Russian spies accused of spying on the head of a drone manufacturing company. According to investigators, they were preparing his murder.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T12:36:14+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
       ],
       "verified_source_count": 1
     },
@@ -540,23 +633,60 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6 The Houthis claimed they attacked the Al-Faisaliah skyscraper in Riyadh with a drone and caused \"significant damage\" to the building.\nReuters reported that a drone crashed into the Al-Faisaliah skyscraper in the Saudi capital.\nA day before the incident, the Houthis promised to attack the tower in response to a strike on an oil facility in Sanaa.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "publisher": "Mediterranean Man",
+      "text": "\ud83c\uddef\ud83c\uddf5\ud83c\udde6\ud83c\uddfa\u26a1\ufe0f \u2014 Japan is considering establishing joint missile production facilities in Australia as both countries seek to strengthen their domestic defence industries and replenish their missile stockpiles.\nThe initiative comes amid growing global demand for U.S.-made missiles, which has put pressure on supplies and made it increasingly difficult for both countries to replenish their inventories.\nJapan has an established missile manufacturing industry, while Australia is investing heavily in developing its own defence production capabilities.\nSeparately, Tokyo and Canberra are negotiating an agreement to use Australian test ranges for trials of Japanese long-range weapons, including next-generation hypersonic missiles.\nIn September, Japan dispatched a team of specialists to Australia to assess the country's testing infrastructure.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T17:54:10+00:00",
+      "timestamp": "2026-12-07T12:48:37+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "Geopolitics Prime"
+        "Mediterranean Man"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddef\ud83c\uddf5\ud83c\uddee\ud83c\uddf7 The US has rejected Japan\u2019s proposal to increase production of interceptor missiles for US Patriot air defense systems despite an acute shortage of them following the start of the war with Iran, Bloomberg reported, citing sources.\nAccording to the news agency, the US and Japan, the only country licensed by Washington to manufacture these weapons, have held several rounds of negotiations on the matter, but have not yet achieved a breakthrough. \nCurrently, the Japanese company Mitsubishi Heavy Industries produces about 30 missiles per year, most of which are used to replenish Japan\u2019s stockpile of interceptors.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T11:43:50+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ufe0f\ud83c\uddf5\ud83c\uddec \ud83c\udde6\ud83c\uddfa Papua New Guinea is selling a large number of its power plants that were funded through Australian pacific development loans.\nThe loans for the 6 plants cost the PNG government $17 million annually.\nPNG Prime Minister, James Marape said the plants put financial pressure on the nation due to the enormous loans associated with them.\nPNG will not be selling their Chinese funded infrastructure, with claims that China may purchase the Australian funded plants.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-07T04:15:04+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -570,69 +700,49 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Geopolitics Prime",
         "Mediterranean Man",
         "Middle East Spectator"
       ],
-      "verified_source_count": 3
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\udde6 Washington\u2019s ability to provide Ukraine with interceptor missiles and other military support is under threat, because Pentagon\u2019s requested $1.5 trillion budget for the current fiscal year has not yet been approved by the Congress, Defense Secretary Pete Hegseth.\n\u201cThe absence of defense funding jeopardizes our ability, for example, to enhance Ukraine's hand at the negotiating table,\u201d he said. \n\u201cCongressional passage of the president's budget is vital to sustaining US support not just to our own services and to our allies, but to Ukraine, especially with interceptors. President Trump's budget is an absolute requirement for the War Department.\u201d",
+      "publisher": "CASELS",
+      "text": "The latest head of Hamas's military wing, Nafez Sabih, who was killed in an Israeli strike in Gaza City yesterday, was among those responsible for the abduction and subsequent holding of the body of Israeli soldier Staff Sgt. Oron Shaul, the military says.\nShaul, 20 at the time of his death, was killed in Gaza City's Shejaiya neighborhood during the 2014 Gaza War, when the armored personnel carrier he was traveling in came under fire from Hamas anti-tank missiles. His body was recovered by Israel in a clandestine operation in January 2025, shortly before a ceasefire took effect.\nThe military says Sabih, who joined Hamas in 1993, held several roles in the terror group over the years, including commander of the Daraj-Tuffah Battalion, deputy commander of the Gaza City Brigade, and head of its \"military oversight\" department.\nSabih was involved in planning attacks against IDF troops and Israeli civilians. He was also \"involved in the chain of command responsible for the abduction and holding\" of Shaul, the military and Shin Bet say.\nFollowing his appointment as commander of Hamas's military wing in May, becoming the fifth person to hold the position since the start of the war, the terror group sought to conceal his identity from Israel, according to the military.\nDespite those efforts, the IDF located and tracked Sabih over an extended period, waiting for what it described as an optimal opportunity to strike and kill him.\nThe strike on an apartment in Gaza City yesterday killed Sabih while he was meeting with other Hamas commanders.\nThe terror group identified the others killed in the strike as Malik Shubair, head of Hamas's \"military oversight\" department; Mustafa Ammar, Sabih's head of security; and Mahmoud al-Hasri, one of Sabih's aides. The IDF says Ammar also headed the finances division in Hamas's operations department.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T00:34:19+00:00",
+      "timestamp": "2026-12-07T05:54:25+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man"
+        "CASELS"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "Reports originating from slop Israeli Telegram channels claiming the U.S. Navy launched 49 BGM-109 TLAM cruise missiles towards Iran's southern coast are absolutely false.",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf4\ud83c\udde8\ud83c\uddf4 Colombian authorities captured alias \u201cJhon Efer,\u201d identified as the third-in-command of the residual armed group structure Andr\u00e9s Pati\u00f1o in Cauca.\nHe is also accused of overseeing a training school for drone operators allegedly intended to carry out terrorist attacks.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T23:53:27+00:00",
+      "timestamp": "2026-12-07T05:53:39+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "O.K, in all seriousness, here is the \"Do\" and \"Do not\" for the Lebanese Army and other security forces.\n1) Due to the *highly* sectarian nature of Lebanon, with the historical precedent of the LAF being essentially disintegrated during these times, an open and bloody clash with the protestors/rioters is *not* the first, second, or third option to be taken, and is the very final one, this is because a sizeable segment of the Army will be Shia's, and those who aren't will be hesitant to shoot or deal roughly with people who might be friends of friends, and so on.\n2) The LAF does not have the proper firepower to kill and clear off the elements that they wish within a short window to prevent something \"else\" from happening (Hezbollah gunmen participating independently, or Sunni gunmen being rather too excited), they do not have the effective methods for a monopoly of violence.\n3) The smart thing for the LAF to do is to withdraw to government ministries, precincts, residencies of government workers and the likes and cordon them off and secure them, alongside areas where a clear government presence is necessary (main arteries of road networks, airports, etc)\nThe riots/protests will eventually die off by themselves *if* no third party involves itself and proper judicial actions are taken in case of what sparked all of this.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-05T22:10:46+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
+        "CASELS"
       ],
       "verified_source_count": 1
     },
@@ -676,71 +786,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1\ud83c\uddf5\ud83c\uddf8 The IDF has released footage from a GoPro it says belonged to Hamas fighters, showing them using a humanitarian aid warehouse in Gaza as a base to attack Israeli troops.\nAccording to the IDF, the footage was recorded in May 2025 and recovered in eastern Rafah in November 2025. It shows armed men surrounded by boxes marked with the World Central Kitchen logo and \"humanitarian aid,\" leaving the warehouse to fire at soldiers and then fleeing into a tunnel shaft inside the building.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T02:26:09+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Eurofighter Typhoon with the German Air Force, serving under the NATO Quick Reaction Alert (QRA) detachment at \u00c4mari Air Base, Estonia, were scrambled earlier today in response to five Russian aircraft operating in international airspace over the Baltic Sea. As part of NATO\u2019s Integrated Air and Missile Defence, the German Air Force seamlessly took over the mission from Finnish F/A-18s and, following a successful escort, handed it over to the Swedish Air Force.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T02:19:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udde3 Netanyahu lashes out at Eisenkot: 'Tibi has succeeded'\nBenjamin Netanyahu and his Likud party are launching a furious tirade against Gadi Eisenkot after the opposition leader officially succeeded in forming a new government.\nIn a statement posted on X, Likud attacked Eisenkot directly:\n\ud83d\udcac \"Eisenkot is deliberately choosing a minority government controlled by his terror-supporting partners, the enemies of the state. He never wanted unity.\"\nThe party issued a warning to anyone willing to support the new coalition:\n\"Anyone who lends a hand to this disastrous government through support, resignation or abstention will be remembered with infamy and judged by history. In the face of the immense threats from outside, unity remains the only alternative for saving Israel.\"\nBy framing Eisenkot's democratic coalition\u2014which relies on Arab-backed support to hit the 61-seat threshold\u2014as a \"terror-supporting\" puppet government, Netanyahu is trying to delegitimize the incoming government before it even takes office.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Saudis lose 11 drones over Yemen in 48 hours \u2013 reports\n\u00a0\nYemeni air defenses shot down 11 Saudi coalition drones over Sanaa and the provinces of Al-Jawf and Hajjah over the weekend, a military source told Yemen\u2019s Saba News Agency.\nThe reported downing comes amid a sharp intensification of Saudi strikes across Yemen over the past month, including what the Houthis say are punitive, double-tap attacks on civilian areas, amid an escalation of [Yemeni attacks on Saudi energy infrastructure,](https://t.me/geopolitics_prime/77447) airports and financial centers.\nIn the past 48 hours, 15 Yemenis were killed and 55 wounded, according to Yemen\u2019s al-Masirah TV. Ansar Allah-aligned Yemeni armed forces spokesman Yahya Saree said Sunday that Saudi forces had carried out 128 air and missile strikes over the past day targeting Sanaa and six other provinces.\nA Saudi coalition spokesman said on Monday that the Houthis targeted a power plant on Farasan Island. On Sunday, they hit a skyscraper in [Riyadh\u2019s financial center](https://t.me/geopolitics_prime/78818) after a Saudi strike on oil storage tanks in Sanaa.\nHouthi negotiators informed Saudi Arabia via Omani mediators last week that hostilities would end if Riyadh agreed to a comprehensive ceasefire, the reopening and de-blockading of ports and airports, a resumption of Yemeni oil exports and a release of all prisoners.\nA Saudi spokesman said the conflict could end \u201ctomorrow\u201d if Ansar Allah agreed to the [\u201cUN-backed\u201d peace track](https://t.me/geopolitics_prime/75778), which doesn\u2019t include an immediate, unconditional lifting of the Saudi blockade, which has been in place since 2015.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T23:11:58+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "BBC World News",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8 Beirut on lockdown: Protesters block airport road, Hezbollah plans to shut down major arteries\nUnrest in Lebanon is escalating rapidly as protests against the government's push to disarm Hezbollah continue across the country.\nProtesters have erected barriers of rubble on the new airport road in Beirut. The route is now completely blocked and under their control.\nSources tell the Middle East Spectator that Hezbollah has decided to close all major roads in Beirut tomorrow after morning prayers.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T22:20:58+00:00",
+      "timestamp": "2026-12-07T10:47:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -754,53 +806,31 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8 Eisenkot declares victory: I have succeeded' in forming a new government\nIsraeli opposition leader Gadi Eisenkot has officially informed President Isaac Herzog that he has successfully formed a new government, moving to replace Prime Minister Benjamin Netanyahu.\nHe is now awaiting the approval of the Knesset and will seek a confidence vote in the coming days to officially swear in the new government.\nThe move follows weeks of intense negotiations to cobble together a coalition after the deadlocked October 27 election. After decades dominating Israeli politics, PM Netanyahu is set to be ousted by a coalition determined to change the country's direction.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\udde9\ud83c\uddea\ud83c\uddee\ud83c\uddf1 Germany ramps up arms exports to Israel five-fold\n\u00a0\nBerlin is set to close out 2026 with record weapons sales to Israel, with $1.05B already approved in the first nine months of the year, according to government figures cited by Haaretz.\nThe surge in sales is said to include everything from firearms and explosives to aircraft, training systems and surveillance equipment.\nThe delivery of a new $634M Dolphin-class sub, the INS Drakon, built by Germany\u2019s ThyssenKrupp Marine Systems, accounted for over half of this year\u2019s deliveries. The sub is widely thought to be capable of firing missiles that can launch nuclear strikes (officially, Israel neither confirms nor denies its status as a nuclear weapons state).\nThe five-fold jump from ~$281M in 2025 was made possible in part after Berlin lifted briefly-enforced restrictions on arms sales to Israel.\n\ud83d\udc49 In October, Tehran slammed the German government over its hypocrisy [amid the Merz government\u2019s calls](https://t.me/geopolitics_prime/76754) for a de-escalation of tensions after previously praising Israel\u2019s surprise June 2025 attacks as doing the \u201cdirty work\u2026for us all.\u201d\nThyssenKrupp\u2019s predecessors and other German firms currently selling arms to Israel including Rheinmetall, RENK Group, Diehl Defense and Airbus (the group that absorbed Messerschmitt and Heinkel) manufactured arms for the Nazi war machine in the 40s. Germany continues to pay out $1B+ in pension and care costs for Holocaust survivors worldwide, many of them residents of Israel.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T20:18:58+00:00",
+      "timestamp": "2026-12-07T09:25:24+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Geopolitics Prime",
-        "Mediterranean Man",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 3
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Houthis target one of Riyadh\u2019s defining landmarks in response to Saudis\u2019 Sanaa strikes\n\ud83d\udde3 \u201cOur armed forces have carried out a precise operation targeting the Al Faisaliah Tower in Riyadh, the Saudi enemy\u2019s capital. The strike was direct, by the grace of God, causing significant damage to the tower,\u201d Yahya Saree, spokesman for the Ansar Allah-aligned Yemeni armed forces, said.\nThe Saudi-led coalition confirmed earlier in the day that an unspecified office tower in Riyadh had been struck by a projectile, and that no one was hurt. Foreign journalists and eyewitnesses said Al Faisaliah was the building hit, with smoke said to have risen from the building and emergency services deployed.\nThe strike follows Saree\u2019s warning Saturday that Riyadh financial district buildings would be targeted, including the capital\u2019s Aramco building and Al Faisaliah, with its distinctive tapering spire crowned by a glowing golden glass orb.\nSaree warned \u201call investors and capital owners to leave Saudi Arabia immediately\u201d because it was \u201cunsafe,\u201d and urged employees of the towers to \u201cevacuate immediately\u201d and anyone in their vicinity to stay away \u201cif the enemy carries out its threat to target what it has announced it would target in the Yemeni capital Sanaa.\u201d\nSaudi forces ended up striking Sanaa\u2019s al-Sabaha fuel depot Saturday. A Yemen Petroleum Company source told the Saba News Agency the facility\u2019s storage tanks had been empty for over a year, and held no military value. The coalition launched strikes targeting other sites in Taiz, Dhamar, Hajjah, Saada and Al Bayda the same day, ostensibly as [a \u201cdecisive military response\u201d ](https://t.me/geopolitics_prime/78763)to Houthi attacks.\nAl Faisaliah Tower was completed in 2000, becoming Saudi Arabia\u2019s first true skyscraper. The 267M-tall building cost up to $800M to build, and is home to corporate offices, restaurants, a five-star hotel and elite retail.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T18:06:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
         "Geopolitics Prime"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udde8\ud83c\uddf3\ud83d\ude80 China\u2019s upgraded DF-17 hypersonic missiles could challenge US bases in Japan, military analysis says\nAn upgraded version of China\u2019s DF-17 hypersonic missile could penetrate US and Japanese air defenses across the first island chain in a hypothetical conflict, potentially crippling key military installations, according to an analysis published in a Chinese military journal and cited by the South China Morning Post.\n\u2666\ufe0f The missile\u2019s maneuverable hypersonic glide vehicle is designed to evade interception by systems such as THAAD, Patriot PAC-3 and Aegis, the analysis claims\n\u2666\ufe0f A new biconic warhead variant could complement the existing waverider design, offering a heavier payload and greater suitability for mass production\n\u2666\ufe0f But the DF-17\u2019s high cost makes it unsuitable for large-scale use. The authors argue that China would need to combine it with cheaper missiles and suicide drones to sustain high-intensity operations\n\u2666\ufe0f The analysis estimates that striking a major installation such as Kadena Air Base in Okinawa could require 60 to 120 ballistic or cruise missiles\nThe broader argument is that China is seeking to build a cost-effective deterrent capable of challenging US military power in the western Pacific.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddf5\ud83c\uddf8 Microsoft helps Israel spy on Palestinians via European servers \u2013 report \nTwo rights groups are filing a complaint against Microsoft with the Dutch data protection authority on Monday, citing violations of EU privacy laws, according to a European media report.\nCorporate watchdog Eko and Dutch human rights organization The Rights Forum obtained internal Microsoft documents from a whistleblower indicating that the company\u2019s data center in Middenmeer supports Al Munasseq, a mobile app operated by the Israeli government.\nPalestinians use the app to:\n\ud83d\udd36 Obtain permits to enter Israel and East Jerusalem for work.\n\ud83d\udd36 Secure access to medical treatment.\n\ud83d\udd36 Obtain permission to visit religious sites.\n\ud83d\udd36 Confirm their return to the West Bank by submitting selfies with GPS tracking enabled.\nThe groups say Microsoft is processing Palestinians\u2019 location, device and biometric data without a legal basis under the EU\u2019s General Data Protection Regulation. Certain violations can result in fines of up to 4% of a company\u2019s annual global turnover.\nMicrosoft said it would investigate the allegations, maintaining that it does not provide technology to facilitate mass surveillance of civilians.\nThe complaint comes ahead of Microsoft\u2019s December 8 shareholder meeting, where investors will vote on proposals concerning human rights and the company\u2019s handling of data in conflict zones.\nIn September 2025, Microsoft suspended certain services provided to Israel\u2019s Defense Ministry after an internal investigation corroborated parts of a media report on the mass surveillance of Palestinians.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T17:25:32+00:00",
+      "timestamp": "2026-12-07T08:44:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
