@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:55:17.256559+00:00",
+  "generated_at": "2026-12-08T14:09:02.993790+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -231,6 +231,25 @@
     },
     {
       "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3786\r\nIssue Time: 2026 Dec 08 0507 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3785\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 3431 pfu\nMax time: 2026 Dec 07 1630 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-08 05:07:20.143",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
       "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3785\r\nIssue Time: 2026 Dec 07 0512 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3784\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 2622 pfu\nMax time: 2026 Dec 06 1745 UTC",
       "source": "NOAA Space Weather",
       "source_type": "official",
@@ -306,83 +325,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5461\r\nIssue Time: 2026 Dec 04 2313 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5460\nValid From: 2026 Dec 04 0429 UTC\nNow Valid Until: 2026 Dec 05 1200 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-04 23:13:08.267",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "text": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM\nGadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-07T15:21:07+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "BBC World News",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "text": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope\nThe Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-07T11:28:46+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "text": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says\nThe pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-07T10:49:32+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
       "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf7/\u2622\ufe0f BREAKING: Iran\u2019s Foreign Minister, Abbas Araqchi, confirms for the first time that the fatwa banning nuclear weapons no longer exists:\n\u2018Our martyred supreme leader was a religious leader at the same time, and he had a fatwa, which said that nuclear weapons and all kinds of weapons of mass destruction are haram.\nThey assassinated and martyred such a religious leader, so there is no fatwa like that anymore\u2019.",
@@ -394,13 +336,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Geopolitics Prime",
         "Middle East Spectator"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -481,6 +422,63 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
+      "text": "Around 10,000 civilians were killed in Sudan's armed conflict in the first ten months of this year, with more than half in the Kordofan region, Sudan Tribune reported, citing the Sudan Protection Cluster. \nThe report said increasingly frequent drone and air strikes pose a growing threat, with women, children, and people with disabilities most vulnerable, while men and adolescents face arbitrary detention and forced recruitment. \nLandmines and unexploded ordnance are preventing displaced people from returning home.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T14:06:40+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddf9\ud83c\uddf7 The Turkish Ministry of Defense announced that one of its first pilots performed his first solo flight on a Eurofighter Typhoon fighter jet of the upgraded \"Tranche 4+\" version, as part of the ongoing program to adapt to operating this aircraft in the UK.\nThey continue to integrate these aircraft into their fleet.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T13:58:53+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 US Vice President Vance was asked about the risk to American soldiers in the Strait of Hormuz area in connection with the F-16 fighter jet shot down last week, and he replied that danger always exists.\n\"We are not in a state of active military operations, and certainly the president can use military capabilities to change that, but at this stage it does not feel like the risk to our soldiers is so great as to justify military intervention.\"\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T11:38:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
       "text": "\ud83c\uddee\ud83c\uddf1\u2694\ufe0f\ud83c\uddf5\ud83c\uddf8\ud83c\uddf1\ud83c\udde7 Israel's upcoming PM, Gadi Eisenkot, is the chief architect of the \"Dahieh/Dahiya Doctrine\" which he formulated in the 2006 Lebanon War when he commanded the IDF's Special Operations Directorate.\nThe Dahieh Doctrine is the disproportionate destruction of civilian residences and infrastructure, named after the majority Shia Dahieh neighbourhood in Beirut, Lebanon, which was severely damaged in 2006.\nThis doctrine would be taken to new heights by Benjamin Netanyahu after October 7th 2023 against Gaza and again in southern Lebanon\nJust like in Netanyahu, Eisenkot opposes the creation of a Palestinian state and favors the continued expansion of Israeli settlements in the West Bank. Unlike Netanyahu, Eisenkot is ready to enforce U.S. president, Donald Trump's Gaza Board of Peace plan which would disarm Hamas and legalise Israeli occupation of the Gaza Strip.",
       "source": "Telegram",
       "source_type": "telegram",
@@ -526,101 +524,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-07T13:04:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddec\ud83c\udde7\u2694\ufe0f\ud83c\uddfe\ud83c\uddea RAF fighter jets shot down an unidentified drone that was heading towards the UK's largest warship, HMS Prince of Wales, in the Red Sea.\nThe drone originated from the direction of Yemen, which is controlled by the Houthi group.\nThe incident, revealed in a documentary broadcast by Channel 4, was not classified as a direct attack by the Ministry of Defence, which stated that the threat was neutralized before it could pose a danger to the aircraft carrier.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T12:40:29+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\udde9\ud83c\uddea\ud83c\uddf7\ud83c\uddfa Russian special services may carry out assassinations in Germany using the Novichok combat poison, according to Stefan Kramer, head of the Thuringia Office for the Protection of the Constitution.\n\u201cThis threat is quite real,\u201d he told the newspaper Handelsblatt. Those at risk include employees and managers of defence companies that supply products to Ukraine.\nThe reason for the warnings was the case of two suspected Russian spies accused of spying on the head of a drone manufacturing company. According to investigators, they were preparing his murder.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T12:36:14+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf6 Iran is massing forces near the border with Iraqi Kurdistan.\nThe American Arabic-language TV channel Al-Arabiya reports an unusual concentration of Iranian troops on the border with Iraqi Kurdistan.\nAccording to the report, based on information from sources in the Kurdish opposition in Iran, these troop concentrations \u2014 consisting of thousands of soldiers from the Islamic Revolutionary Guard Corps \u2014 have been reinforced with drones and air-defense systems, which indicates preparation for a military confrontation with the US and Israel.\nTo support its claims, Al-Arabiya cites a statement by the commander of the Iranian army\u2019s ground forces, Brigadier General Amir Ali Jashani, in which he says that more than 50 combat and support units have been deployed in various areas along the western border of the Islamic Republic.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T01:49:23+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "The Chinese FK-3000 short-range air defense (SHORAD) system, developed by the China Aerospace Science and Industry Corporation (CASIC), is on display at the 16th China International Aviation and Aerospace Exhibition in Zhuhai.\nThe system is mounted on a Shaanxi SX2220 6\u00d76 tactical military truck with an armored cab and combines a 30mm automatic cannon with a modular missile launcher.\nIts two missile launcher stations can be configured to carry up to 96 FK-3000/S miniature interceptor missiles using quad-pack canisters. These are designed to engage drones and loitering munitions at ranges of approximately 300 metres to 5\u201312 km. Also, the launchers can accommodate 6\u201312 larger FK-3000/L missiles, depending on the configuration, for engaging helicopters, fixed-wing aircraft and cruise missiles at ranges of up to 22\u201325 km.\nFor close-range engagements, the system relies on its 30mm automatic cannon capable of firing programmable airburst ammunition, as well as high-explosive incendiary and armour-piercing rounds.\nIts sensor suite includes a multi-panel active electronically scanned array (AESA) radar providing 360-degree coverage and capable of detecting aerial targets at ranges of up to approximately 30 km. The radar is designed to track large numbers of low-altitude, slow-moving and small targets with a low radar cross-section (RCS), including small drones.\nThe system is also equipped with an independent electro-optical/infrared (EO/IR) targeting suite comprising a daylight camera, thermal imager and laser rangefinder, allowing it to detect and track targets passively without relying on radar, including in heavily jammed environments.\nDepending on the configuration, the FK-3000 can also incorporate radio-frequency and microwave jamming equipment to disrupt drone navigation and command links without expending interceptor missiles.\nOne of its more unusual features is its ability to control up to two unmanned ground vehicles (UGVs), effectively acting as robotic wingmen. Each auxiliary vehicle carries its own optical sight and up to 24 additional miniature interceptor missiles, providing additional coverage and increasing the available missile inventory by another 48 interceptors.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T00:49:49+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf7 Iran has reached a strategic level in terms of the production of missiles and advanced air defense systems, Deputy Commander of the Islamic Revolution Guards Corps (IRGC, elite units of the Iranian army) Mostafa Izadi said.\n \u201cIn the field of missile weapons and advanced air defense systems, technological development and production capacities have reached a strategic level. The country\u2019s drone production also has the potential to manufacture beyond operational requirements,\u201d he said as quoted by Press TV.\nThe United States has failed to force Iran to surrender, he said, adding that the development of the country\u2019s military capabilities makes it possible for Tehran to guarantee its sovereignty.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-06T23:28:56+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -682,13 +585,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Geopolitics Prime",
         "Mediterranean Man"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -712,12 +614,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "The latest head of Hamas's military wing, Nafez Sabih, who was killed in an Israeli strike in Gaza City yesterday, was among those responsible for the abduction and subsequent holding of the body of Israeli soldier Staff Sgt. Oron Shaul, the military says.\nShaul, 20 at the time of his death, was killed in Gaza City's Shejaiya neighborhood during the 2014 Gaza War, when the armored personnel carrier he was traveling in came under fire from Hamas anti-tank missiles. His body was recovered by Israel in a clandestine operation in January 2025, shortly before a ceasefire took effect.\nThe military says Sabih, who joined Hamas in 1993, held several roles in the terror group over the years, including commander of the Daraj-Tuffah Battalion, deputy commander of the Gaza City Brigade, and head of its \"military oversight\" department.\nSabih was involved in planning attacks against IDF troops and Israeli civilians. He was also \"involved in the chain of command responsible for the abduction and holding\" of Shaul, the military and Shin Bet say.\nFollowing his appointment as commander of Hamas's military wing in May, becoming the fifth person to hold the position since the start of the war, the terror group sought to conceal his identity from Israel, according to the military.\nDespite those efforts, the IDF located and tracked Sabih over an extended period, waiting for what it described as an optimal opportunity to strike and kill him.\nThe strike on an apartment in Gaza City yesterday killed Sabih while he was meeting with other Hamas commanders.\nThe terror group identified the others killed in the strike as Malik Shubair, head of Hamas's \"military oversight\" department; Mustafa Ammar, Sabih's head of security; and Mahmoud al-Hasri, one of Sabih's aides. The IDF says Ammar also headed the finances division in Hamas's operations department.",
+      "text": "Overnight, Russia launched 129 drones, including 76 jet-powered Shaheds. Ukrainian air defenses shot down or suppressed 96 drones, including 54 jet-powered Shaheds. Impacts were recorded at 15 locations and falling debris at eight others.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T05:54:25+00:00",
+      "timestamp": "2026-12-08T07:09:47+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -731,12 +633,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf4\ud83c\udde8\ud83c\uddf4 Colombian authorities captured alias \u201cJhon Efer,\u201d identified as the third-in-command of the residual armed group structure Andr\u00e9s Pati\u00f1o in Cauca.\nHe is also accused of overseeing a training school for drone operators allegedly intended to carry out terrorist attacks.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\uddf4\ud83c\uddf2 Footage captured this morning reportedly shows a ship in the Strait of Hormuz following an attack by an Iranian anti-ship cruise missile.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T05:53:39+00:00",
+      "timestamp": "2026-12-08T07:09:02+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -750,12 +652,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa [The Atlantic](https://www.theatlantic.com/international/2026/12/russia-ukraine-nato-jet-powered-drones/689682/?gift=SCYx-5scVta3-cr_IlgTyYqXIHGx7iNYO9SKa8_t9yg): Ukraine's aging, NATO-donated F-16s have become its best weapon against Russia's new jet-powered Shahed drones, which Russia is reportedly building at 3,000 a month.\nOne F-16 unit has downed more than 2,500 Shaheds and 600 cruise missiles in two years. Ukraine has around 50 of the jets, flown by young pilots averaging just 167 flight hours.\nThe pilots are so short of ammunition that some now fire non-explosive training rounds, but each kill still costs only a few thousand dollars, far less than an air-defense missile.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ud83c\uddfa\ud83c\udde6\ud83c\uddfa\ud83c\uddf8Ukrainian President Zelenskyy alerts that Ukraine hasn't gotten a shipment of interceptors since September. \n\"United States is very important geopolitically even just really because it's very important to support Ukraine. Yes money, yes weapon, they don't give us money by the way now, we are thankful they give us weapon and it's important and or anti ballistic but during from September we didn't get any anti ballistic missiles from The United States Of America. \nWe hope that we will but we didn't. It's more than you know we you need United States to stop Putin. This is one of the element how to pressure on Putin, to stop him.\"\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T02:33:23+00:00",
+      "timestamp": "2026-12-08T06:10:40+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -769,12 +671,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8 Flight tracking data shows five US Air Force C-17A Globemaster III cargo planes in the air over Europe and the Mediterranean. Four of them took off from Ramstein Air Base in Germany and are heading towards the Middle East, with two now approaching Israel. The fifth is flying back to Europe from Incirlik Air Base in Turkey.\nMeanwhile, three US refueling tankers, two KC-46A Pegasus and one KC-135 Stratotanker, are operating over Jordan and the UAE.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddeaTwo Saudi one way attack drones targeted a reported Houthi site in the Bayt Baws area of Sanaa. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T02:32:53+00:00",
+      "timestamp": "2026-12-08T06:09:59+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -782,6 +684,196 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 An explosion was heard in Jask moments after a missile launch, with smoke seen rising from the area.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T06:02:28+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddec\ud83c\udde7[BBC](https://www.bbc.com/news/articles/cwm2m90e470zo): British Prime Minister Burnham announced that Britain will send a [new batch](https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership) of Storm Shadow missiles to Ukraine next month. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T05:57:54+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde9\ud83c\udde6\ud83c\uddea [Human Rights Watch](https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters): UAE authorities trained Colombian contractors and Sudanese Rapid Support Forces fighters and gave them instructions for military operations in Sudan, according to interviews with seven Colombian fighters and 11 former RSF officers.\nInterviewees described training at Emirati bases, including on drones, and operational instructions communicated through an encrypted messaging app. HRW said the findings indicate deeper direct UAE involvement in RSF operations than previously documented.\nHRW urged governments to suspend arms sales and military cooperation with the UAE and investigate officials potentially complicit in RSF atrocities. Emirati authorities had not responded to its findings before publication. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T05:57:26+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udea8\ud83c\udde8\ud83c\uddf3 China showcases its most powerful stealth fighter engine\nChina\u2019s domestically developed Tianshan engine made its public debut at the Zhuhai air show, marking another step toward technological self-sufficiency in military aviation, the South China Morning Post reports.\nThe Aero Engine Corporation of China describes the Tianshan as an entirely new high-thrust military turbofan representing a generational leap in performance and already powering advanced Chinese fighters.\nObservers have linked the new engine to the WS-15, reportedly fitted to China\u2019s fifth-generation J-20 stealth fighter.\nDomestically produced engines are increasingly powering China\u2019s major military aircraft, including the Y-20 heavy transport, J-20 and J-35 stealth fighters, and carrier-based J-15T.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T13:09:35+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcd1\ud83c\udde9\ud83c\uddea D\u00e9j\u00e0 vu? Germany plans to deploy troops to Ukraine, okays task force to direct strikes on Russia\n\u00a0\nGermany\u2019s Federal Intelligence Service (BND) has received a green light to deploy intel specialists, including seconded Bundeswehr personnel, to Ukraine to work alongside local drone and cyber forces, and has set up a specialized \u201ctargeting\u201d unit to identify targets in Russia and share coordinates with Ukraine.\nThe mission, approved at the legislative level, will officially kick off January 1. Tagesschau reports that the nature of the operation means it doesn\u2019t require a standard mandate from the Bundestag on the deployment of Bundeswehr forces abroad.\nThe Kremlin warned Tuesday that Moscow would take Berlin\u2019s new operation under advisement in its own calculations.\nTensions between the two countries are already at unprecedented highs amid Germany\u2019s military deployments along Russia\u2019s western flank, on-again-off-again plans to deploy new US missiles, the ramping up of German arms aid to Ukraine, and the Merz government\u2019s multi-trillion-dollar military modernization push, intended to bring the nation to a state of war readiness by 2029.\nBut while the formal, official BND-led mission is new, the presence of foreign nationals operating alongside Ukrainians in NATO\u2019s proxy war against Russia is not. Last month, Russian investigators said they had information about 4k+ mercenaries from 70+ countries fighting on the Ukrainian side.\nThe Russian military has a record of targeting these forces without mercy (~200+ killed at a training camp in western Ukraine in March 2022, 60+ mostly French mercs killed in Kharkov in January 2024, 15+ killed, 100+ wounded at a camp outside Kropivnitskiy, central Ukraine in July 2025).\n\ud83d\udc49 Bundeswehr Brig. Gen. (ret.) Erich Vad, a former military advisor to Chancellor Merkel, warned last week that if Berlin were to \u201center a European war now, nothing [would] be left of Germany.\u201d\nOpposition figures from Sahra Wagenknecht and Oskar Lafontaine to Alice Weidel and Tino Chrupalla have warned extensively of the dangers of Germany being pulled into a conflict with Russia, calling for immediate measures to end the crisis.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T11:50:52+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcf9\ud83e\udd14 Hookah in hand, ex-British diplomat shows who really runs Hormuz\nSitting on the Strait of Hormuz shore by the Iranian Bandar Abbas port, former UK diplomat Craig Murray called the cluster of ships waiting there \"a graphic illustration that Tehran is in full control of shipping through the Strait of Hormuz.\"\nAt the same time, Murray marveled at the port city's atmosphere and the Iranian hospitality.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T09:28:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcf9 Geran hit caught on camera\nRussian Geran drones hammered Naftogaz gas plant in Ukraine's Poltava region. \nFootage of the strike is now circulating on social media.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T07:24:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddec\ud83c\udde7 UK eyes hiring private firms against Russian subs\nThe plan, called the Atlantic Net program, was unveiled at the beginning of December by UK Defense Secretary Wes Streeting and describes anti-submarine warfare run by private contractors, British media reported.\nThe strategy reportedly includes the use of sea drones, coastal missiles, and weapons on commercial ships. In November, the British government signed a $117 million partnership with American firm Ocean Infinity to deploy a network of underwater sensors and AI systems to track submarines in the North Atlantic.\nCritics warn that the shift to a \"hybrid fleet\" concept risks exposing commercial vessels to retaliation. In addition, by betting on unmanned boats that can operate only in low seas, the fleet risks losing its ability to operate in the harsh conditions of the open ocean, analysts say.\nThe shift in the UK's naval strategy comes as the Royal Navy finds itself extremely stretched.\n\ud83d\udd34 The number of Royal Navy surface warships has fallen to a historic low of 11 combat vessels, compounded by an acute personnel shortage\n\ud83d\udd34 At the same time, only about 50% of the fleet is at high readiness, while the remaining ships sit idle in docks awaiting repairs\nThe push also comes amid a separate [supply-chain scandal](https://t.me/geopolitics_prime/73270). In August 2026, The Telegraph claimed that cameras on the Royal Navy's K3 Scout uncrewed surface vessels were transmitting \"heartbeat\" signals to an IP address in China. The incident raised further concerns about the Royal Navy's visibility into its supply chains and the risks of integrating commercially sourced electronics into military platforms.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T06:43:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcacWhat happens to Gaza under Eisenkot?\n\u00a0\nGaza is the most \u2018toxic\u2019 element of the Netanyahu legacy prime minister designate Gadi Eisenkot is set to inherit.\nThe crisis has triggered an unprecedented drop in Israel\u2019s international standing, sparked UN and ICJ \u201cgenocide\u201d probes, and opened many Americans\u2019 eyes about the corrosive nature of the [US-Israel relationship](https://t.me/geopolitics_prime/77243). It\u2019s also sparked a wave of regional wars stretching from Lebanon and Yemen to Iran.\nEisenkot has a mixed and contested record regarding Gaza and the Palestinian \u2018problem\u2019.\n\u27a1\ufe0f During a wave of stabbing attacks in the West Bank in 2015-2016, while serving as Netanyahu\u2019s chief of general staff, he opposed broad collective punishment for Palestinians, and called on soldiers not to fire indiscriminately at minors carrying primitive weapons.\n\u27a1\ufe0f After October 7, Eisenkot urged Netanyahu to secure the release of Israeli hostages before starting a prolonged ground invasion of Gaza, and demanded a clear exit strategy. He later accused the cabinet of harboring \u201cextraneous and political considerations\u201d guiding their war policy.\n\u27a1\ufe0f But at the same time, Eisenkot is a key architect of the so-called Dahiya Doctrine, which calls for the disproportionate application of military force and large-scale punitive strikes on civilian infrastructure (Dahiya is the Beirut suburb [levelled by Israel ](https://t.me/geopolitics_prime/76892)during the 2006 Lebanon War).\n\u27a1\ufe0f Eisenkot opposes Palestinian statehood, and supports removing Hamas from power in Gaza and dismantling its military wing (pledging to end Hamas rule within 18 months of taking office).\n\u27a1\ufe0f Israeli media including JPost and The Times of Israel expect Eisenkot to try to accomplish this using Trump\u2019s Gaza framework \u2013 which Netanyahu\u2019s government formally accepted but undermined. The Trump plan intends to gradually disarm Hamas and transfer governance to [a technocratic committee](https://t.me/geopolitics_prime/78856).\n\u27a1\ufe0f If that fails, Eisenkot reportedly envisions \u201ccreative operations,\u201d the details of which have not been publicized, to do the job.\n\u27a1\ufe0f The Center for Strategic and International Studies suggests that compared to Netanyahu\u2019s cabinet, Eisenkot \u201charbors no expansionist ambitions,\u201d and does not want to see the IDF having to rule over civilian populations for prolonged periods of time, whether in Gaza, the West Bank or Lebanon.\n\u27a1\ufe0f Analysts expect him to increase humanitarian aid to Gaza to improve Israel\u2019s diplomatic image, and appease Arab minority party lawmakers supporting his cabinet.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T05:21:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udd0d Trump refused Netanyahu's call, has no plans to resume Iran war \u2014 report\nPresident Donald Trump refused to take a phone call from Prime Minister Benjamin Netanyahu last week, according to a Channel 12 report citing White House officials. The White House later denied the claim about the refused call.\n\ud83d\udcac A senior Trump adviser said he is \"not aware of any intention by the president to order a strike in the coming days,\" adding: \"It sounds as though Netanyahu is trying to cook up a war.\"\nTrump reportedly wants an agreement from an elected Israeli prime minister before taking action. He spoke with Gadi Eisenkot, who said he saw no immediate need to attack Iran, and Trump concurred.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-08T04:40:18+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -794,161 +886,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-08T01:39:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\u2622\ufe0f Araghchi confirms fatwa banning nuclear weapons no longer exists\nIran's Foreign Minister Abbas Araghchi has stated for the first time that the religious fatwa prohibiting the development of nuclear weapons is no longer in effect.\n\"Our martyred supreme leader was a religious leader at the same time... They assassinated and martyred such a religious leader, and there is no fatwa like that anymore,\" he told Tucker Carlson.\nWith the death of the leader who issued the decree, Iran is signaling that this specific religious barrier to weaponization is gone.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T23:05:13+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Geopolitics Prime",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1 Eisenkot\u2019s government will be the downfall of Israel \u2013 Netanyahu\n\ud83d\udde3 \u201c[Joint List lawmaker Ahmad] Tibi and his friends who essentially control the Eisenkot government\u2026completely control the Knesset and will control the government if and when it is formed, today they are bringing a bill to repeal the Nation-State Law. This is the law that states that the State of Israel is the nation-state of the Jewish people,\u201d Benjamin Netanyahu said in a new address.\nTheir goal will be \u201cto erase all our national symbols, and establish a so-called bi-national state. But that is not their intention. Their intention is to establish a Palestinian state on the ruins of the Jewish state,\u201d Netanyahu claimed.\n\ud83d\udde3 \u201cFor this purpose, they will also bring hundreds of thousands of Palestinians in,\u201d he added, suggesting that from there, they will take over the Knesset, the government and the state and destroy it \u201cfrom within,\u201d leaving it unable \u201cto defend itself against the enormous, enormous threats from outside.\u201d\nTehran is \u201cjust waiting for this government to be established, because they know it will not stand up to anything. The same thing is happening in Lebanon. The same thing is happening in Syria,\u201d Netanyahu said.\nThe prime minister vowed to fight to the end, saying \u201cthe same courage that is shown on the military battlefield\u201d is needed on the \u201cpublic battlefield,\u201d and that he and his allies would be like the biblical Maccabees, Jewish rebels who fought the Seleucid Greek Empire in the 2nd century BC.\nLawmakers from the Democrats (former Labor) and the Palestinian minority-led Joint List bloc submitted bills to repeal the 2018 Basic Law on Monday, a move Netanyahu\u2019s Likud allies slammed as an attempt by Eisenkot and his \u201cterror-supporting partners\u201d to abolish Israel\u2019s current constitutional status, along with the \u201cthe flag, the menorah, the Hatikvah national anthem, independence day, Shabbat, Jerusalem and the Hebrew language.\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T20:31:57+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "BBC World News",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\u2708\ufe0fPentagon bets on cheap Reaper successor after losing a quarter of its fleet\nThe Pentagon is now accelerating its Massed Modular Aircraft program, which aims to field a cheaper MQ-9 Reaper drone successor, as seven companies have been selected to advance designs toward prototyping, according to the US Department of War Innovation Unit.\nThe new drone is designed to be [cheap enough to lose](https://t.me/geopolitics_prime/70584?single). The Air Force and the Defense Innovation Unit want the base aircraft to cost about $10 million, excluding sensors and weapons, and the service aims to have 500 of them by 2032. The list of chosen companies includes Reaper's previous manufacturer General Atomics and Anduril Industries.\nThe Reaper drone is a slow, non-stealthy platform designed for permissive airspace. Against a peer adversary with layered air defense, it is a large, predictable target. The Pentagon has lost at least 45 Reapers since the war with Iran [began](https://t.me/geopolitics_prime/75836), roughly a quarter of its pre-war inventory of about 185 aircraft, with equipment losses exceeding $1.3 billion.\nThere is no production line left to replace them. General Atomics closed the MQ-9A line in 2025, and restarting it would take two to three years. The company has fewer than 10 new or used airframes available for purchase, and each Reaper costs between $30 million and $50 million depending on configuration.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T19:41:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd0d Azerbaijan walks a tightrope, balancing Israel alliance against risk of war with Iran\n\u00a0\nAzerbaijani President Ilham Aliyev threw President Trump a surprise curve ball during [their meeting](https://t.me/geopolitics_prime/78626) in Washington last week, undermining the core objective of the US-Israeli war with Iran: regime change.\n\ud83d\udde3 \u201cAny kind of external interference into regime changes is unacceptable in international relationships. This is a position of Azerbaijan because it\u2019s a matter of the people of Iran to choose who will govern them,\u201d Aliyev said, urging the US and Iran to make peace.\n\u00a0\nBaku\u2019s apprehension is understandable. The country:\n\u00a0\n\u27a1\ufe0f shares a 689 km border with Iran, including the strategically vulnerable but economically vital [Nakhichevan exclave](https://t.me/geopolitics_prime/78397)\n\u27a1\ufe0f is situated near large concentrations of Iranian Army, IRGC Ground Force and seasoned Basij personnel, plus a small but nimble naval presence in the Caspian\n\u27a1\ufe0f is near IRGC Aerospace Force assets, which in the event of a prolonged, full-scale war could squeeze Azerbaijan\u2019s economy by targeting its Caspian oil and gas platforms, airspace corridors, and the Baku-Tbilisi-Ceyhan Pipeline, which accounts for 80% of Azerbaijan\u2019s oil exports to global markets\n\u00a0\nThese concerns, combined with smooth and timely diplomacy by both sides, allowed Tehran and Baku to avoid coming to blows following the March 5 incident in Nakhichevan involving [mystery drones](https://t.me/geopolitics_prime/66098) alleged to have been fired from Iran.\n\u00a0\nBut Tehran remains weary of its northern neighbor\u2019s close [security](https://t.me/geopolitics_prime/77375), intelligence and arms trade ties with Israel, unparalleled among any other nation directly bordering it:\n\ud83d\udd34 Israel deployed dozens of special operations troops in Azerbaijan during the Iran war, according to CNN\n\ud83d\udd34 Azerbaijan accounts for 40-45% of Israel\u2019s crude imports, ramping up deliveries after October 2023\n\ud83d\udd34 Iran rejects Azerbaijan\u2019s Trump-backed push to connect Nakhichevan to the mainland via a new road, rail and pipeline infrastructure corridor, which threatens to cut off Iran\u2019s strategic links to traditional regional partner [Armenia](https://t.me/geopolitics_prime/76930), and could easily be infiltrated by US and Israeli intelligence services\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T17:38:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf0\ud83c\uddf5\ud83d\udee5 North Korea races to finish its first nuclear sub \u2013 report\nNorth Korea's first nuclear-powered submarine is nearing the end of its external construction, according to South Korean military intelligence, with analysts projecting a launch as early as 2027 and operational deployment possibly by mid-year, media reports.\nThe submarine was reportedly unveiled in March 2025 and shown again in December 2025 with a substantially assembled hull.\nIt remains unclear whether the design is meant for serial production or as a test platform before larger submarines follow. A nuclear-powered submarine would give North Korea a platform with effectively unlimited submerged range, making its nuclear forces harder to detect and placing US military assets across the Pacific within reach of various missile types.\nThe country has also been advancing its underwater launch[ capabilities](https://t.me/geopolitics_prime/70648?single). In October 2026, it test-fired two types of submarine-launched strategic cruise missiles from the eastern waters.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T16:57:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddef\ud83c\uddf5 US pushes back Japan\u2019s bid to increase its Patriot stocks amid domestic shortage\n \nAfter several rounds of talks, the US effectively blocked Japan\u2019s proposal to boost its domestic production of Patriot missiles, Bloomberg reports.\nThe damaged production chain is reportedly now the key factor causing the halt. With Pentagon stockpiles shrinking, the US chose to concentrate on making $4 million interceptors [at home](https://t.me/geopolitics_prime/78627) instead of increasing production abroad.\n\ud83d\udc49 Japan faces another obstacle: US restrictions on missile seekers, put in place after Japan gave priority to developing next-generation warplanes over producing missiles. Seekers are components of the missile\u2019s guidance systems, manufactured by Boeing. The company says it makes about 1,000 seekers a year, but reports indicate that the shortage of these parts is the main limit on expanding production in both the US and Japan.\nJapan is the only foreign country currently licensed to produce Patriot missiles. Mitsubishi Heavy Industries provides about 30 missiles each year. In 2023, Japan loosened its rules on arms exports, which let it send finished missiles to the US.\nBut the depleted stockpiles of interceptor missiles from[ the Iran war](https://t.me/geopolitics_prime/78725) made it very hard for the US to back its allies around the world. Lockheed Martin delivers roughly 50 PAC-3 MSE missiles a month, under a seven-year deal to raise yearly production to 2,000.\nThis push adds to Japan\u2019s efforts to build up[ its military](https://t.me/geopolitics_prime/74965), which China and Russia have described as a \u201cmilitarization drive.\u201d China has since revealed upgraded[ DF-17 hypersonic missiles](https://t.me/geopolitics_prime/78816?single) that can get through US and Japanese air defenses, and it warned of more instability in the region.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T16:16:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Geopolitics Prime",
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83e\ude96 Board of Peace peacekeepers heading to Gaza to \u2018do Israel\u2019s dirty work\u2019, observers fear\n\u00a0\nMorocco, Kosovo and Albania will deploy up to 500 personnel to Rafah by February as part of the Board of Peace\u2019s International Stabilization Force (ISF) mission in Gaza, commander Jasper Jeffers recently announced.\nThe mission\u2019s primary objective is facilitating \u201cdemilitarization,\u201d according to the US Army Major General. Jeffers added, however, that the ISF would not take any steps to \u201chinder the Israeli military\u2019s ability to respond to imminent threats,\u201d assuring his force is \u201caligned with the IDF on all our tasks.\u201d\nThe ISF\u2019s UN-authorized mandate gives the militarized force responsibilities for decommissioning weapons from \u2018non-state armed groups\u2019, securing borders and training local police. Hamas, whose political wing is [Gaza\u2019s de facto government](https://t.me/geopolitics_prime/78120), interprets the force\u2019s role differently, expecting it to focus first and foremost on separating Gaza\u2019s residents from the IDF, and stopping Israeli ceasefire violations.\nBut analysts fear Gaza should not expect relief once the ISF deploys, characterizing the force as a trojan horse made up of troops from countries with close diplomatic and [other ties to Israel](https://t.me/geopolitics_prime/78431), sent to the besieged Strip for [ulterior purposes](https://t.me/geopolitics_prime/70754).\n\ud83d\udde3 \u201cIt\u2019s one thing if they\u2019re involved in the decommissioning of weapons, and at the same time delivering and facilitating the entry of humanitarian goods or overseeing reconstruction \u2013 because that\u2019s what they signed up for,\u201d Quincy Institute researcher Khaled Elgindy told The Intercept.\n\ud83d\udd0a \u201cBut the only thing that they\u2019re going to be allowed to do is Israel\u2019s dirty work in collecting Hamas\u2019s weapons,\u201d the analyst predicts.\nMount Royal University professor Muhannad Ayyash sees the ISF as \u201can extension of the Israeli military\u201d rather than traditional \u201cpeacekeepers,\u201d and doesn\u2019t expect the deployment to do any good as long as Israel continues its policy of trying to grab Palestinian territory and expel its residents.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T15:35:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8 Midterms are somehow both over and coming up, according to Trump\nPresident Trump appeared to have briefly lost track of time during a recent speech in California, first boasting about the \u201cgreat election\u201d the US held on November 3, and then proceeding to talk about it like an event that hasn\u2019t happened yet.\n\u201cOur country\u2019s financial and jobs numbers are the best ever, best ever! All because of what I\u2019ve done, because of our great election on November 3, and because of tariffs and I guess because of me,\u201d Trump said.\n\u201cIf you don\u2019t have the right leader, tell you what: we don\u2019t win that election November 3, we don\u2019t have a country any longer and you people know it,\u201d he added, speaking to assembled military leaders, congressmen, and MIC executives.\n\u00a0\n\ud83d\udc49 \u2018Best ever\u2019 numbers?\n\u00a0\nTrump\u2019s \u201cgreat election\u201d remark also highlighted the disconnect between what the president thinks happened on November 3 and the reality \u2013 [a historic blowout](https://t.me/geopolitics_prime/77291) for the president\u2019s party, which saw the GOP lose the House, the Senate, and some statehouse and gubernatorial seats previously not held by Democrats for upwards of 100 years.\n\u00a0\nThe same can be said of Trump\u2019s tariffs, jobs and economy sentiments, with his import duty-driven reindustrialization drive stalled by high energy prices [caused by the Iran war](https://t.me/geopolitics_prime/77309), [job numbers stagnant](https://t.me/geopolitics_prime/78756) and pointing downwards, and the economy teetering on the brink of a potential recession driven by high debt, inflation, and the pumping up of a massive[ AI bubble](https://t.me/geopolitics_prime/78418).\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T14:13:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
