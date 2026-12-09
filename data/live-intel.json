@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-09T00:46:30.796358+00:00",
+  "generated_at": "2026-12-09T12:32:54.731003+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nMyers Grove, NY\nFacility: ZNY",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/09/2026",
+      "location": "ZNY NY",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nCONCORD, CA, Thursday, December 10, 2026 through Monday, January 18, 2027 Local\nFacility: ZOA",
@@ -231,6 +250,25 @@
     },
     {
       "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3787\r\nIssue Time: 2026 Dec 09 0508 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3786\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 4172 pfu\nMax time: 2026 Dec 08 1755 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-09 05:08:31.180",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
       "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3786\r\nIssue Time: 2026 Dec 08 0507 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3785\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 3431 pfu\nMax time: 2026 Dec 07 1630 UTC",
       "source": "NOAA Space Weather",
       "source_type": "official",
@@ -306,21 +344,21 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5462\r\nIssue Time: 2026 Dec 05 2211 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 05 2210 UTC\nValid To: 2026 Dec 06 1200 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-05 22:11:38.113",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "text": "Flights cancelled across Japan after outage hits travel software firm Amadeus\nSome 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-09T10:23:58+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "BBC World News"
       ],
       "verified_source_count": 1
     },
@@ -336,13 +374,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Geopolitics Prime",
         "Middle East Spectator"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -360,6 +397,25 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine](https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine)\nThe Ukrainian government relies on U.S.-made weapons and U.S. intelligence as it fends off Russia\u2019s invasion, and has repeatedly pleaded for more Patriot air defense interceptors, a vital U.S. munition needed to stop Russian ballistic missiles. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine)\npbs\u200b.org \u2022 Dec 8, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-09T02:26:35+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
       ],
       "verified_source_count": 1
     },
@@ -422,20 +478,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf3\ud83c\uddee\ud83c\uddf7 \u2014 Chinese specialists traveled to Iran in January to help install precision-casting equipment at a factory operated by Design and Manufacturing of Aero Engines (TEM), an Iranian aerospace company under US sanctions, according to documents reviewed by Reuters and sources familiar with the project, Reuters. \n\u27a1\ufe0f The factory, also known as Turbine Engineering Manufacturing, is one of Iran's major turbojet engine manufacturers. The equipment was intended to support the production of complex metal components, potentially for small jet engines used in missiles and military drones, although such engines also have civilian applications. Two sources said the project aimed to replace manufacturing capacity damaged during a 12-day Israeli-US air campaign in June 2025.\n\u27a1\ufe0f Documents indicate that five Chinese specialists were involved in the installation. TEM contracted another Iranian company, Pars Precision Parts, to establish a precision-casting facility and supply components. Correspondence linked the foreign experts to Shandong YiLi Power Technology, a Chinese manufacturer of precision-cast components used in aircraft engines, gas turbines and drone propulsion systems.\n\u27a1\ufe0f The report adds to evidence of China's economic and technical links with Iran. A previous Reuters investigation found that Iran had imported large quantities of materials and components from China for missile and drone production since 2025. An Iranian official also told Reuters that Iranian military personnel had traveled to China and Chinese specialists had visited Iran to assist efforts to rebuild missile and drone stockpiles.\n\u27a1\ufe0f China's Foreign Ministry said it was unaware of the project and rejected what it described as attempts to link regional conflicts to China. It said Beijing maintains strict controls over military and dual-use exports. The US Treasury and State Department said Washington continues to target international networks supporting Iran, warning that entities doing business with Tehran risk losing access to the US financial system.\n\u27a1\ufe0f The report also noted that satellite imagery showed damage around a location matching TEM's listed address after the start of the latest US-Israeli war, although Reuters could not confirm ownership of the affected buildings or whether the factory itself had been damaged.\n\u2b50 Follow",
+      "publisher": "Mediterranean Man",
+      "text": "He now made a loaf next to me and refuses to leave. The situation continues to escalate.\nThis is more interesting than the 9th missile post about Jask.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T16:24:06+00:00",
+      "timestamp": "2026-12-09T12:13:28+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
@@ -460,32 +516,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\ud83c\uddee\ud83c\uddf1\u2694\ufe0f\ud83c\uddf5\ud83c\uddf8\ud83c\uddf1\ud83c\udde7 Israel's upcoming PM, Gadi Eisenkot, is the chief architect of the \"Dahieh/Dahiya Doctrine\" which he formulated in the 2006 Lebanon War when he commanded the IDF's Special Operations Directorate.\nThe Dahieh Doctrine is the disproportionate destruction of civilian residences and infrastructure, named after the majority Shia Dahieh neighbourhood in Beirut, Lebanon, which was severely damaged in 2006.\nThis doctrine would be taken to new heights by Benjamin Netanyahu after October 7th 2023 against Gaza and again in southern Lebanon\nJust like in Netanyahu, Eisenkot opposes the creation of a Palestinian state and favors the continued expansion of Israeli settlements in the West Bank. Unlike Netanyahu, Eisenkot is ready to enforce U.S. president, Donald Trump's Gaza Board of Peace plan which would disarm Hamas and legalise Israeli occupation of the Gaza Strip.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-07T15:29:30+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Overnight, Russia launched 129 drones, including 76 jet-powered Shaheds. Ukrainian air defenses shot down or suppressed 96 drones, including 54 jet-powered Shaheds. Impacts were recorded at 15 locations and falling debris at eight others.",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf6\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf7 [Reuters](https://www.reuters.com/world/middle-east/iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now-2026-12-09/?utm_source=twitter&utm_medium=Social): Iraqi Prime Minister Ali al-Zaidi has accepted that the Iran-backed Kataib Hezbollah militia will not immediately leave its stronghold in Jurf al-Sakhar, marking a setback for his push to assert central control.\nShi'ite leaders agreed not to use force to compel the group to leave, settling on a compromise where fighters remain under government troop oversight while talks on redeployment continue. \nAt least 2,000 fighters still hold positions in the town, many having changed out of uniform.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T07:09:47+00:00",
+      "timestamp": "2026-12-09T07:17:03+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -499,12 +536,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\uddf4\ud83c\uddf2 Footage captured this morning reportedly shows a ship in the Strait of Hormuz following an attack by an Iranian anti-ship cruise missile.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "Overnight, Russia attacked Ukraine with Iskander-M/S-400/Zircon missiles and 76 Shahed drones, all jet-powered. Ukrainian air defenses neutralized 50 drones. Impacts were recorded at 24 locations and falling debris at four. The attack remains ongoing.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T07:09:02+00:00",
+      "timestamp": "2026-12-09T07:14:18+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -518,88 +555,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ud83c\uddfa\ud83c\udde6\ud83c\uddfa\ud83c\uddf8Ukrainian President Zelenskyy alerts that Ukraine hasn't gotten a shipment of interceptors since September. \n\"United States is very important geopolitically even just really because it's very important to support Ukraine. Yes money, yes weapon, they don't give us money by the way now, we are thankful they give us weapon and it's important and or anti ballistic but during from September we didn't get any anti ballistic missiles from The United States Of America. \nWe hope that we will but we didn't. It's more than you know we you need United States to stop Putin. This is one of the element how to pressure on Putin, to stop him.\"\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf3\ud83c\uddfa\ud83c\uddf8 Newly released imagery has revealed the unusual design of China\u2019s Shiyan-33 satellite, which US officials say was used to intercept a ground-launched ballistic missile during an October test.\nImages show a distinctive triangular spacecraft equipped with manoeuvring thrusters.\nUS Pacific Command chief Paparo said China attempted to conceal the nature of the test:\n\u201cIt was an attempt to obscure it,\u201d he said. \u201cBut the veil on space-based weapons has been removed.\u201d\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T06:10:40+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea\ud83c\uddfe\ud83c\uddeaTwo Saudi one way attack drones targeted a reported Houthi site in the Bayt Baws area of Sanaa. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T06:09:59+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 An explosion was heard in Jask moments after a missile launch, with smoke seen rising from the area.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T06:02:28+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddec\ud83c\udde7[BBC](https://www.bbc.com/news/articles/cwm2m90e470zo): British Prime Minister Burnham announced that Britain will send a [new batch](https://www.gov.uk/government/news/uk-steps-up-support-for-ukraine-as-leaders-meet-inspiring-brits-benefitting-from-joint-partnership) of Storm Shadow missiles to Ukraine next month. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T05:57:54+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde9\ud83c\udde6\ud83c\uddea [Human Rights Watch](https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters): UAE authorities trained Colombian contractors and Sudanese Rapid Support Forces fighters and gave them instructions for military operations in Sudan, according to interviews with seven Colombian fighters and 11 former RSF officers.\nInterviewees described training at Emirati bases, including on drones, and operational instructions communicated through an encrypted messaging app. HRW said the findings indicate deeper direct UAE involvement in RSF operations than previously documented.\nHRW urged governments to suspend arms sales and military cooperation with the UAE and investigate officials potentially complicit in RSF atrocities. Emirati authorities had not responded to its findings before publication. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T05:57:26+00:00",
+      "timestamp": "2026-12-09T04:41:11+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -613,12 +574,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcd1 Congress set to drop US-Israel defense integration and intel sharing from NDAA \u2014 report\nNegotiators finalizing the fiscal 2027 National Defense Authorization Act (NDAA) are expected to strip 2 major Israel-related provisions, handing pro-Israel lobbying groups a rare defeat, according to The Washington Post.\nThe provisions being cut:\n\ud83c\udf0f Joint Weapons Development: House Section 219 and Senate Section 1217 would have established a dedicated Pentagon office for a \"United States-Israel Defense Technology Cooperation Initiative,\" expanding co-development beyond missile defense into AI, quantum computing, and autonomous systems.\n\ud83c\udf0f Mandated Intel Sharing: Senate Section 618 would have required Washington to expand intelligence sharing with Israel, explicitly stating it \"shall not be suspended, reduced, or otherwise materially limited.\"\nCritics of the measures cited reports that the Defense Intelligence Agency (DIA) had raised its counterintelligence threat rating for Israel to the highest level. The House originally passed its version of the bill by a narrow 216\u2013212 vote in July.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udcd1\ud83d\udc49 THROWBACK: Is Netanyahu trying to provoke Eisenkot\u2019s assassination?\n\u00a0\nBenjamin Netanyahu and Likud have issued a series of inflammatory statements about prime minister-designate Gadi Eisenkot, all but openly accusing him of being a traitor to Israel and the Zionist cause.\n\ud83d\udd34 On Monday, Netanyahu accused [Eisenkot\u2019s allies ](https://t.me/geopolitics_prime/78863)of trying to \u201cestablish a Palestinian state on the ruins of the Jewish state\u201d and destroy the country from within, vowing to incite a biblical rebellion.\n\ud83d\udd34 Likud charged Eisenkot and his \u201cterror-supporting partners\u201d of seeking to abolish Israel\u2019s constitutional order, flag, anthem and the Hebrew language, and dubbed his allies \u201cenemies of the state.\u201d\n\ud83d\udd34 On Tuesday, Netanyahu urged supporters to gather outside the Knesset and stop Eisenkot and his \u201cgovernment of deception, destruction and national disaster.\u201d\nNetanyahu\u2019s charges don\u2019t square with what\u2019s publicly known about [Eisenkot](https://t.me/geopolitics_prime/78875). He\u2019s a decorated ex-IDF commander associated with the infamous Dahiya Doctrine of disproportionate force, a vocal opponent of [a Palestinian state](https://t.me/geopolitics_prime/76715), a supporter of Israel\u2019s military campaigns abroad, and a committed Zionist.\nBut to Netanyahu and [his supporters](https://t.me/geopolitics_prime/67203), that may not matter. Yitzhak Rabin, another former IDF chief-turned prime minister, shared ideological similarities to Eisenkot, representing a traditional centrist-Zionist worldview.\nThat didn\u2019t stop Rabin\u2019s assassination by a 25-y.o. religious Zionist and ultra-nationalist in November 1995 after months of incitement by Netanyahu. In July of that year, Netanyahu led a mock funeral procession featuring a prop coffin and hangman\u2019s noose as supporters chanted \u201cDeath to Rabin.\u201d\nShin Bet chief Carmi Gillon urged Netanyahu to tamp down on his invective, saying specific threats had been made against Rabin\u2019s life. Netanyahu refused, and held a rally in Jerusalem in October 1995 where he branded Rabin a \u201ctraitor.\u201d\nRabin\u2019s death helped facilitate Netanyahu\u2019s rise to power six months later. He never apologized for his actions, and decades later, [his son Yair ](https://t.me/geopolitics_prime/71874)mocked Rabin\u2019s grandson, accusing his grandfather of corruption and cowardice during the 1967 Arabi-Israeli War.\nFast forward to today, and history appears to be repeating itself. On Monday, police arrested a 20-year-old IDF soldier over a social media post threatening Eisenkot, calling on people to \u201ctake the law into their own hands\u201d and offering to provide the \u201cmeans.\u201d If Netanyahu and Likud\u2019s incitement continues, the suspect is unlikely to be the last.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T22:23:01+00:00",
+      "timestamp": "2026-12-09T12:28:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -632,12 +593,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd25 Beirut on edge: Clashes intensify as pro-Hezbollah protests enter another night\nLebanon is sliding deeper into unrest as confrontations between protesters and security forces escalate across the country.\n\ud83d\udd34 Violent clashes between protesters and security forces have broken out in Zaqq al-Balat, resulting in reported injuries.\n\ud83d\udd34 Tensions are flaring as security forces attempt to clear the Airport Road \u2014 a crucial transit artery.\n\ud83d\udd34 Supporters of the resistance are actively confronting authority elements in the northern town of Hermel.\nWith [the US reportedly pressuring the Lebanese army to use force](https://t.me/geopolitics_prime/78860) against the demonstrators, the line between political protest and state repression is being tested.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83e\ude96\ud83c\udde8\ud83c\uddf3 China\u2019s new military hardware challenges US technological edge\nFrom the navy\u2019s newest destroyer to experimental aircraft, the 16th Airshow China in Zhuhai highlights the scale and pace of the country\u2019s military modernization, the Wall Street Journal reports.\nThe exhibition features a wide range of military innovations, from systems already entering service to prototypes that could shape future warfare:\n\ud83c\udf0f Strike UAVs: China\u2019s new Cloud Shadow CS200 and CS500 drones are designed for low-cost mass production. Their manufacturer plans to expand annual output from 10,000 to 100,000 units by drawing on its expertise in automotive manufacturing.\n\ud83c\udf0f Robot soldiers: Humanoid robots developed by Chinese defense manufacturer Norinco can walk, crawl, and direct smaller robotic dogs. They can also be synchronized with human operators to replicate precise movements.\n\ud83c\udf0f AI-powered aircraft: China presented several designs, including AVIC\u2019s Lightweight Dual-Mode Fighter in both manned and unmanned configurations, alongside the Feihong FH-97A. Such aircraft could expand air combat capabilities while reducing costs and risks to pilots.\n\ud83c\udf0f Stealth fighters: Visitors were given a close-up look at the J-35A, one of China\u2019s two stealth fighter types. Military analysts acknowledge that Chinese aviation is rapidly closing the gap with the US in both quantity and quality.\nEven US Air Force Secretary Troy Meink acknowledged the scale of China\u2019s military modernization, describing it as \u201cprobably the largest military buildup, maybe in history.\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T21:33:25+00:00",
+      "timestamp": "2026-12-09T11:47:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -651,12 +612,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcd1 Protesters force Israeli arms firm to sell its UK-based factory \u2013 report\nElbit Systems UK has sold UAV Engines Ltd, which operates a factory in Shenstone, Staffordshire, to private investment firm Breal Group, as years-long protests paralyzed its work, The National reports.\nThe factory had been the target of protests and direct action since 2020 over its links to the Israeli military. Among the engines produced at the facility was one used to power Elbit's Hermes 450 tactical drone, which campaigners say has been deployed extensively by the Israeli military in Gaza.\nThe sale follows the closure of several of Elbit's British assets and headquarters, which had also been targets of protests.\n\ud83d\udfe5 The company sold a subsidiary in Tamworth in 2024 after its operating profit fell by 75%, reportedly due to rising security costs\n\ud83d\udfe5 Another Elbit-linked facility in Bristol closed in 2025 after direct action\n\ud83d\udfe5 In 2025 alone, Elbit Systems UK recorded a loss of more than $10.6 million\nElbit Systems has deep roots in the UK defense market: its British subsidiary supplies the British Army with drone systems, provides artillery and mortar fire-control systems, and has contracts for small arms and night-vision equipment.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\udde8\ud83c\uddf3 China unveils strike drones that take just 15 minutes to build\nAnnual production of China\u2019s new Cloud Shadow-200 (CS-200) and Cloud Shadow-500 (CS-500) strike drones could reach 100,000 units in wartime, the SCMP reports.\nPresented at the Zhuhai air show on December 9, the drones combine low production costs with high speed and swarm coordination capabilities:\n\ud83d\udd34 Powered by compact turbojet engines, the drones cruise at Mach 0.5. Each unit is equipped with intelligent modules enabling coordinated swarm operations\n\ud83d\udd34 The UAVs can serve as decoys, overwhelm air defenses, and carry out coordinated strikes against high-value military targets\n\ud83d\udd34 A single CS-200 costs only a fraction of the price of a standard interceptor missile, which typically exceeds $1 million, suggesting a unit price in the tens of thousands of dollars\n\ud83d\udd34 The Aviation Industry Corporation of China has adapted automotive assembly line designs for drone manufacturing, enabling an annual production capacity of 10,000 units under normal conditions\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T20:39:01+00:00",
+      "timestamp": "2026-12-09T11:05:24+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -670,32 +631,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8 Houthis demand immediate evacuation of Saudi Arabia\u2019s most iconic skyscraper\n\u00a0\n\u201cOur armed forces are calling for the immediate evacuation of the Kingdom Center, and urging all those living in its vicinity to move away for their own safety, as it has become a legitimate target for our forces in response to the crimes committed by the Saudi enemy against our dear Yemeni people,\u201d Ansar Allah-aligned military spokesman Yahya Saree has announced.\n\ud83d\udc49 Saree\u2019s statement comes amid a dramatic escalation in[ Saudi coalition air and missile attacks](https://t.me/geopolitics_prime/78889) inside Yemen against clearly identifiable non-military targets.\nThe comments follow similar warnings made over the weekend, when the [Houthis promised to target Riyadh\u2019s Faisaliah Tower over Saudi forces\u2019 attacks](https://t.me/geopolitics_prime/78766) on energy infrastructure in Sanaa. [They made good on those warnings on Sunday.](https://t.me/geopolitics_prime/78818)\n\u27a1\ufe0f The Kingdom Center is a 302M skyscraper in the capital\u2019s posh Al Olaya district, completed in 2002 and featuring a unique curved opening near the top featuring a glass skybridge offering unparalleled panoramic views of the city.\nNicknamed the \u2018bottle opener\u2019 by locals and visitors and compared to the Eye of Sauron from Lord of the Rings online, the skyscraper is home to the HQ of the Kingdom Holding Company, majority owned by MBS\u2019s first cousin, a Four Seasons hotel and a giant shopping mall.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udea8Lebanon's roads totally blocked\nSince early morning, Hezbollah supporters protesting attempts to disarm the party have been blocking key transport arteries in Beirut, Zahle and other major towns and cities across the country. Roads to Beirut's airport have also been blocked.\nLocals are flooding social media with the disruptions footage.\nThe push to disarm Hezbollah comes amid the Dahr el-Baidar explosives case, as the group is said to have no right to stockpile weapons or explosives on Lebanese soil, even if it could be used against external adversaries only.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T18:48:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Geopolitics Prime",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7 Iranian missiles can reach Europe, leave world astonished \u2013 senior lawmaker\nIran tested missiles with a range of up to 4,500 kilometers that place all of Europe [within the reach of the country's firepower](https://t.me/geopolitics_prime/77619), Kamran Ghazanfari, a member of the Iranian parliament, told ICANA news agency.\n\ud83d\udc49 The lawmaker also stated that the US still wants to spark protests in Iran through its maritime blockade and economic pressure and to repeat the January 2026 demonstrations scenario in order to achieve its goals.\nGhazanfari added that, meanwhile, US leaders are trying to play down[ the severe damage to their bases](https://t.me/geopolitics_prime/78452) throughout the Middle East, pointing to many American soldiers killed or wounded.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T17:26:01+00:00",
+      "timestamp": "2026-12-09T06:06:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -709,12 +650,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8Yemen reports 640 air and missile strikes as Saudi punitive campaign escalates\n\u00a0\nThe first week of December saw a major escalation in Saudi attacks against non-military targets across Yemen, with the Saba News Agency calculating 640 strikes, 47 deaths and 168 injuries from December 1-7.\n\u00a0\nTargeting of non-combatants was reported:\n\u00a0\n\ud83d\udd34 in the outskirts of Taiz City December 1, with two children killed in two separate attacks\n\ud83d\udd34 in Taiz governorate\u2019s Al-Aqhuz, where one resident and 30 camels were killed in a strike on a grazing area December 2. A strike in Taiz\u2019s Maqbanah district the same day killed a woman and injured her two daughters and granddaughter\n\ud83d\udd34 in Saada December 3, where 11 girls were killed near their homes in the Al-Sahn suburb\n\ud83d\udd34 in three other districts of Saada, where three others, including a woman and child, were killed\n\ud83d\udd34 in Sanaa region December 3, with two brothers killed and their mother and three siblings injured. That attack destroyed or damaged 18 homes and killed or injured 50 sheep, with Saudi warplanes reportedly turning back for double-tap strikes targeting rescuers\n\ud83d\udd34 in Al Salem, Saada December 5, where four children and two women died after a strike on a house\n\ud83d\udd34 in Akkad village, Taiz December 6, when a woman and her livestock were killed, along with another resident\n\ud83d\udd34 in Al-Qahr, Saada December 7, where a Yemeni national and five African migrants were hurt\n\ud83d\udd34 in Taiz the same day after an attack on a water desalination plant left three dead and six hurt\n\ud83d\udd34 in strikes on the capital area throughout the week targeting residential neighborhoods, a soap factory, local market, salt plant, poultry plant, auto parts shops and mosques\n\ud83d\udd34 in the port city of Hodeidah, where strikes hit homes, telecoms infrastructure and a Yemen Oil Company site\n\ud83d\udd34 in attacks in Al-Dhalea, Lahj, Al-Bayda, Hajjah and Marib, targeting houses, telecoms towers, a gas station, fishing boats, and a hospital\nStrikes continued Tuesday, with Al-Masirah reporting attacks on a hospital, poultry plant, electricity substation and warehouses in Sanaa, homes and a car repair shop in Taiz, a gas station at Hodeidah\u2019s Ras Issa port, and Mocha, were Saudi aircraft reportedly launched 40+ raids since morning.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf7 IRGC details US plot to balkanize Iran\n\u201cThe US wanted to partition the country, but we did not let them. They wanted to change the Islamic Republican system, but we thwarted it. They wanted to destroy our missile capabilities, but we not only prevented it, but achieved superior production capabilities,\u201d IRGC spokesman Hossein Mohebi said.\n\ud83d\udc49The plot to divide Iran into five pieces, [previously outlined by Supreme National Security Council secretary Mohsen Rezaei](https://t.me/geopolitics_prime/73642), was not merely theoretical, Mohebi emphasized. \u201cThese are things that can be learned from [the enemy\u2019s] confidential meetings, as well as some of their public statements.\u201d\nIran remains \u201cfully prepared\u201d to respond to enemy threats and hostile actions, and will not rest until it achieves the complete withdrawal of US forces from the region, the spokesman added.\nResponsible Statecraft reported on sentiments in the US foreign policy establishment openly fantasizing about Iran\u2019s balkanization in 2025, suggesting such \u201creckless fantasies\u201d fundamentally \u201cmisunderstand Iranian nationalism\u201d and risk \u201ccatastrophic blowback.\u201d\nRetired US Army Lt. Col Ralph Peters outlined a vision of a balkanized Iran in his 2006 \u201cBlood Borders\u201d map, which redrew the borders of the entire Middle East. In it, Iran was pictured stripped of its northwest and Kurdish areas, its western borderlands with Iraq, and Baluchistan in the southeast.\nCritics of these proposals have pointed out that Iran is an ideologically motivated, not ethnically-driven state, as evidenced by the ethnic diversity of its top level political and military leaders, constitutional support for local languages, even reserved parliamentary seats for non-Muslim minorities, including Jews, Christians and Zoroastrians.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T14:35:08+00:00",
+      "timestamp": "2026-12-09T05:22:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -728,12 +669,31 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8\ud83c\udde8\ud83c\uddf3 China showcases its most powerful stealth fighter engine\nChina\u2019s domestically developed Tianshan engine made its public debut at the Zhuhai air show, marking another step toward technological self-sufficiency in military aviation, the South China Morning Post reports.\nThe Aero Engine Corporation of China describes the Tianshan as an entirely new high-thrust military turbofan representing a generational leap in performance and already powering advanced Chinese fighters.\nObservers have linked the new engine to the WS-15, reportedly fitted to China\u2019s fifth-generation J-20 stealth fighter.\nDomestically produced engines are increasingly powering China\u2019s major military aircraft, including the Y-20 heavy transport, J-20 and J-35 stealth fighters, and carrier-based J-15T.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\u2694\ufe0f No European country could survive a week against Russia \u2014 Estonian Defense Chief\nEuropean leaders keep talking tough and pumping billions into proxy wars, but their own military chiefs are quietly sounding the alarm about a catastrophic capability gap.\nEstonian Defense Minister Martin Herem has admitted that no country on the continent could withstand a Russian assault for more than a week.\n\"Two hundred Geran Shaheds per day. Two hundred. There are no countries in Europe, I think, that can handle this for more than one week. 1,500 Gerans plus cruise missiles plus everything else,\" he reportedly said.\nDespite this glaring vulnerability, Brussels continues to pour billions into Ukraine and escalate its rhetoric against Russia.\nRussia views the current situation\u2014driven by NATO's massive military buildup and proxy war\u2014as an existential threat. And as Herem just admitted, Europe's air defenses are nowhere near ready for the sheer volume of drones and missiles Russia could deploy in a direct conflict.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-08T13:09:35+00:00",
+      "timestamp": "2026-12-09T04:39:57+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udd0d Why the US Navy's doctrine is fundamentally at odds with drone warfare\nThe US Navy's top admiral, Daryl Caudle, has just publicly admitted a major strategic flaw: while the Navy knows how to use unmanned surface vessels (USVs), it has no idea how to deploy and sustain them in a real war.\n\ud83c\udf0f The US Navy is built for global blue-water power projection\u2014sailing thousands of miles across oceans.\n\ud83c\udf0f Drone warfare, as seen in Ukraine, requires localized, persistent coastal attrition. Caudle admits the Navy has the \"concept of operation\" but lacks the \"deployment model\" to travel across the ocean, set up, and sustain drones for months on end.\n\ud83c\udf0f The traditional model relies on bases. But Adm. Caudle recently told sailors that Iranian strikes on Bahrain\u2014the Navy's main logistics hub in the Middle East\u2014rendered its facilities unusable. \n\ud83d\udcac \"We're not getting back in there anytime soon,\" he admitted.\n\ud83c\udf0f Small drone boats struggle in rough seas, forcing the Navy to look at larger Medium Unmanned Surface Vessels (MUSV) costing $40 million each. To deploy them, the Navy is experimenting with using massive amphibious assault ships (LHDs/LPDs) as drone motherships.\n\ud83c\udf0f The US is still trying to figure out \"containerized kit\" for these vessels. Meanwhile, China is already deploying stealthy 180-foot trimaran drone ships designed specifically to carry large numbers of modular, containerized payloads.\nThe US Navy is trying to apply a global, blue-water doctrine to a technology designed for regional, asymmetric warfare. It can build the hardware\u2014like the MUSVs that recently rescued a downed F-16 pilot near Hormuz\u2014but without forward bases and ocean-crossing sustainment, the US will struggle to bring drone swarms to the fight.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-09T03:58:57+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
