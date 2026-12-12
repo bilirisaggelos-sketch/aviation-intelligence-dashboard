@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-11T09:40:09.038211+00:00",
+  "generated_at": "2026-12-12T02:53:39.504518+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nSANTA ROSA ISLAND, FL, Monday, December 14, 2026 through Friday, December 18, 2026 Local\nFacility: ZJX",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/11/2026",
+      "location": "ZJX FL",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nIdaho Falls, ID, Monday, December 14, 2026 through Friday, December 18, 2026 Local\nFacility: ZLC",
@@ -68,25 +87,6 @@
       "icon": "\ud83d\udea8",
       "timestamp": "12/07/2026",
       "location": "ZMA FL",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nEAST RUTHERFORD, NJ, Wednesday, December 9, 2026 through Friday, December 11, 2026 Local\nFacility: ZNY",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/07/2026",
-      "location": "ZNY NJ",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -211,6 +211,63 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: ALTTP4\r",
+      "text": "Space Weather Message Code: ALTTP4\r\nSerial Number: 721\r\nIssue Time: 2026 Dec 12 0225 UTC\r\n\r\nALERT: Type IV Radio Emission \nBegin Time: 2026 Dec 12 0100 UTC\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-12 02:25:36.583",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTTP2\r",
+      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1536\r\nIssue Time: 2026 Dec 12 0047 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 12 0035 UTC\nEstimate Velocity: 1161 km/s\nComment: Velocity estimated by Learmonth Solar Observatory",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-12 00:47:01.560",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3789\r\nIssue Time: 2026 Dec 11 0948 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3788\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 3431 pfu\nMax time: 2026 Dec 10 1455 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-11 09:48:23.803",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTEF3\r",
       "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3788\r\nIssue Time: 2026 Dec 10 0834 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3787\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 4681 pfu\nMax time: 2026 Dec 09 1510 UTC",
       "source": "NOAA Space Weather",
@@ -249,110 +306,34 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3786\r\nIssue Time: 2026 Dec 08 0507 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3785\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 3431 pfu\nMax time: 2026 Dec 07 1630 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-08 05:07:20.143",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3785\r\nIssue Time: 2026 Dec 07 0512 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3784\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 2622 pfu\nMax time: 2026 Dec 06 1745 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-07 05:12:21.717",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTTP2\r",
-      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1535\r\nIssue Time: 2026 Dec 06 1846 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 06 1726 UTC\nEstimate Velocity: 521 km/s\nComment:",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-06 18:46:42.973",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
-      "text": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?\nThe former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "text": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on\nThe US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "source": "BBC",
       "source_type": "osint",
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-11T00:12:22+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\ud83c\uddee\ud83c\uddf1\u26a1\ufe0f- Gadi Eisenkot laughs as Benjamin Netanyahu rants on the Knesset floor.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T17:56:15+00:00",
+      "timestamp": "2026-12-11T11:40:39+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "Mediterranean Man",
-        "Middle East Spectator"
+        "Alsaa Plus EN",
+        "BBC World News"
       ],
       "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7/\ud83c\uddf8\ud83c\uddfe NEW: The IDF intercepted a drone over southern Syria that was headed towards the Israeli-occupied Golan Heights; assessments indicate it was coming from the East\nIt is being investigated whether the drone was launched by Iran or Iranian-backed groups in Syria or Iraq.",
+      "text": "This is just funny for those who claim that Iran\u2019s stockpile is running low.\nWhat country in its right mind would launch 140+ ballistics simply for testing and exercise purposes if there was a limited stockpile?\nIran launches more ballistic missiles for testing purposes on a daily basis than Russia uses against Ukraine.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T15:21:05+00:00",
+      "timestamp": "2026-12-11T17:33:25+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -360,6 +341,63 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf7 NEW: Iran continues to carry out ballistic missile tests\nMore than 140 test launches have taken place over the past two months.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-11T17:30:29+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Mamdani on Israel:\nLike many New Yorkers, I'm thankful for any government that isn't headed by Prime Minister Benjamin Netanyahu.\nAnd also like many New Yorkers, I believe that while the leadership of the government is important, the most important thing is the end to a horrific ongoing genocide and compliance with international law.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-11T21:16:18+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "US Ambassador to Israel Mike Huckabee:\nI have great concern for what's happened to Tucker Carlson. I don't see the balance. I don't see the same person at all.\nAnd I worry for him, for his health, his mental health. And I say that not as a form of derision, but as an honest, sincere concern that something isn't quite adding up.\nHe's saying things that are diametrically opposed to positions that he's had his whole life.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-11T21:11:57+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -461,12 +499,12 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 Israeli Prime Minister Benjamin Netanyahu has left his office as Prime Minister following the transition of power, marking the end of his current term in the role.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\u26a1\ud83c\udde8\ud83c\uddf3 China showcased the prototype of the CM100 heavy cargo drone at the Airshow China in Zhuhai.\nThe developer says it is designed to transport large cargo between logistics centers, with a flight range of up to 2,500 km.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T16:34:37+00:00",
+      "timestamp": "2026-12-11T21:44:06+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -480,12 +518,12 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u2757\ufe0fA ballistic missile launched by North Korea fell outside Japan\u2019s exclusive economic zone in the Sea of Japan, the Kyodo news agency reported.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\ud83c\uddfe\ud83c\uddea\u274c\ud83c\uddf8\ud83c\udde6 \u2014 Yemen\u2019s Houthi movement has declared Saudi Arabia\u2019s Jeddah port a \u201clegitimate target,\u201d ordering its immediate evacuation and urging shipping companies to withdraw their vessels.\nHouthi military spokesperson Yahya Saree said the threat was in retaliation for Saudi strikes on Yemen\u2019s Hodeidah port. The group also warned of planned military operations targeting buildings in Riyadh\u2019s financial district.\nShortly after the warnings, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone approaching the kingdom\u2019s western region, where Jeddah is located. \u2014 Reuters.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T14:21:16+00:00",
+      "timestamp": "2026-12-11T15:51:15+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -498,33 +536,33 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddf5\ud83c\uddf8 Gadi Eisenkot has taken the oath of office in the Israeli Knesset to become the next Prime Minister of Israel. Benjamin Netanyahu was not present during the ceremony.",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1 \u2014 Trump welcomed Benjamin Netanyahu\u2019s departure as Israeli prime minister, saying his successor, Gadi Eisenkot, would be better positioned to improve Israel\u2019s relations with the international community.\n\u201cI think this man will be much better with the outside world. A lot better. But we are gonna see,\u201d Trump told Axios.\nTrump described the leadership change as a major turning point for Israel. He also confirmed speaking with Eisenkot and inviting him to the White House, with Iran and regional security expected to feature prominently in their discussions. \u2014 Axios.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T21:22:03+00:00",
+      "timestamp": "2026-12-11T15:49:48+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "Mediterranean Man",
-        "Middle East Spectator"
+        "Alsaa Plus EN",
+        "BBC World News"
       ],
       "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 The Pilot of the F-16 had ejected after taking evasive maneuvers after being locked on by a friendly US aircraft.\nShamefully, he did not record a missile being launched towards him anyway nor did he notice any immediate danger, he immediately ejected. There was not a missile in the air, neither by Iranian or US forces, he just got too spooked.\nUS Taxpayers now owe the Pentagon some 70 million dollars.",
+      "text": "Lieberman is now the Israeli Defense Minister.\nIf you think Smotrich and Ben Gvir were delusional, you will be surprised to find out that there are in fact more crazies in the nuthouse than them.\nExamples of his insanity include, but are not limited to:\n1) \"The Egyptian issue is much more disturbing than the Iranian problem\"\n2) \"We should bomb the High Dam\"\n3) \"Mubarak can go to hell if he doesn't want to visit Israel!\"\n4) In 2006 and 2024, he echoed statements that Cairo is secretly allowing smuggling to Hamas since it kills IDF soldiers.\nOf course, such a person is mentally unbalanced and he switches his statements and viewpoints every now and then. A bipolar defense minister will not be exactly the first to come around in this world. His term will be unpleasant, frankly annoying if anything.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T19:25:13+00:00",
+      "timestamp": "2026-12-11T12:44:04+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -652,12 +690,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udde9\ud83c\uddea Germany moves to ring NATO\u2019s eastern flank with missile-tracking radars - report\nGermany is moving to expand[ NATO\u2019s military infrastructure along Russia\u2019s borders](https://t.me/geopolitics_prime/78362), negotiating the deployment of long-range missile-detection radars in Poland and Romania, the Financial Times reports.\n\ud83d\udd34 Germany ostensibly plans to supply at least four German-made Hensoldt radars, with the number potentially rising to ten\n\ud83d\udd34 the TRL-4D LR systems can reportedly detect ballistic missile launches at distances exceeding 400 km\n\ud83d\udd34 Poland and Romania already host [US-operated Aegis Ashore missile-defense installations](https://t.me/geopolitics_prime/74979)\nThe push comes as the continent\u2019s NATO members seek to slash reliance on US missile-warning satellites amid the Trump administration\u2019s[ European troop drawdown plans](https://t.me/geopolitics_prime/77780), with the unsubstantiated narrative of a looming Russian attack continuing to serve as its justification.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udd25 Chinese J-20A shows supermaneuverability at Zhuhai airshow\nThe footage shows the jet dropping nearly vertically and then straightening its course over mere seconds to start swiftly climbing like a rocket afterwards.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T08:47:01+00:00",
+      "timestamp": "2026-12-11T22:09:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -671,12 +709,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8Night fire in Ukraine\nA massive blaze has engulfed a military facility in Krivoy Rog, Ukraine, following a Russian missile strike.\nLocals publish the footage via social media.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udcf9 US congressman accuses Iran of Minab school massacre\nThe US holds accountable for the tragedy the same people \"who killed 35,000 of their own citizens,\" US congressman Dan Meuser tells a reported, once again repeating the lie about Iran killing thousands of protesters.\nWhen pressed by the reporter during the dialogue, he apparently got a breakdown:\n\"Drop dead,\" is the only thing he replied.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T05:37:56+00:00",
+      "timestamp": "2026-12-11T21:21:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -690,12 +728,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udf0f\ud83d\udc41 Two major cyberattacks put FBI's capabilities and Kash Patel under scrutiny\nCyber group ShinyHunters stole data on more than 100,000 people in a September hack of the FBI, including sensitive security-clearance investigation files on White House employees, judges and congressional staffers, Reuters reports.\nThe stolen data reportedly also included details of FBI agents\u2019 assignments to sensitive roles, such as tracking alleged Chinese spies and pursuing drug cartel members. The hackers claim to have obtained terabytes of the bureau\u2019s internal data, including background checks and job applicant screening records, as well as personal medical files.\nThe September breach was followed by a November attack on the FBI\u2019s national crime database. Details of the breach have not been made public. According to Democratic lawmaker Jamie Raskin, FBI Director Kash Patel instructed his personnel not to put anything in writing about the investigation.\nThe breach of the National Crime Information Center (NCIC), a database routinely used by police, prosecutors and judges, could have far-reaching consequences. It contains more than 18 million records, including information on people who have cooperated with law enforcement. Raskin has demanded that the FBI director testify before Congress by the end of 2026.\nThe lawmaker blamed the unfolding crisis on the Trump administration\u2019s wave of FBI firings, departures and reassignments. More than 1,500 special agents have left, leaving the bureau roughly 650 agents short. Many senior cyber officials have also departed, retired or reportedly been fired, while Patel has reportedly refused to disclose who now holds key cybersecurity posts.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83e\udd14 Eisenkot unconvinced Israel should strike Iran \u2014 report\nThe new Israeli PM came to the conclusion after leaving the handover meeting with Benjamin Netanyahu, Israeli Channel 12 reports.\nWhile Netanyahu tried to convince his successor and added he would back the move, he presented no credible intelligence such an attack is needed immediately.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T04:43:01+00:00",
+      "timestamp": "2026-12-11T20:38:00+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -709,12 +747,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u26f4 Iran to block vessels coming to Israel from crossing Strait of Hormuz\n\"Vessels that call at ports in occupied Palestine on or after January 1, 2027, will not be allowed to pass through the Strait of Hormuz for 24 months,\" the Persian Gulf Strait Authority (PGSA) announces.\nThe passage of ships that are linked to Israel is also prohibited as before, the body adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udcac Netanyahu's downfall prelude to collapse of 'Zionist regime' \u2013 Iran's senior commander\nThe choice between Benjamin Netanyahu and Gadi Eisenkot changes nothing, as the Israeli regime's decline will only gather pace, Brigadier General Abolfazl Shekarchi, spokesman for Iran's Armed Forces, stressed.\nThe general also praised the resolve of the Iranian nation and expressed confidence in the inevitable collapse of Israel.\nOn November 11, a new government led by Eisenkot was sworn in in Israel. Former Prime Minister Netanyahu promised to seek a change of government and accused the coalition of \"supporting terrorists.\"\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T02:31:56+00:00",
+      "timestamp": "2026-12-11T18:28:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -728,50 +766,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd25 Netanyahu declares Israeli elections \u2018stolen\u2019\n\"These people, with lies, deceit and breach of trust, basically deceived the public and stole the election,\" former Israeli PM Benjamin Netanyahu says going full Trump mode.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddef\ud83c\uddf5\ud83c\uddfa\ud83c\uddf8 Japan unveils $410 billion 5-yr defense plan under Trump\u2019s pressure\nThe Japanese government plans to expand its arsenals, including long-range missiles, and invest in drones and AI systems, as the country embarks on [the biggest militarization ](https://t.me/geopolitics_prime/74965)since World War II, Reuters reports.\nThe move comes amid heavy pressure from the US to invest more in the country's military. US Defense Secretary Pete Hegseth recently called on Japan to \"pull its weight\" on military spending and compared the country with South Korea, which raised defense expenditure to 3.5% of its GDP.\nHowever, the rearming strategy faces severe economic and political obstacles. \n\u2666\ufe0f Japan is currently grappling with mounting social security expenditure and rising borrowing costs, while its revenues have been reduced by the policies of the Takaichi government, which plans to cut the consumption tax to ease the burden of [surging inflation](https://t.me/geopolitics_prime/78644)\n\u2666\ufe0f In the military sphere, the country has had to accept a [noticeable reduction](https://t.me/geopolitics_prime/78660) in the size of its armed forces, and its attempt to secure US support for increasing local production of Patriot missiles [has failed](https://t.me/geopolitics_prime/78857)\n Japan's growing militarization and its aggressive rhetoric have already heightened tensions with China, which has imposed export restrictions on a number of Japanese companies and stepped up military exercises in the region.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T00:36:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udfa4 Netanyahu shows Israel \u2018welcomes\u2019 its own citizens: Arabs control us\n\ud83d\udde3 \"They [Arabs] now control the Knesset, they dictate everything\u2026 Arabic is already spoken in the Knesset committees,\" former Israeli PM Benjamin Netanyahu says.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T23:54:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd25 Russia rains Ukraine\u2019s Kiev with missiles\nThe targets are located in the capital itself, as well as in the Kiev and Vinnitsa regions.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T22:29:53+00:00",
+      "timestamp": "2026-12-11T15:39:59+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
