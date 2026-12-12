@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-12T02:53:39.504518+00:00",
+  "generated_at": "2026-12-12T17:56:23.448139+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nHonolulu, HI, Sunday, December 13, 2026 Local\nFacility: ZHN",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/12/2026",
+      "location": "ZHN HI",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nSANTA ROSA ISLAND, FL, Monday, December 14, 2026 through Friday, December 18, 2026 Local\nFacility: ZJX",
@@ -98,44 +117,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nHonolulu, HI, Sunday, December 13, 2026 Local\nFacility: ZHN",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/07/2026",
-      "location": "ZHN HI",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMAYPORT, FL, Monday, December 7, 2026 through Saturday, December 12, 2026 Local\nFacility: ZJX",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/06/2026",
-      "location": "ZJX FL",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 12, 2026 through Tuesday, December 15, 2026 Local\nFacility: ZMA",
       "source": "FAA",
       "source_type": "official",
@@ -211,6 +192,44 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: ALTK04\r",
+      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2700\r\nIssue Time: 2026 Dec 12 0523 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 12 0523 UTC\nSynoptic Period: 0300-0600\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-12 05:23:33.830",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5463\r\nIssue Time: 2026 Dec 12 0522 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 12 0521 UTC\nValid To: 2026 Dec 12 1500 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-12 05:22:00.837",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTTP4\r",
       "text": "Space Weather Message Code: ALTTP4\r\nSerial Number: 721\r\nIssue Time: 2026 Dec 12 0225 UTC\r\n\r\nALERT: Type IV Radio Emission \nBegin Time: 2026 Dec 12 0100 UTC\nComment:",
       "source": "NOAA Space Weather",
@@ -268,62 +287,42 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3788\r\nIssue Time: 2026 Dec 10 0834 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3787\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 4681 pfu\nMax time: 2026 Dec 09 1510 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf7/\ud83c\uddfa\ud83c\uddf8 NEW: Yesterday, Iran\u2019s air defenses downed three \u2018Red Dragon\u2019 UAVs, which are fully autonomous (not relying on GPS) and designed to be completely resistant to electronic warfare\nThey were downed with EW.",
+      "source": "Telegram",
+      "source_type": "telegram",
       "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-10 08:34:00.077",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-12T17:19:38+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "Middle East Spectator"
       ],
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3787\r\nIssue Time: 2026 Dec 09 0508 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3786\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 4172 pfu\nMax time: 2026 Dec 08 1755 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf7 NEW: Iran\u2019s air defenses have downed an MQ-9 \u2018Reaper\u2019 drone",
+      "source": "Telegram",
+      "source_type": "telegram",
       "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-09 05:08:31.180",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-12T17:16:20+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "Middle East Spectator"
       ],
       "verified_source_count": 1
-    },
-    {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "text": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on\nThe US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-11T11:40:39+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "BBC World News"
-      ],
-      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -366,12 +365,32 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Mamdani on Israel:\nLike many New Yorkers, I'm thankful for any government that isn't headed by Prime Minister Benjamin Netanyahu.\nAnd also like many New Yorkers, I believe that while the leadership of the government is important, the most important thing is the end to a horrific ongoing genocide and compliance with international law.",
+      "text": "US Ambassador to Israel Mike Huckabee:\nI don't think we're going to see a big change in policy as it relates to Gaza, Lebanon or Iran.\nThe fact is, Israel has to protect itself. \nIt's not going to retreat from its lines where they are holding against any aggression from any of the Iranian proxies or from Iran itself. \nSo I don't see that changing.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T21:16:18+00:00",
+      "timestamp": "2026-12-12T16:25:27+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Clash Report"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Zelensky:\nWe don't get Patriot missiles.\nMaybe they have their internal reasons. They want to have more in their stockpiles.\nBut at the same time, when there is a challenge, a war and a conflict in the Middle East, they do it for them and don't do it for us.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-12T14:27:58+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -384,20 +403,59 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "US Ambassador to Israel Mike Huckabee:\nI have great concern for what's happened to Tucker Carlson. I don't see the balance. I don't see the same person at all.\nAnd I worry for him, for his health, his mental health. And I say that not as a form of derision, but as an honest, sincere concern that something isn't quite adding up.\nHe's saying things that are diametrically opposed to positions that he's had his whole life.",
+      "publisher": "Our Wars Today",
+      "text": "[\u26a1\ufe0f - Over 600 drones target Moscow overnight, mayor claims. The majority were intercepted at a distance, while nearly 20...](https://t.me/KyivIndependent_official/57574)\n\u26a1\ufe0fOver 600 drones target Moscow\n[https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/]\novernight, mayor claims.\nThe majority were intercepted at a distance, while nearly 200 were shot down as\nthey neared the captial, Moscow Mayor Sergey Sobyanin claimed the morning of\nDec. 12. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013\nFootage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://t.me/KyivIndependent_official/57574)\n | t\u200b.me \u2022 Dec 12, 2026",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T21:11:57+00:00",
+      "timestamp": "2026-12-12T14:44:40+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Clash Report"
+        "Our Wars Today"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[Eisenkot replaces Netanyahu; Another Palestinian child freezes to death in Gaza; Egyptian journalists face terrorism charges](https://www.dropsitenews.com/p/eisenkot-israel-gaza-deaths-egypt-matsadaash)\nFriday, December 11, 2026 \u2013Iran: U.S.-Israeli war, U.S. blockade on Iran increased medicine prices by up to 500%. Iran declares a second national holiday this week, aiming to conserve fuel and stem flu outbreak. Iran says it downed U.S. drone, seized U.S. underwater vehicle in Hormuz. Iran bans ships calling at Israeli ports from Hormuz for up to two years. Two oil tankers caught fire after striking mines in Hormuz, IRGC says.Palestine: Israeli attacks kill two Palestinians, wound seven others across Gaza. Newborn dies from extreme cold in Gaza. Israeli forces kill newlywed Palestinian near Ramallah, raid Hebron in occupi... \n[Read More in Full Article](https://www.dropsitenews.com/p/eisenkot-israel-gaza-deaths-egypt-matsadaash)\nDrop Site News | dropsitenews\u200b.com \u2022 Dec 11, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-12T14:43:53+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Mediterranean Man",
+        "Our Wars Today"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[Death toll climbs from strike on Yemen prison, baby born after mother's death in Gaza](https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972)\nThe death toll from an airstrike on a Houthi-run prison in Yemen climbed to 41 people Saturday, according to health authorities. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972)\nSamy Magdy,Sally Abou Aljoud | apnews\u200b.com \u2022 Dec 12, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-12T14:43:42+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
       ],
       "verified_source_count": 1
     },
@@ -460,51 +518,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[Ukraine war latest: Kyiv, Cherkasy hit in deadly day-time Russian barrage on Ukraine - \u2022 At least 5 dead, British ambass...](https://t.me/KyivIndependent_official/57331)\nUkraine war latest: Kyiv, Cherkasy hit in deadly day-time Russian barrage on\nUkraine\n[https://kyivindependent.com/ukraine-war-latest-kyiv-cherkasy-hit-in-deadly-day-time-russian-barrage-on-ukraine/]\n\u2022 At least 5 dead, British ambassador's residence damaged in rare daytime\nRussian attack, Dnipro River bridge targeted\n\u2022 'One regiment a day' \u2014 Russia suffers record troop losses in November, Ukraine\nsays\n\u2022 European human rights court finds Russia responsible for disappearance of\nchildren from Crimean care facilities\n\u2022 Ukraine strikes Russian plant producing Iskander missile parts, military says\n\u2022 Security guarantees 'taking on more concrete form,' Zelensky says following\ntalks with top NAT... \n[Read More in Full Article](https://t.me/KyivIndependent_official/57331)\n | t\u200b.me \u2022 Dec 1, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-02T03:42:09+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "['You try not to look at the face' \u2014 killing Russian soldiers from behind a screen - Dmytro Havinskyi held to one rule \u2014...](https://t.me/KyivIndependent_official/57304)\n'You try not to look at the face' \u2014 killing Russian soldiers from behind a\nscreen\n[https://kyivindependent.com/never-look-at-the-face-killing-russian-soldiers-from-behind-a-screen?-v7]\nDmytro Havinskyi held to one rule \u2014 do not look at a Russian soldier's face\nbefore making the kill shot. Until 2023, Havinskyi hunted Russian soldiers on\nUkraine's front line with Mavic drones.\nNearly five years into Russia's full-scale invasion, drones increasingly\ndominate the battlefield as they replace tanks, artillery, and snipers. This\nchanging nature of warfare exposes drone pilots to increasingly graphic images\nthrough their screens and headsets.\nSome former drone pilots said killing through a ... \n[Read More in Full Article](https://t.me/KyivIndependent_official/57304)\n | t\u200b.me \u2022 Nov 30, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-11-30T21:10:15+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\udde8\ud83c\uddf3 China showcased the prototype of the CM100 heavy cargo drone at the Airshow China in Zhuhai.\nThe developer says it is designed to transport large cargo between logistics centers, with a flight range of up to 2,500 km.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\ud83c\uddf7\ud83c\uddfa In recent weeks, the Kaliningrad region has attracted the attention not only of NATO countries' reconnaissance aircraft but also of civilian OSINT analysts tracking Russian Aerospace Forces flights to the region through publicly available sources.\nAccording to their data, military transport aircraft conducted at least 21 flights to the Kaliningrad region between December 8 and 11. The Military Transport Aviation (VTA) used Il-76MD, Il-76MD-90A, at least one An-124-100, and Tu-154M aircraft for these flights.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T21:44:06+00:00",
+      "timestamp": "2026-12-12T17:08:05+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -518,31 +538,12 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddfe\ud83c\uddea\u274c\ud83c\uddf8\ud83c\udde6 \u2014 Yemen\u2019s Houthi movement has declared Saudi Arabia\u2019s Jeddah port a \u201clegitimate target,\u201d ordering its immediate evacuation and urging shipping companies to withdraw their vessels.\nHouthi military spokesperson Yahya Saree said the threat was in retaliation for Saudi strikes on Yemen\u2019s Hodeidah port. The group also warned of planned military operations targeting buildings in Riyadh\u2019s financial district.\nShortly after the warnings, the Saudi-led coalition said it had intercepted and destroyed a Houthi drone approaching the kingdom\u2019s western region, where Jeddah is located. \u2014 Reuters.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1 \u2014 US Ambassador to Israel Mike Huckabee:\nI don't think we're going to see a big change in policy as it relates to Gaza, Lebanon or Iran.\nThe fact is, Israel has to protect itself. \nIt's not going to retreat from its lines where they are holding against any aggression from any of the Iranian proxies or from Iran itself. \nSo I don't see that changing.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T15:51:15+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1 \u2014 Trump welcomed Benjamin Netanyahu\u2019s departure as Israeli prime minister, saying his successor, Gadi Eisenkot, would be better positioned to improve Israel\u2019s relations with the international community.\n\u201cI think this man will be much better with the outside world. A lot better. But we are gonna see,\u201d Trump told Axios.\nTrump described the leadership change as a major turning point for Israel. He also confirmed speaking with Eisenkot and inviting him to the White House, with Iran and regional security expected to feature prominently in their discussions. \u2014 Axios.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T15:49:48+00:00",
+      "timestamp": "2026-12-12T17:04:09+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -550,133 +551,58 @@
       "verification_confidence": 65,
       "verified_sources": [
         "Alsaa Plus EN",
-        "BBC World News"
+        "Clash Report"
       ],
       "verified_source_count": 2
     },
     {
       "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddfe\ud83c\uddea\ud83c\uddee\ud83c\uddf7 The U.S. State Department has urged U.S. citizens in the Middle East to exercise heightened vigilance due to the growing threat of attacks by the Houthis and attempts by Iran to harm high-ranking U.S. officials and government institutions in the region.\nThe warning states that additional alerts, flight cancellations, airspace closures, and disruptions to transportation may occur. U.S. citizens are advised to monitor updates from airports and airlines and to plan alternative options in advance. It is also emphasized that Iran, the Houthis, and other organizations supported by Tehran may pose a threat to U.S. interests, facilities, and citizens worldwide, including businesses and institutions linked to the United States.\nHabiballah Shabani, representative of Supreme Leader Mohammad Khamenei in Medan province and a member of the Assembly of Experts, called on the government and the armed forces to avenge the killing of the previous leader, Ali Khamenei. In a Friday sermon, he stated that political changes in Israel, including the removal of Benjamin Netanyahu from office, should not be taken into account.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-12T17:03:18+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "Lieberman is now the Israeli Defense Minister.\nIf you think Smotrich and Ben Gvir were delusional, you will be surprised to find out that there are in fact more crazies in the nuthouse than them.\nExamples of his insanity include, but are not limited to:\n1) \"The Egyptian issue is much more disturbing than the Iranian problem\"\n2) \"We should bomb the High Dam\"\n3) \"Mubarak can go to hell if he doesn't want to visit Israel!\"\n4) In 2006 and 2024, he echoed statements that Cairo is secretly allowing smuggling to Hamas since it kills IDF soldiers.\nOf course, such a person is mentally unbalanced and he switches his statements and viewpoints every now and then. A bipolar defense minister will not be exactly the first to come around in this world. His term will be unpleasant, frankly annoying if anything.",
+      "text": "\u26a1\ud83c\uddfa\ud83c\udde6Russian drone attack on a bus in Zaporizhzhia, 20 people have been killed.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T12:44:04+00:00",
+      "timestamp": "2026-12-12T12:54:28+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Mediterranean Man"
+        "Mediterranean Man",
+        "Our Wars Today"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "The Finnish military says it is temporarily restricting airspace over the eastern Gulf of Finland due to the potential need to intercept drones.",
+      "text": "\u26a1\ufe0f\ud83c\uddf1\ud83c\udde7\ud83c\uddf1\ud83c\udde7 Turkish Airlines, Qatar Airways, EgyptAir and UR Airlines and Emirates have cancelled all night flights to Beirut amid Hezbollah\u2019s ongoing unrest and repeated airport road closures.\nQatar Airways has suspended nighttime flights to Beirut until December 13 over passenger security concerns, while increasing daytime services.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T04:33:23+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfaUkrainian drones targeted the Akron chemical plant in Veliky Novgorod, Russia, with a fire breaking out on the company's premises.\nLocals report disruptions to water supplies in several areas of the city following the incident.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T04:32:58+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\udde6 Russian 3M22 Zircon hypersonic missiles targeted the Southern Bridge in Kyiv.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T02:15:19+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Saudi-led Coalition drone strikes are targeting Sana'a, Yemen.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T02:15:05+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\udde6 Explosion in Kyiv, reportedly from an Iskander-M ballistic missile.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T02:10:19+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\uddfb\ud83c\udded\ud83c\uddf9 Salvadoran President Nayib Bukele released footage showing drone strikes targeting gang members in Carrefour, Haiti.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T02:09:46+00:00",
+      "timestamp": "2026-12-12T05:35:18+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -690,12 +616,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd25 Chinese J-20A shows supermaneuverability at Zhuhai airshow\nThe footage shows the jet dropping nearly vertically and then straightening its course over mere seconds to start swiftly climbing like a rocket afterwards.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf1 Netanyahu eyes early premiership fight as legal battles and ICC arrest warrant persist\nBenjamin Netanyahu is already seeking early Likud primaries after stepping down as Israel\u2019s prime minister, The Jerusalem Post reports.\n\ud83d\udc49Likud rules require leadership primaries at least six months before a general election, forcing Netanyahu to settle the party contest first. If the Knesset serves its full term, the primaries are due in 2030. But Netanyahu appears to be bracing for snap elections: he has claimed that new Israeli Prime Minister Gadi Eisenkot's government would be short-lived.\nPreviously, Netanyahu lost power in June 2021 to Naftali Bennett and Yair Lapid, but then regained it after the November 2022 snap vote by actively destabilizing their fragile government and fully capitalizing on the resulting collapse to force new elections.\nNetanyahu has strong legal incentives to remain in office, including the protection that comes with serving as prime minister.\n\ud83c\udf0f Pending trials: As of December 12, Netanyahu\u2019s three corruption cases (1000, 2000, and 4000) remain unresolved in the Jerusalem District Court. No verdict has been issued, charges have not been dropped, and he continues to deny all allegations. On November 25, the trial judges recommended that Attorney General Gali Baharav-Miara drop case 4000, reconsider 2000, and seek a negotiated agreement on 1000. But those are non-binding recommendations\n\ud83c\udf0f No pardon: Netanyahu requested a presidential pardon from Israeli President Isaac Herzog in late 2025 without admitting guilt. But Herzog has not granted it so far\n\ud83c\udf0f International arrest warrant: The ICC arrest warrant against Netanyahu over the Gaza war also remains active and in force. It was issued on November 21, 2024, as the judges found reasonable grounds to believe Netanyahu bore criminal responsibility for: the war crime of starvation as a method of warfare; crimes against humanity, including murder, persecution, and other inhumane acts. Although Israel rejects the ICC\u2019s jurisdiction, the warrants could restrict Netanyahu\u2019s travel to the 125 countries that recognize the court\u2019s authority. Technically, all of them are legally obligated to arrest Netanyahu if he is found on their territory\n\ud83c\udf0f October 7 attack probe: Eisenkot\u2019s government plans to establish a state commission of inquiry into Israel\u2019s preparedness for the Hamas attack and the government\u2019s decisions during the subsequent Gaza war. Netanyahu is expected to testify and could face personal responsibility if the panel finds that he mishandled his executive duties.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T22:09:01+00:00",
+      "timestamp": "2026-12-12T17:06:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -709,12 +635,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcf9 US congressman accuses Iran of Minab school massacre\nThe US holds accountable for the tragedy the same people \"who killed 35,000 of their own citizens,\" US congressman Dan Meuser tells a reported, once again repeating the lie about Iran killing thousands of protesters.\nWhen pressed by the reporter during the dialogue, he apparently got a breakdown:\n\"Drop dead,\" is the only thing he replied.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udd28 UAE accused of \u2018bullying\u2019 UN watchdogs to cover up Sudan arms pipeline\nThe UAE is facing[ renewed scrutiny over its role in fueling Sudan\u2019s civil war](https://t.me/geopolitics_prime/53600), where it has been accused of supporting the Rapid Support Forces (RSF) which are linked to atrocities in Darfur.\n\ud83d\udc49The Gulf monarchy has repeatedly denied providing weapons to the paramilitary group.\nYet new documents reveal that Emirati officials sought to pressure a UN investigator examining suspected arms shipments to the RSF, reports The Guardian.\n\u203c\ufe0f UAE diplomats appear to have urged the UN Security Council to investigate the independent expert who had compiled data on suspicious flights from the Emirates to Chad - a key transit route for weapons reaching the RSF. \nIn 2024 correspondence, the UAE allegedly claimed the flight data created \u201cblatantly false allegations\u201d and demanded the UN identify and take action against the source.\n\u201cThis was a blatant attempt to bully an independent expert\u2026 There were a lot of threats,\u201d the publication cites a source as saying.\nThis comes as a recent investigation traced a [Colombian mercenary recruitment network ](https://t.me/geopolitics_prime/73203)supplying fighters to the RSF back to a company founded by Ahmed Mohammed al-Humairi, a former secretary-general of the UAE Presidential Court.\n\u27a1\ufe0fThe UAE's involvement in Sudan is tied to strategic and economic interests, including access to Red Sea ports, lucrative gold reserves and regional influence at the expense of rivals such as Turkey and Saudi Arabia.\nThe revelations also cast a shadow over[ Emirati diplomat Lana Nusseibeh\u2019s UN ambitions ](https://t.me/geopolitics_prime/77766)as the organization struggles to choose a new secretary general.\nNusseibeh has repeatedly dismissed reports that the UAE supports the RSF.\nThe publication cites a UAE official as denying any \"intimidation of an investigator.\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T21:21:32+00:00",
+      "timestamp": "2026-12-12T16:25:27+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -728,12 +654,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83e\udd14 Eisenkot unconvinced Israel should strike Iran \u2014 report\nThe new Israeli PM came to the conclusion after leaving the handover meeting with Benjamin Netanyahu, Israeli Channel 12 reports.\nWhile Netanyahu tried to convince his successor and added he would back the move, he presented no credible intelligence such an attack is needed immediately.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83e\udd25 Trump family business cashes in on war, AI \u2013 and now US real estate\n[ \nWeather it is weapons](https://t.me/geopolitics_prime/72118),[ wagers or stock market plays](https://t.me/geopolitics_prime/73975), the Trump family never misses a chance to cash in. \n\ud83d\udc49 Now, Donald Trump Jr\u2019s investment fund has secured nearly $100 million in bank financing for its first real estate venture, reports the Financial Times.\n1789 Capital, where Trump Jr is a partner, and Miami-based land developer Terra have obtained the construction loan from Bank OZK to launch a 405-unit housing development in Florida near the Trump family\u2019s political and business backyard of Palm Beach.\nReal estate is just the latest addition to an increasingly sprawling portfolio built across a slew of defense and tech industries that benefit heavily from the policies coming out of Trump\u2019s White House.\n\ud83d\udd34 Through 1789 Capital and other investment vehicles, Donald Jr and Eric Trump have backed weapons, drone and military tech firms, including those pursuing Pentagon contracts\n\ud83d\udd34 1789 Capital has invested in AI firms including Cerebras, Perplexity and xAI\n\ud83d\udd34 Donald Jr\u2019s 1789 Capital reportedly committed $300 million to Polymarket amid mounting scrutiny over insider-trading accusations\n\ud83d\udd34 Trump\u2019s own investment portfolios have repeatedly traded[ Nvidia shares as his administration shaped the chipmaker\u2019s access to China ](https://t.me/geopolitics_prime/77881)\nFurthermore, the president\u2019s investment accounts continued[ trading oil and gas stocks ](https://t.me/geopolitics_prime/76858)during the war on Iran, with suspiciously timed oil and prediction-market bets around major announcements that drew federal scrutiny.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T20:38:00+00:00",
+      "timestamp": "2026-12-12T14:14:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -747,31 +673,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcac Netanyahu's downfall prelude to collapse of 'Zionist regime' \u2013 Iran's senior commander\nThe choice between Benjamin Netanyahu and Gadi Eisenkot changes nothing, as the Israeli regime's decline will only gather pace, Brigadier General Abolfazl Shekarchi, spokesman for Iran's Armed Forces, stressed.\nThe general also praised the resolve of the Iranian nation and expressed confidence in the inevitable collapse of Israel.\nOn November 11, a new government led by Eisenkot was sworn in in Israel. Former Prime Minister Netanyahu promised to seek a change of government and accused the coalition of \"supporting terrorists.\"\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "SURIYAKMAPS\nInteractive maps and daily tracking of conflicts in Syria, Iraq, Yemen, Libya, Ukraine, the Sahel, the Caucasus, and Gaza.\nSince 2017, they've been documenting front lines, offensives, and territorial changes using on-the-ground sources and geolocation data.\nFollow them to see the real map, not the narrative.\nFrequent, clear, and prioritized updates (they\u2019re usually posted first on Telegram).\nX: https://x.com/Suriyakmaps\nTelegram: t.me/Suriyak_maps",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T18:28:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddef\ud83c\uddf5\ud83c\uddfa\ud83c\uddf8 Japan unveils $410 billion 5-yr defense plan under Trump\u2019s pressure\nThe Japanese government plans to expand its arsenals, including long-range missiles, and invest in drones and AI systems, as the country embarks on [the biggest militarization ](https://t.me/geopolitics_prime/74965)since World War II, Reuters reports.\nThe move comes amid heavy pressure from the US to invest more in the country's military. US Defense Secretary Pete Hegseth recently called on Japan to \"pull its weight\" on military spending and compared the country with South Korea, which raised defense expenditure to 3.5% of its GDP.\nHowever, the rearming strategy faces severe economic and political obstacles. \n\u2666\ufe0f Japan is currently grappling with mounting social security expenditure and rising borrowing costs, while its revenues have been reduced by the policies of the Takaichi government, which plans to cut the consumption tax to ease the burden of [surging inflation](https://t.me/geopolitics_prime/78644)\n\u2666\ufe0f In the military sphere, the country has had to accept a [noticeable reduction](https://t.me/geopolitics_prime/78660) in the size of its armed forces, and its attempt to secure US support for increasing local production of Patriot missiles [has failed](https://t.me/geopolitics_prime/78857)\n Japan's growing militarization and its aggressive rhetoric have already heightened tensions with China, which has imposed export restrictions on a number of Japanese companies and stepped up military exercises in the region.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-11T15:39:59+00:00",
+      "timestamp": "2026-12-12T12:46:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
