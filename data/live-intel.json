@@ -1,25 +1,6 @@
 {
-  "generated_at": "2026-12-13T07:28:23.698774+00:00",
+  "generated_at": "2026-12-13T23:03:26.090258+00:00",
   "events": [
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nHonolulu, HI, Sunday, December 13, 2026 Local\nFacility: ZHN",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/12/2026",
-      "location": "ZHN HI",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nSANTA ROSA ISLAND, FL, Monday, December 14, 2026 through Friday, December 18, 2026 Local\nFacility: ZJX",
@@ -192,6 +173,25 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3790\r\nIssue Time: 2026 Dec 13 1733 UTC\r\n\r\nALERT: Electron 2MeV Integral Flux exceeded 1,000pfu \nThreshold Reached: 2026 Dec 13 1655 UTC\nStation: GOES-19\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-13 17:33:05.287",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTK04\r",
       "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2700\r\nIssue Time: 2026 Dec 12 0523 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 12 0523 UTC\nSynoptic Period: 0300-0600\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
@@ -268,21 +268,21 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3789\r\nIssue Time: 2026 Dec 11 0948 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3788\nBegin Time: 2026 Dec 06 0705 UTC\nYesterday Maximum 2MeV Flux: 3431 pfu\nMax time: 2026 Dec 10 1455 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-11 09:48:23.803",
+      "title": "TV actor Lee Majors dies aged 87",
+      "text": "TV actor Lee Majors dies aged 87\nMajors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-13T16:43:12+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "BBC World News"
       ],
       "verified_source_count": 1
     },
@@ -302,6 +302,83 @@
       "verification_confidence": 30,
       "verified_sources": [
         "BBC World News"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 NEW: Iran\u2019s Army has shot down an MQ-9 \u2018Reaper\u2019 drone",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T22:29:20+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 NEW: Iranian air defenses shot down an American MQ-1 \u2018Grey Eagle\u2019 drone",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T19:02:36+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2018U.S. MQ-1 and MQ-9 drones now constitute marine waste in the Strait of Hormuz\u2019 \u2013 IRGC Aerospace Force",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T15:50:43+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 NEW: Iran continues to swat American drones like mosquitoes\nThe IRGC has released footage of its air defenses downing yet another MQ-9 \u2018Reaper\u2019 in the Strait of Hormuz.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T15:48:06+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
       ],
       "verified_source_count": 1
     },
@@ -346,12 +423,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "NEW: Russia has fielded a heavier \"Geran-5K Seeker\" jet drone with a 200 kg warhead.\nPro-Russian channels describe the drone as a jet-powered, cruise-missile-like weapon with a speed of up to 600 km/h, a range of about 600 km, and camera-based terminal guidance to beat jamming. \nThey say it was tested in at least two strikes on the remains of the Antonivsky Bridge near Kherson, punching holes up to 2.5 meters wide in the roadway, and later used against an overpass at the Dnipro hydroelectric plant in Zaporizhzhia.\n[READ MORE](https://clashreport.com/defense/articles/geran-5k-seeker-jet-drone-kherson-bridge-mqnlvov1gym)",
+      "text": "WATCH: This \"bird\" is actually a Chinese drone. \nWeighing just over 80 grams, about as much as two eggs, the bionic bird carries a built-in camera, flies for 35 minutes and is nearly silent.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T21:23:19+00:00",
+      "timestamp": "2026-12-13T21:52:56+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -359,6 +436,101 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Ukrainian drone attack on Voronezh started a large fire at an industrial plant. \nThe target has been identified as the Voronezhsintezkauchuk synthetic rubber factory.\nIt is one of Russia's largest synthetic rubber producers. \nUkrainian sources describe its output as dual-use, including tires for military vehicles and materials linked to solid rocket fuel.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T21:43:54+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Two Turkish-operated merchant ships, the MIRA and AURELIA, were reportedly hit by drones in the Black Sea while sailing to Russian ports. \nUkrainian monitoring channels attributed the strikes to Ukrainian kamikaze drones.\nBoth are operated by T\u00fcrkiye's Kalyoncu Shipping and fly the Cameroonian flag. \nBoth kept moving under their own power and headed for the Turkish coast off Bafra. \nThe MIRA had rescued the 15-member crew of the LIDER ILYAS on December 6, after drones hit that ship about 130 km off Tuapse. \nThe AURELIA was also struck in January 2026, off Samsun.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T21:41:33+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Polish Foreign Minister Sikorski:\nRussia is not sending any missiles, so there is nothing to shoot down, according to the Russian ambassador.\nSo Russia cannot have any objections to missiles that are not theirs being shot down.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T15:26:39+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[Sikorsky called to support the shooting down of missiles over Ukraine \"as long as no one died\"](https://www.pravda.com.ua/news/2026/12/13/8067534/)\nPoland urged partners to consider shooting down Russian missiles and drones over Ukraine to protect NATO's eastern flank - details of the initiative - Join Telegrams: t.me/ourwarstoday - Live: t.me/ournewsfeedtoday - Footage: t.me/ourwars - Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pravda.com.ua/news/2026/12/13/8067534/)\n\u0406\u0440\u0438\u043d\u0430 \u041a\u0443\u0442\u0454\u043b\u0454\u0432\u0430,\u0420\u043e\u043c\u0430\u043d \u041f\u0435\u0442\u0440\u0435\u043d\u043a\u043e | pravda\u200b.com\u200b.ua \u2022 Dec 13, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T19:23:04+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[Protest against Israel's new government leads to arrests](https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government)\nPolice in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government)\nThe Associated Press | npr\u200b.org \u2022 Dec 13, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T19:22:05+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
       ],
       "verified_source_count": 1
     },
@@ -421,70 +593,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[US Army unit shifts support from Europe to Asia](https://apnews.com/article/europe-us-troops-long-range-missile-trump-a8fc77c1d97a1d8a0c6f67cc1a09d473)\nThe Pentagon has reassigned a U.S.-based Army unit with long-range missile strike capabilities from Europe to the Pacific. It's part of a wider pivot toward China. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://apnews.com/article/europe-us-troops-long-range-missile-trump-a8fc77c1d97a1d8a0c6f67cc1a09d473)\nEmma Burrows,Konstantin Toropin | apnews\u200b.com \u2022 Dec 10, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T19:10:16+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[\u26a1\ufe0f -Russian ballistic missiles rock Kyiv, infrastructure facility reportedly hit. \"According to preliminary information,...](https://t.me/KyivIndependent_official/57538)\n\u26a1\ufe0fRussian ballistic missiles rock\n[https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/]\nKyiv, infrastructure facility reportedly hit.\n\"According to preliminary information, an infrastructure facility was hit.\nEmergency services are heading to the site,\" Klitschko wrote on Telegram. \u2013 Join\nTelegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage:\nt.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://t.me/KyivIndependent_official/57538)\n | t\u200b.me \u2022 Dec 10, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-10T19:09:30+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine](https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine)\nThe Ukrainian government relies on U.S.-made weapons and U.S. intelligence as it fends off Russia\u2019s invasion, and has repeatedly pleaded for more Patriot air defense interceptors, a vital U.S. munition needed to stop Russian ballistic missiles. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine)\npbs\u200b.org \u2022 Dec 8, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-09T02:26:35+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddee\ud83c\uddf1\u26a1- Chaos on the streets of Israel, as large-scale right-wing protests turn violent. Benjamin Netanyahu vowed to \"set the streets on fire\".",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 WATCH: Israel's former National Security Minister Itamar Ben-Gvir and his family were sprayed with sewage water from a police water cannon during right-wing protests against the new government in Tel Aviv, according to Al Jazeera and local reports.\nBen-Gvir, who was attending the demonstration with his wife and daughters, stated: \"I saw the fear in the eyes of my daughters and in the eyes of hundreds of boys and girls who were there. In that moment, I did not hesitate for a second; not as a politician, but as a father. I stood in front of the water cannons to protect my daughters and all the children who were there\".\nThe incident occurred as police moved to disperse protesters who had blocked the Ayalon highway. Video shared by Ben-Gvir himself showed the water hitting him and other demonstrators.\nThe episode has sparked widespread mockery online, given that Ben-Gvir previously oversaw the police force that uses these same dispersal methods against protesters. He has since vowed to continue the demonstrations until the new government falls.\n\u2b50 Follow",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T21:55:06+00:00",
+      "timestamp": "2026-12-13T19:46:49+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -494,84 +609,6 @@
         "Alsaa Plus EN"
       ],
       "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddf9\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf6\u26a1 Erdo\u011fan foiled a US-Israeli operation to overthrow the regime in Iran.\nAn investigation published in the Financial Times reveals that Turkey thwarted an operation devised by the CIA and Mossad, in which thousands of Kurdish fighters were to infiltrate western Iran from northern Iraq, seize eight cities, and advance toward Tehran.\nAccording to the investigation, Turkish President Recep Tayyip Erdo\u011fan warned Trump about the creation of armed Kurdish forces near the Turkish border. As a result of this warning, Trump decided to cancel the operation.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T19:50:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1 \u2014 US Ambassador to Israel Mike Huckabee:\nI don't think we're going to see a big change in policy as it relates to Gaza, Lebanon or Iran.\nThe fact is, Israel has to protect itself. \nIt's not going to retreat from its lines where they are holding against any aggression from any of the Iranian proxies or from Iran itself. \nSo I don't see that changing.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T17:04:09+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddfe\ud83c\uddea\ud83c\uddee\ud83c\uddf7 The U.S. State Department has urged U.S. citizens in the Middle East to exercise heightened vigilance due to the growing threat of attacks by the Houthis and attempts by Iran to harm high-ranking U.S. officials and government institutions in the region.\nThe warning states that additional alerts, flight cancellations, airspace closures, and disruptions to transportation may occur. U.S. citizens are advised to monitor updates from airports and airlines and to plan alternative options in advance. It is also emphasized that Iran, the Houthis, and other organizations supported by Tehran may pose a threat to U.S. interests, facilities, and citizens worldwide, including businesses and institutions linked to the United States.\nHabiballah Shabani, representative of Supreme Leader Mohammad Khamenei in Medan province and a member of the Assembly of Experts, called on the government and the armed forces to avenge the killing of the previous leader, Ali Khamenei. In a Friday sermon, he stated that political changes in Israel, including the removal of Benjamin Netanyahu from office, should not be taken into account.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T17:03:18+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\ud83c\uddf9\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf6\u26a1 Erdo\u011fan foiled a US-Israeli operation to overthrow the regime in Iran.\nAn investigation published in the Financial Times reveals that Turkey thwarted an operation devised by the CIA and Mossad, in which thousands of Kurdish fighters were to infiltrate western Iran from northern Iraq, seize eight cities, and advance toward Tehran.\nAccording to the investigation, Turkish President Recep Tayyip Erdo\u011fan warned Trump about the creation of armed Kurdish forces near the Turkish border. As a result of this warning, Trump decided to cancel the operation.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T19:55:56+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -614,12 +651,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udde3\u2018There\u2019s no Jewish majority!\u2019 \u2014 Netanyahu has meltdown amid Tel Aviv protests\n\"History will record that, for the first time in Israel\u2019s history, a government was established without a Jewish and Zionist majority,\" former Israeli PM Benjamin Netanyahu says in a video message as Tel Aviv is rocked by right-wing demonstrators.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\udde9\ud83c\uddea\ud83c\uddee\ud83c\uddf1 Germany moves forward with largest-ever Israel arms deal - report\nGermany is set to purchase $7 billion worth of missiles from Israeli defense contractor Elbit Systems, marking the largest military deal between the two countries to date, The Jerusalem Post reports.\nThe process is set to begin as early as next week, when the Bundestag Budget Committee is expected to approve an initial $1 billion allocation for Elbit\u2019s EXTRA rocket systems, with further allocations to follow.\nUnder the government-to-government deal, Elbit will manufacture an initial batch of missiles domestically and deliver them to the German Army by 2030, while producing the remaining $6 billion worth of rockets in Germany thereafter.\nUnder the deal, Elbit will supply:\n\ud83d\udd34 EXTRA and EXTRA-S guided munitions\n\ud83d\udd34 Short-range rockets based on the 122mm Accular\n\ud83d\udd34 Training missiles for EuroPULS launchers\nThe agreement comes as Israeli defense manufacturers expand their presence in Germany, with Israel Military Industries receiving orders worth more than $1 billion this year alone, while arms giant Rafael has purchased a Volkswagen factory to manufacture components for the Iron Dome air defense system.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-13T02:16:01+00:00",
+      "timestamp": "2026-12-13T20:21:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -633,12 +670,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f We will paralyze Israel \u2014 Ben Gvir\nFormer Israeli National Security Minister addresses a huge right-wing crowd gathered by Benjamin Netanyahu in Tel Aviv.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Houthis claim to cut Saudi Arabia off from its last oil artery\nThe movement announced its forces have conducted five operations against Saudi infrastructure and troop concentrations, including the key East-West pipeline.\nThe list of targets:\n\ud83c\udf0f pumping station No. 9 on the East-West pipeline\n\ud83c\udf0f Jeddah port\n\ud83c\udf0f Gasco gas station\n\ud83c\udf0f the Abdullah Financial Center in Riyadh\n\ud83c\udf0f border guard headquarters and barracks on Ramin Island\nThe East-West pipeline is a key 1,200-km artery running from the eastern oil fields to the port of Yanbu on the Red Sea, allowing oil to be exported [bypassing](https://t.me/geopolitics_prime/76084) the Strait of Hormuz. In September 2026, a Houthi drone strike caused extensive damage and halted the pipeline's operation for several weeks.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-13T00:07:02+00:00",
+      "timestamp": "2026-12-13T19:40:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -652,12 +689,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd25 Netanyahu calls supporters to \u2018rise up\u2019\n\"I say: Get up and make your voices heard. Rise up and make your cries heard. Tonight proves that if they thought they could establish this government of deception and that the public would remain silent, they were wrong,\" former Israeli PM Benjamin Netanyahu said in a message to protesters in Tel Aviv.\nHe will continue to lead Israel, he added.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf7\u2694\ufe0f\ud83c\uddee\ud83c\uddf1 New Israeli government hesitant to authorize strikes on Iran - report\nIncoming Israeli Defense Minister Avigdor Lieberman has refused to review proposed strike plans against Iran, including both independent Israeli options and those developed jointly with the United States, despite months of preparation by Israel\u2019s defense establishment, Israeli Channel 14 reports.\nDuring the government formation process, intelligence assessments and briefings outlining potential options for a major strike against Iran in the near future were reportedly conveyed by the defense establishment to associates of new PM Gadi Eisenkot.\nLieberman also refused to review the proposed plans amid a dispute with outgoing Defense Minister Israel Katz, including options developed with US backing and previously approved by the outgoing government.\nThis comes after Benjamin Netanyahu reportedly pressed US President Donald Trump to authorize a joint strike against Iran ahead of the Israeli and US elections, only for Trump to withhold approval.\nNetanyahu\u2019s repeated efforts to secure renewed military action against Iran came as his grip on power was slipping. After Eisenkot\u2019s coalition won a confidence vote and took office, the outgoing prime minister urged supporters to \u201crise up\u201d against what he called a \u201cgovernment of deception.\u201d Following the protests, he vowed: \u201cWe\u2019ve only just begun,\u201d making clear he intends to continue the political fight against his successor.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T22:43:01+00:00",
+      "timestamp": "2026-12-13T18:59:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -667,6 +704,64 @@
         "Geopolitics Prime"
       ],
       "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udca3 US neocons rush to blame Russia for Serbian blasts, ignoring Israeli and Ukrainian angles\nBelgrade has yet to establish whether sabotage was behind the December 12 explosions at Serbia\u2019s Prva Iskra explosives plant, which killed 13 people and injured more than 1,770, but familiar explanations from across the Atlantic have not been long in coming.\nUS neoconservative scholar Ivana Stradner took to X to announce that she had already testified before Congress on \"Russian sabotage activities\" in Europe.\n\ud83d\udcac \"It\u2019s important for the West to help Serbia with attribution of these explosions,\" she argued, as if the sovereign state were incapable of determining [the cause without Washington.](https://t.me/geopolitics_prime/79059)\nWho is Stradner?\n\ud83d\udd36 She is a special correspondent for Ukraine's Kyiv Post and a research fellow at the Foundation for Defense of Democracies (FDD), a neocon think tank. According to Media Bias/Fact Check, the FDD advocates US military intervention in the Middle East, takes a hardline stance against Iran, and receives funding from major pro-Israel donors\n\ud83d\udd36 She earlier worked at another neocon think tank, the American Enterprise Institute (AEI), whose directors include Frederick W. Kagan, brother of Robert Kagan \u2013 [Victoria Nuland\u2019s husband](https://t.me/geopolitics_prime/50682). Coincidentally, another AEI alumna is Anne Applebaum (wife of Polish Foreign Minister Radoslaw Sikorski), who recently lamented that war with Russia remains deeply [unpopular in Europe](https://t.me/geopolitics_prime/78362)\n\ud83d\udd36 In September 2022, Strander wrote an op-ed \"Waging Psychological War Against Russia\" together with David R. Shedd, former acting director of the US Defense Intelligence Agency. Both argued that psy-ops to undermine Russia, including along ethnic lines, presents \"a key opportunity\" for the US.\nIsraeli and Ukrainian angles silenced\nA slew of pro-Ukraine and Atlanticist accounts on X also rushed to blame Russia, prompting some to question whether the social media campaign was intended to divert attention from something else.\nSerbia\u2019s new authorities have signalled plans to end military and drone cooperation with Israel and halt arms exports to active conflict zones, in what was widely seen as a reference to Ukraine.\nThis would entail significant financial and strategic losses for both Israel and Ukraine.\n\u27a1\ufe0f From 2023 to 2025, the combined value of Serbia\u2019s arms and ammunition exports to Israel and the major defense contracts it signed with Israeli companies (primarily Elbit Systems) is estimated at over $2.1 billion\n\u27a1\ufe0f Around \u20ac800 million ($863 million) worth of Serbian ammunition reached Ukraine via third countries, according to 2024 Financial Times data\nOn December 8, Vladimir Krulj, a fellow at London\u2019s Institute of Economic Affairs, published a warning in The Times of Israel blog section under the headline \"Serbia Should Think Twice Before Abandoning Its Defense Partnership with Israel.\"\nA false-flag attack?\nIn a November interview, Applebaum advocated direct confrontation with Russia, arguing that a \"mass casualty event\" on European soil might be needed to shift public [opinion in favor of war](https://t.me/geopolitics_prime/78362).\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T17:37:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf7IRGC captures 12th American MQM-170 drone\nThe IRGC Aerospace Force has successfully seized another American MQM-170 drone south of Qeshm Island, near Hengam Island, using advanced electronic warfare systems, the Islamic Revolutionary Guard Corps reports.\nSeven of the captured US drones were downed using electronic warfare systems, while the remaining five were secured during operations conducted by the IRGC Navy.\nThe IRGC emphasized that the protection of Iran\u2019s airspace and territorial waters, relying on indigenous capabilities and the constant readiness of its personnel, will continue with unwavering determination.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T16:15:35+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcf9\ud83c\uddee\ud83c\uddf7 Iran downs 59th US MQ-9 drone in southern Bushehr\nFootage published by Iranian media shows the interception of the advanced US reconnaissance drone by Iranian forces.\nIn a message, young officers of the Islamic Revolutionary Guard Corps (IRGC) air defense declared that US MQ-1 and MQ-9 drones had become \u201cmarine waste\u201d in the Strait of Hormuz.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-13T15:25:56+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
