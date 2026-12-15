@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-14T10:47:34.475332+00:00",
+  "generated_at": "2026-12-15T08:27:23.179032+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nManahawkin, NJ, Wednesday, December 16, 2026 Local\nFacility: ZDC",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/14/2026",
+      "location": "ZDC NJ",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nSANTA ROSA ISLAND, FL, Monday, December 14, 2026 through Friday, December 18, 2026 Local\nFacility: ZJX",
@@ -78,21 +97,21 @@
       "verified_source_count": 1
     },
     {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nMIAMI, FL, Saturday, December 12, 2026 through Tuesday, December 15, 2026 Local\nFacility: ZMA",
-      "source": "FAA",
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5464\r\nIssue Time: 2026 Dec 15 0516 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 15 0516 UTC\nValid To: 2026 Dec 15 0900 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
       "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/05/2026",
-      "location": "ZMA FL",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-15 05:16:59.363",
+      "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
       "verification_confidence": 100,
       "verified_sources": [
-        "Federal Aviation Administration"
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -173,33 +192,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTTP2\r",
-      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1536\r\nIssue Time: 2026 Dec 12 0047 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 12 0035 UTC\nEstimate Velocity: 1161 km/s\nComment: Velocity estimated by Learmonth Solar Observatory",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-12 00:47:01.560",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "text": "India's biggest airline cancels more than 200 flights after Microsoft outage\nIndiGo said its systems had been restored and operations were returning to normal.",
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "text": "Judge throws out classified leak case against former FBI boss James Comey\nThe criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
       "source": "BBC",
       "source_type": "osint",
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-14T07:54:07+00:00",
+      "timestamp": "2026-12-15T02:06:56+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -260,13 +260,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man",
         "Middle East Spectator"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -365,39 +364,96 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddee\ud83c\uddf7/\ud83c\uddfa\ud83c\uddf8 NEW: Yesterday, Iran\u2019s air defenses downed three \u2018Red Dragon\u2019 UAVs, which are fully autonomous (not relying on GPS) and designed to be completely resistant to electronic warfare\nThey were downed with EW.",
+      "publisher": "Clash Report",
+      "text": "About 50 French soldiers arrived in Chad\u2019s capital at the weekend, two years after N\u2019Djamena ended its military partnership with Paris. \nThe French embassy declined to comment.\n[READ MORE](https://clashreport.com/defense/articles/france-troops-chad-ndjamena-reuters-qmyrjt2rygi)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T17:19:38+00:00",
+      "timestamp": "2026-12-15T08:13:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Middle East Spectator"
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddee\ud83c\uddf7 NEW: Iran\u2019s air defenses have downed an MQ-9 \u2018Reaper\u2019 drone",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nThere will be a Muslim mayor in Jerusalem, just as there is a Muslim mayor in London and a Muslim mayor in New York.\nI will not continue.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T17:16:20+00:00",
+      "timestamp": "2026-12-15T07:51:55+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Middle East Spectator"
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nThey are celebrating in Tehran, celebrating in Damascus, celebrating in Beirut.\nThere are cries of joy in Gaza, in the Muqata and in Yemen.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-15T07:50:52+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nWe want a Jewish majority. The Land of Israel is meant to be a Jewish state, a land with a Jewish majority. \nA Jewish majority in the land means a Jewish state.\nThese words were spoken by David Ben-Gurion, whom Gadi Eisenkot frequently quotes.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-15T07:49:10+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "WATCH: Sudan Army's AKINCI drone hits a large gathering of UAE-backed RSF terror group members at the Moraya Jangi training camp north of Nyala, South Darfur.\nThe AKINCI's munitions hit the formation dead center.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-15T07:42:38+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -441,165 +497,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[\u26a1\ufe0f - Over 600 drones target Moscow overnight, mayor claims. The majority were intercepted at a distance, while nearly 20...](https://t.me/KyivIndependent_official/57574)\n\u26a1\ufe0fOver 600 drones target Moscow\n[https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/]\novernight, mayor claims.\nThe majority were intercepted at a distance, while nearly 200 were shot down as\nthey neared the captial, Moscow Mayor Sergey Sobyanin claimed the morning of\nDec. 12. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013\nFootage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://t.me/KyivIndependent_official/57574)\n | t\u200b.me \u2022 Dec 12, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T14:44:40+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[Eisenkot replaces Netanyahu; Another Palestinian child freezes to death in Gaza; Egyptian journalists face terrorism charges](https://www.dropsitenews.com/p/eisenkot-israel-gaza-deaths-egypt-matsadaash)\nFriday, December 11, 2026 \u2013Iran: U.S.-Israeli war, U.S. blockade on Iran increased medicine prices by up to 500%. Iran declares a second national holiday this week, aiming to conserve fuel and stem flu outbreak. Iran says it downed U.S. drone, seized U.S. underwater vehicle in Hormuz. Iran bans ships calling at Israeli ports from Hormuz for up to two years. Two oil tankers caught fire after striking mines in Hormuz, IRGC says.Palestine: Israeli attacks kill two Palestinians, wound seven others across Gaza. Newborn dies from extreme cold in Gaza. Israeli forces kill newlywed Palestinian near Ramallah, raid Hebron in occupi... \n[Read More in Full Article](https://www.dropsitenews.com/p/eisenkot-israel-gaza-deaths-egypt-matsadaash)\nDrop Site News | dropsitenews\u200b.com \u2022 Dec 11, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T14:43:53+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[Death toll climbs from strike on Yemen prison, baby born after mother's death in Gaza](https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972)\nThe death toll from an airstrike on a Houthi-run prison in Yemen climbed to 41 people Saturday, according to health authorities. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972)\nSamy Magdy,Sally Abou Aljoud | apnews\u200b.com \u2022 Dec 12, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-12T14:43:42+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u2757\ufe0fIran has carried out a missile and drone strike on a communications center at the US Ali Al Salem Air Base in Kuwait, the Islamic Revolutionary Guard Corps (IRGC, elite units of the Iranian armed forces) said, according to Iran\u2019s Tasnim news agency.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T09:41:00+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 Yesterday, Iran\u2019s Islamic Revolutionary Guard Corps (IRGC) announced that its air defense units had shot down an MQ\u20111C Gray Eagle unmanned aerial vehicle belonging to the U.S. Army, south of Qeshm Island in the Persian Gulf.\nAccording to statements released by the IRGC, the reconnaissance\u2011strike drone was intercepted and destroyed while flying near Iranian territorial waters in this strategically important area.\nMilitary officials noted that this is already the 21st MQ\u20111C Gray Eagle drone shot down by Iranian air defense systems. This incident underscores the heightened vigilance and capabilities of Iran\u2019s air defense in the airspace along the country\u2019s southern maritime borders, especially amid the ongoing military standoff with Washington.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T09:31:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf6 Earlier this week, an aviation photographer from Oklahoma City captured the first test flight of KC-135 Stratotanker aircraft number 63-8017, which returned to the United States to complete repairs to its damaged tail assembly after a midair collision over Iraq in March. The aircraft flew under the callsign SABRE35.\nThe collision occurred on 12 March when the aircraft was taking part in Operation Epic Fury over western Iraq. Another KC-135, with the callsign ZEUS 95, was lost along with its crew of six. Aircraft 63-8017 squawked emergency code 7700 and landed at Ben Gurion Airport near Tel Aviv in Israel, with the upper part of its tail assembly sheared off.\nThe aircraft was repaired using a vertical stabilizer taken from another KC-135. On 2 August it arrived at RAF Mildenhall in the United Kingdom under the callsign RCH564, and on 3 August it reached Tinker Air Force Base in Oklahoma, where it is undergoing a full overhaul. Every KC-135 that undergoes scheduled depot maintenance is subjected to flight tests to verify the quality of the repairs and confirm that the aircraft will soon return to service.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T09:28:03+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddf8\ud83c\udde6\ud83c\uddfe\ud83c\uddea Saudi warplanes this morning attacked a hospital in the western Yemeni province of Hudaydah, killing at least six people and wounding nine others.\nThe Saba news agency reported that the airstrike directly hit the emergency maternity ward in the rural Bajil hospital.\nIn another series of strikes, according to the Al Masirah television channel, Saudi aircraft targeted a plastics factory and a grape farm in the Bani Hashish district of Sana\u2019a province. As a result of this attack, at least five civilians, including a woman and two children, were wounded, since the strikes were directed at agricultural and industrial infrastructure in the outskirts of the capital.\nThese bombardments come amid an escalation of the Saudi military campaign against Yemen. Yemen\u2019s armed forces reported more than 130 air and missile strikes across the country within a 24\u2011hour period, as well as two days after the strike on the detention center in Saada, which killed at least 55 people.\nFollowing the mass killing in Saada, Sana\u2019a warned that it would carry out retaliatory missile and drone operations against Saudi Arabia\u2019s energy and commercial infrastructure.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T09:20:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 \u2014 WATCH: Israel's former National Security Minister Itamar Ben-Gvir and his family were sprayed with sewage water from a police water cannon during right-wing protests against the new government in Tel Aviv, according to Al Jazeera and local reports.\nBen-Gvir, who was attending the demonstration with his wife and daughters, stated: \"I saw the fear in the eyes of my daughters and in the eyes of hundreds of boys and girls who were there. In that moment, I did not hesitate for a second; not as a politician, but as a father. I stood in front of the water cannons to protect my daughters and all the children who were there\".\nThe incident occurred as police moved to disperse protesters who had blocked the Ayalon highway. Video shared by Ben-Gvir himself showed the water hitting him and other demonstrators.\nThe episode has sparked widespread mockery online, given that Ben-Gvir previously oversaw the police force that uses these same dispersal methods against protesters. He has since vowed to continue the demonstrations until the new government falls.\n\u2b50 Follow",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-13T19:46:49+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "GCC nations stupidity never ceases to amaze me.\nRepeating the same exact actions and expecting different results. This time the US will not come to save you (just like how they couldn't with Iran).\nJust sit down, for the love of GOD and stop making problems for your neighbors.",
+      "text": "\u26a1\ud83c\uddea\ud83c\uddfa\ud83c\uddfa\ud83c\udde6European NATO countries are planning a common reserve of Patriot missiles for Ukraine.\n According to the Handelsblatt, the initiative aims to provide ammunition to Kyiv without weakening the defenses of Alliance members. The plan includes a European inventory and a common reserve: in the event of an attack on a NATO country, that country will have guaranteed access to the ammunition, while a portion may be supplied to Ukraine.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-13T23:41:12+00:00",
+      "timestamp": "2026-12-14T23:00:03+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -613,12 +517,12 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf6\ud83c\uddf0\ud83c\uddfc footage shows Kuwait illegally drilling for oil one kilometer inside the borders of Iraq, Basra province.\nReminiscent of the same exact actions which drove Iraq to invade Kuwait in 1990, after Iraq sent multiple letters to the Kuwaiti leadership asking them to stop their actions.",
+      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Flightradar shows some American refueler tankers up in the air around Iran.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-13T23:35:46+00:00",
+      "timestamp": "2026-12-14T20:16:36+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -632,32 +536,50 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u2014 \ud83c\uddee\ud83c\uddf7/\ud83c\uddf9\ud83c\uddf7 NEW: Iranian suicide drones struck various targets in Sulaymaniyah, Iraqi Kurdistan, earlier tonight\nThe attacks are still ongoing, targeting Kurdish separatist and terrorist groups.",
+      "text": "\u26a1\ufe0f\ud83c\uddea\ud83c\uddec See this royalty-looking man?\nThat's Nayel Nasser, an Egyptian show jumping equestrian who just won the Rolex Grand Prix in Geneva, one of the biggest and most prestigious horse-jumping championships in the world, achieving a historic first for both Egypt and Africa.\nBombing and GPS jamming in the Middle East is nothingburger.\nEgyptian Dominance is eternal.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-13T23:27:33+00:00",
+      "timestamp": "2026-12-14T18:17:36+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man",
-        "Middle East Spectator"
+        "Mediterranean Man"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\udde6\ud83c\uddeaBREAKING: reports of GPS outages in the UAE, Dubai.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-14T17:55:36+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "For the first time, Ukraine's 34th Separate Marine Brigade successfully evacuated a person from occupied territory using a drone. A Ukrainian veteran was transported from Oleshky across the Dnipro River to Kherson using a Gurzuf Defence Ayudag drone.",
+      "text": "Russian soldiers were observed recently by a surveillance drone advancing on horseback near the frontline in Eastern Ukraine. Last Winter saw the Russian Army using horses extensively for the first time, including in some assaults on positions of the Ukrainian Armed Forces.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T08:18:10+00:00",
+      "timestamp": "2026-12-15T05:51:38+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -671,12 +593,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Ukraine's air defence downed 93 drones and destroyed 123 others overnight. Debris from the downed drones fell at seven locations, while hits were recorded at 21 locations.",
+      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf4\ud83c\uddfa\ud83c\uddf8 [AP](https://apnews.com/article/colombia-us-extradition-assassination-attempt-de-la-espriella-c85e2acbafcbfa050e10f36f19950a4a): Colombia is seeking to extradite at least four suspects to the United States over their alleged involvement in an assassination attempt against President Abelardo de la Espriella.\nPolice say a drone targeted his helicopter in Pasto last week but struck a nearby house, killing two civilians.\nJustice Minister Iv\u00e1n Cancino cited the president\u2019s U.S. citizenship as a potential basis for American jurisdiction. Colombia\u2019s Supreme Court must approve the extraditions; U.S. authorities have not publicly announced charges. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T08:08:51+00:00",
+      "timestamp": "2026-12-15T02:09:10+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -690,12 +612,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddf8\ud83c\udde9\ud83c\uddea\ud83c\uddf9 Sudan\u2019s military says air defense systems intercepted several suicide drones targeting Khartoum early Monday, December 14. The military accused the Rapid Support Forces (RSF) of launching the drones from inside Ethiopian territory, reporting damage and civilian injuries.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ufe0f\ud83c\uddec\ud83c\udde7 [Britain has passed legislation](https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones) giving defence personnel new powers to counter hostile drones threatening military sites, property and activities, including aerial, surface and underwater systems.\nRestricted drone airspace will also extend to another 155 defence sites by year-end, following restrictions introduced at 44 sites in February.\nThe Armed Forces Act 2026 also strengthens reserve readiness, protections for military families and victims\u2019 rights, while establishing a Defence Housing Service expected to launch in April 2027. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T04:23:05+00:00",
+      "timestamp": "2026-12-15T02:06:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -709,12 +631,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf4 Two drone attacks were reported against military bases in San Lucas and Santa Rosa del Sur, Bolivar department, Colombia.\nFive soldiers may have been injured, with gunfire also reported in the area.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Ukrainian Prime Minister Sergii Koretskyi said Russian drones struck the Shipbuilding Museum on Khortytsia Island in Zaporizhzhia five times on December 13, burning three historic vessels dating to the 18th century.\nThe vessels included a Cossack chaika, a brigantine and a double-sloop that researchers had spent decades studying and restoring. One other vessel had been evacuated during the summer, but the remaining boats were considered too fragile to transport safely.\nKoretskyi urged international partners to condemn the attack and support the Ukrainian Cultural Heritage Fund, saying Russia had damaged or destroyed more than 5,000 cultural sites and institutions since the full-scale invasion.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T04:21:59+00:00",
+      "timestamp": "2026-12-15T02:05:22+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -728,12 +650,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83e\ude96 Mounting Houthi attacks test Saudi capabilities\nSaudi Arabia\u2019s extensive military arsenal and billion-dollar air defense network are facing mounting scrutiny as a sustained campaign of Yemeni missile and drone strikes exposes vulnerabilities across the kingdom\u2019s strategic infrastructure, Press TV reports.\nDespite operating one of the world\u2019s largest F-15 fighter fleets, maintaining an extensive inventory of US-made Patriot air defense systems and spending hundreds of billions of dollars on Western military equipment, Riyadh has struggled to prevent attacks against strategically significant locations.\nThe retaliation campaign of the Houthis has increasingly focused on military installations, energy infrastructure, airports and prominent commercial buildings, raising questions about the effectiveness of Saudi Arabia\u2019s air defense network and its ability to protect critical national assets.\nTargets of Yemeni attacks in November and December include:\n\u27a1\ufe0f Aramco facilities\n\u27a1\ufe0f East-West Pipeline\n\u27a1\ufe0f King Khalid International Airport\n\u27a1\ufe0f Riyadh\u2019s financial district\n\u27a1\ufe0f Military installations\n\u27a1\ufe0f The Uthmaniyah Gas Plant\u00a0\nThe growing pressure comes after years of Saudi-led military intervention in Yemen failed to achieve its principal political and military objectives. Despite its considerable technological and financial advantages, Riyadh now faces the increasingly difficult task of defending its own territory and critical infrastructure.\nWith the campaign reportedly expanding to include energy facilities, military installations and major commercial landmarks, Saudi Arabia\u2019s security challenges risk developing into a much broader economic and strategic problem.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udea2 Qatari LNG tanker hit by unidentified object in Strait of Hormuz\nA jointly owned LNG carrier, Al Kharsaah, operated by Qatar's Nakilat, was struck by an unidentified object while transiting the Strait of Hormuz on Monday, Anadolu Agency reports.\n\ud83c\udf0f No crew members were injured, but the vessel sustained damage\n\ud83c\udf0f Nakilat did not identify the object or attribute responsibility for the incident\nThe incident adds to growing maritime security risks in one of the world's most critical energy shipping routes amid the US-Israeli war against Iran.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T07:35:24+00:00",
+      "timestamp": "2026-12-15T07:58:18+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -747,12 +669,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf1 How botched Kurdish operation dashed US-Israeli hopes of regime change in Iran\nA recent Financial Times investigation into the failed US-Israeli regime-change operation in Iran has shed light on the reasons for its collapse.\n\ud83e\udd14 What was the plan?\nThe publication\u2019s Israeli and US sources claim that the invasion of Iran was conceived from the outset as a combined air-and-ground operation. Both Mossad and the CIA were involved in[ the planning and preparations.](https://t.me/geopolitics_prime/78532)\nIraqi Kurdistan was to serve as a launchpad for a ground offensive into Iran, with around 10,000 exiled Kurdish fighters opening a new front alongside US-Israeli airstrikes. Thousands of local Iranian Kurds were expected to join them.\nThe goal was to seize eight cities in Iran\u2019s Kurdish regions, trigger a wider uprising and ultimately march on Tehran with up to 100,000 fighters.\nAccording to some accounts, preparations began in 2025. Following the 12-day war, the US reportedly restricted access to the military section of Erbil airport in Iraqi Kurdistan and flew in Starlink equipment and drones aboard small cargo planes. Weapons were also allegedly delivered to Kurdish fighters and stashed in the mountains ahead of the February 28 operation.\nDespite serious skepticism among some Mossad and CIA officials about the plan\u2019s chances of success, it was reportedly approved by US President Donald Trump following a February 11 summit with then-Israeli Prime Minister Benjamin Netanyahu.\nWhy Israelis thought it would work\n\u27a1\ufe0f Netanyahu was reportedly inspired by the September 2024 \"Grim Beeper\" operation, in which exploding pagers and walkie-talkies killed Hezbollah commanders and Lebanese civilians.\n\u27a1\ufe0f In December 2024, Netanyahu and his aides saw Ahmed al-Sharaa\u2019s Islamist forces sweep into Damascus and oust Assad. The plan was for Kurdish forces to seize territory on Iran\u2019s periphery, establish an Idlib-style base and help shatter [Iran's statehood.](https://t.me/geopolitics_prime/71171)\nWhat went wrong?\nThe FT offers several explanations, with Israeli and US sources pointing fingers at each other. The main factors cited include:\n\ud83d\udd34 Poor planning\n\ud83d\udd34 Insufficient battle-ready manpower: the force reportedly numbered 6,000 or fewer, rather than the planned 10,000 fighters\n\ud83d\udd34 Leaks: the plan was reportedly exposed, [allowing Iran ](https://t.me/geopolitics_prime/76809)to become aware of it \n\ud83d\udd34 Regional opposition: key players, including Turkish President Recep Tayyip Erdogan and influential Iraqi Kurdish clans, opposed an uprising by Iranian Kurds. This reportedly led Trump to call off [the operation on March 7 ](https://t.me/geopolitics_prime/72500)\n\ud83d\udd34 Deep-rooted Kurdish distrust of the US and Israel, stemming from repeated instances of betrayal dating back to the 1970s\nThe ill-fated plan was followed by a Republican defeat in the November midterms and Netanyahu\u2019s resignation in December after his election loss.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\u2694\ufe0f Israeli air force strikes Eastern Lebanon\nThe airstrikes targeted Hezbollah\u2019s underground sites used to store weapons in Beqaa Valley and a missile production site near the town of Janta, Times of Israel reports.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T05:27:00+00:00",
+      "timestamp": "2026-12-14T22:53:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -766,12 +688,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7 Iran claims strikes on US drone command center in Kuwait\nThe Islamic Revolutionary Guard Corps (IRGC) says it used missiles and drones to target Kuwait\u2019s Ali Al Salem air base, where a US drone command and control center is located. Press TV alleges that the American drones were involved in facilitating oil smuggling.\nKuwait\u2019s military earlier reported that its air defenses were responding to an attack by hostile drones.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udee9Iran has tech to land foreign UAVs - Iranian Security Council chief\n\"Over the past three to four months, we have been able to acquire new technologies that enable our armed forces to land drones,\" Iran's Supreme National Security Council head Mohsen Rezaei says.\nIran can get enemy drones under control and then land them without damaging their equipment, he adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T04:46:00+00:00",
+      "timestamp": "2026-12-14T20:51:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -785,12 +707,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f Netanyahu vows to \u2018replace\u2019 Eisenkot once again\n\"We will fight the government of deceit with strength but without violence. We will do everything to replace them before they have a chance to destroy our beloved country!\" former PM of Israel Benjamin Netanyahu writes on X.\nApparently, \"no violence\" means clashing with the police.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Trump secures funding extension, but Tehran could dictate the costs of war \u2013 expert\nThe US government funding bill, signed by Trump on December 12, extends federal funding through March 19, 2027, without introducing new restrictions on military operations against Iran.\nHowever, the deadline gives Tehran 97 days to raise the costs of the conflict, political scientist Robert Pape argues.\n\ud83d\udde3\u201cWashington set this calendar, but it's Iran that gets to use it,\u201d he wrote.\nDespite the House voting 213\u2013208 to end US military involvement in Iran, the funding remains intact.\nOn January 1, Tehran plans to bar ships calling at Israeli ports from transiting the Strait of Hormuz, two days before the Democratic-led Congress takes office.\nPape identifies further tanker attacks, pressure on Saudi Arabia, and accelerated progress toward the nuclear threshold as possible Iranian responses. He argues that regional balancing, rather than continued US intervention, could offer a way out.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T01:07:01+00:00",
+      "timestamp": "2026-12-14T19:50:58+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
