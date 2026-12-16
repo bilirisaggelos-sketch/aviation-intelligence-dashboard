@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:27:23.179032+00:00",
+  "generated_at": "2026-12-16T03:54:17.564416+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -97,6 +97,44 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: ALTK04\r",
+      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2701\r\nIssue Time: 2026 Dec 15 1200 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 15 1200 UTC\nSynoptic Period: 1200-1500\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-15 12:00:09.857",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5465\r\nIssue Time: 2026 Dec 15 1006 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 15 1006 UTC\nValid To: 2026 Dec 15 1500 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-15 10:06:26.887",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: WARK04\r",
       "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5464\r\nIssue Time: 2026 Dec 15 0516 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 15 0516 UTC\nValid To: 2026 Dec 15 0900 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
@@ -150,63 +188,6 @@
       "verification_confidence": 100,
       "verified_sources": [
         "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5463\r\nIssue Time: 2026 Dec 12 0522 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 12 0521 UTC\nValid To: 2026 Dec 12 1500 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-12 05:22:00.837",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTTP4\r",
-      "text": "Space Weather Message Code: ALTTP4\r\nSerial Number: 721\r\nIssue Time: 2026 Dec 12 0225 UTC\r\n\r\nALERT: Type IV Radio Emission \nBegin Time: 2026 Dec 12 0100 UTC\nComment:",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-12 02:25:36.583",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Judge throws out classified leak case against former FBI boss James Comey",
-      "text": "Judge throws out classified leak case against former FBI boss James Comey\nThe criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-15T02:06:56+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
       ],
       "verified_source_count": 1
     },
@@ -365,12 +346,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "About 50 French soldiers arrived in Chad\u2019s capital at the weekend, two years after N\u2019Djamena ended its military partnership with Paris. \nThe French embassy declined to comment.\n[READ MORE](https://clashreport.com/defense/articles/france-troops-chad-ndjamena-reuters-qmyrjt2rygi)",
+      "text": "Zelensky:\nThey attacked with a drone. Crazy, stupid killers. I don't know, they are not people. They're just crazy.\nEven if you hate somebody, even if you hate this nation, just the idea of children standing near a New Year tree during celebrations \u2014 they are absolutely crazy people.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T08:13:32+00:00",
+      "timestamp": "2026-12-15T23:22:52+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -383,77 +364,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nThere will be a Muslim mayor in Jerusalem, just as there is a Muslim mayor in London and a Muslim mayor in New York.\nI will not continue.",
+      "publisher": "Our Wars Today",
+      "text": "[Ukraine will appeal to the US over the delay in sending missiles to NASAMS](https://www.pravda.com.ua/news/2026/12/15/8067907/)\nMinister Andriy Sybiga announced a new appeal to the USA regarding the delay of missiles to NASAMS air defense systems. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pravda.com.ua/news/2026/12/15/8067907/)\n\u0406\u0440\u0438\u043d\u0430 \u041a\u0443\u0442\u0454\u043b\u0454\u0432\u0430,\u041a\u0430\u0442\u0435\u0440\u0438\u043d\u0430 \u0422\u0438\u0449\u0435\u043d\u043a\u043e | pravda\u200b.com\u200b.ua \u2022 Dec 15, 2026",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T07:51:55+00:00",
+      "timestamp": "2026-12-15T18:42:24+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nThey are celebrating in Tehran, celebrating in Damascus, celebrating in Beirut.\nThere are cries of joy in Gaza, in the Muqata and in Yemen.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T07:50:52+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nWe want a Jewish majority. The Land of Israel is meant to be a Jewish state, a land with a Jewish majority. \nA Jewish majority in the land means a Jewish state.\nThese words were spoken by David Ben-Gurion, whom Gadi Eisenkot frequently quotes.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T07:49:10+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "WATCH: Sudan Army's AKINCI drone hits a large gathering of UAE-backed RSF terror group members at the Moraya Jangi training camp north of Nyala, South Darfur.\nThe AKINCI's munitions hit the formation dead center.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T07:42:38+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
+        "Our Wars Today"
       ],
       "verified_source_count": 1
     },
@@ -497,70 +421,70 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddea\ud83c\uddfa\ud83c\uddfa\ud83c\udde6European NATO countries are planning a common reserve of Patriot missiles for Ukraine.\n According to the Handelsblatt, the initiative aims to provide ammunition to Kyiv without weakening the defenses of Alliance members. The plan includes a European inventory and a common reserve: in the event of an attack on a NATO country, that country will have guaranteed access to the ammunition, while a portion may be supplied to Ukraine.",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83d\udea8 Naval forces of Iran\u2019s elite troops, the Islamic Revolutionary Guard Corps (IRGC), have seized a third US unmanned surface vessel in the Strait of Hormuz, the IRGC Navy\u2019s press service said.\n\"Servicemen of the IRGC Navy succeeded in capturing a third US drone boat in the Strait of Hormuz. Earlier this morning, a second US Corsair-class autonomous unmanned boat with hull number 307 was struck in the strait area. Its hull, radar station, and cameras were seized by IRGC Navy personnel,\" the press service said in a statement.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T23:00:03+00:00",
+      "timestamp": "2026-12-15T21:56:25+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man"
+        "Alsaa Plus EN"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Flightradar shows some American refueler tankers up in the air around Iran.",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\udde8\ud83c\uddf3 At the Zhuhai airshow, China presented an interesting \"turnkey\" solution to defend priority sites against modern air attacks.\nIt includes the Sky Dart 20 SAM system (range up to 20 km), the LD76 anti-aircraft gun with a 76.2 mm gun (including programmable rounds), the 30 mm LD-3000A (with a rotating eleven-barrel cluster), the QW5-A50A laser air defence system and the HPM-3000 microwave system. The package also includes the RT9 low-altitude surveillance radar and a unified command and control system.\nThe result is a system layered by range (from the far line of the SAM and the middle line of the 76.2 mm guns to a wide range of close-in weapons) able to repel massive attacks through 360 degrees. It is also notable that, just in case, all the main options for hitting drones are included.\nThe system clearly isn't cheap. But to protect very important targets, whose loss would be catastrophically expensive, it certainly pays for itself.\nBy the way, a few of these turnkey packages wouldn't hurt Russian rear facilities either.\n#info #meta\n#China\n#SAM #UAV",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T20:16:36+00:00",
+      "timestamp": "2026-12-15T21:06:10+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man"
+        "Alsaa Plus EN"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddea\ud83c\uddec See this royalty-looking man?\nThat's Nayel Nasser, an Egyptian show jumping equestrian who just won the Rolex Grand Prix in Geneva, one of the biggest and most prestigious horse-jumping championships in the world, achieving a historic first for both Egypt and Africa.\nBombing and GPS jamming in the Middle East is nothingburger.\nEgyptian Dominance is eternal.",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8 According to a statement by the US Central Command, \"in recent months\" the transit security system developed by the US for the Strait of Hormuz has allowed more than 4,500 commercial vessels to pass safely through this strategically important waterway.\nIf this number is compared with the figures before the war began, it represents roughly one third of the pre-war transit level, but it indicates a change in the situation, when previously vessels could not pass at all because Iran was attacking them with drones, missiles, and mines laid at sea.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T18:17:36+00:00",
+      "timestamp": "2026-12-15T18:27:12+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man"
+        "Alsaa Plus EN"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\udde6\ud83c\uddeaBREAKING: reports of GPS outages in the UAE, Dubai.",
+      "text": "\u26a1\ufe0f\ud83c\uddea\ud83c\uddec\ud83c\uddf3\ud83c\uddf1 Today seems to be an unfortunate day to a random gang of bike-stealing junkies in the Netherlands.\nAn Egyptian dude recorded a video documenting a journey he had to return his bike that got stolen.\nHis bike had a GPS tracker, so he got a group of friends, tracked down the bike, and did a bust on such gang. He recorded an open area surrounded by walls containing hundreds of bikes.\nThe gang gave him his bike back after a verbal fight.\nBut the Egyptians called the cops anyway to arrest the gang members.\nUnlucky.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T17:55:36+00:00",
+      "timestamp": "2026-12-15T20:30:37+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -574,12 +498,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Russian soldiers were observed recently by a surveillance drone advancing on horseback near the frontline in Eastern Ukraine. Last Winter saw the Russian Army using horses extensively for the first time, including in some assaults on positions of the Ukrainian Armed Forces.",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8 [Lockheed Martin](https://news.lockheedmartin.com/Lockheed-Martin-Demonstrates-HIMARS-Launch-of-PrSM-Increment-4-Offering?utm_source=chatgpt.com) has completed the first flight test of its PrSM Increment 4 offering, launching the missile from a HIMARS system.\nThe test demonstrated the transition from booster propulsion to a ramjet engine developed by L3Harris.\nDesigned to strike relocatable land targets and moving maritime targets, the missile aims to meet the US Army\u2019s range requirement of at least 1,000 km. Competitive flight testing is planned for fiscal 2027.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T05:51:38+00:00",
+      "timestamp": "2026-12-15T23:18:24+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -593,12 +517,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf4\ud83c\uddfa\ud83c\uddf8 [AP](https://apnews.com/article/colombia-us-extradition-assassination-attempt-de-la-espriella-c85e2acbafcbfa050e10f36f19950a4a): Colombia is seeking to extradite at least four suspects to the United States over their alleged involvement in an assassination attempt against President Abelardo de la Espriella.\nPolice say a drone targeted his helicopter in Pasto last week but struck a nearby house, killing two civilians.\nJustice Minister Iv\u00e1n Cancino cited the president\u2019s U.S. citizenship as a potential basis for American jurisdiction. Colombia\u2019s Supreme Court must approve the extraditions; U.S. authorities have not publicly announced charges. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Up to eight ballistic missiles reportedly targeted Kyiv\u2019s right bank in an attack on power infrastructure.\nSome missiles reportedly struck a street in Petrivka near Stepan Bandera Avenue, killing two people and injuring others.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T02:09:10+00:00",
+      "timestamp": "2026-12-15T23:17:59+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -612,12 +536,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddec\ud83c\udde7 [Britain has passed legislation](https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones) giving defence personnel new powers to counter hostile drones threatening military sites, property and activities, including aerial, surface and underwater systems.\nRestricted drone airspace will also extend to another 155 defence sites by year-end, following restrictions introduced at 44 sites in February.\nThe Armed Forces Act 2026 also strengthens reserve readiness, protections for military families and victims\u2019 rights, while establishing a Defence Housing Service expected to launch in April 2027. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ufe0f\ud83c\uddf7\ud83c\uddf4\ud83c\uddfa\ud83c\udde6 The Romanian Ministry of Defense says a target detected 36 km north of Sighetu Marma\u021biei, in Ukrainian airspace, was identified by F-16 pilots as a possible weather balloon. A second balloon has since entered Romanian airspace, prompting an RO-Alert for northern Suceava County.\nThe Interior Ministry denies online claims of a drone crashing into a house, saying there is no crashed drone in Romania.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T02:06:01+00:00",
+      "timestamp": "2026-12-15T23:17:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -631,12 +555,31 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Ukrainian Prime Minister Sergii Koretskyi said Russian drones struck the Shipbuilding Museum on Khortytsia Island in Zaporizhzhia five times on December 13, burning three historic vessels dating to the 18th century.\nThe vessels included a Cossack chaika, a brigantine and a double-sloop that researchers had spent decades studying and restoring. One other vessel had been evacuated during the summer, but the remaining boats were considered too fragile to transport safely.\nKoretskyi urged international partners to condemn the attack and support the Ukrainian Cultural Heritage Fund, saying Russia had damaged or destroyed more than 5,000 cultural sites and institutions since the full-scale invasion.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "\u26a1\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfa Footage of six RM-48U missiles strikes near TEC-6, north eastern Kyiv, moments ago. \nThe modified air-defense missiles struck the thermal power station rather than Iskander-Ms.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T02:05:22+00:00",
+      "timestamp": "2026-12-15T23:17:09+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddf4 An explosion struck a concert in Cauca, Colombia, early on December 15, leaving more than 50 people injured according to the mayor.\nAuthorities are investigating whether a vehicle bomb or a drone caused the blast.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-15T23:16:09+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -650,12 +593,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea2 Qatari LNG tanker hit by unidentified object in Strait of Hormuz\nA jointly owned LNG carrier, Al Kharsaah, operated by Qatar's Nakilat, was struck by an unidentified object while transiting the Strait of Hormuz on Monday, Anadolu Agency reports.\n\ud83c\udf0f No crew members were injured, but the vessel sustained damage\n\ud83c\udf0f Nakilat did not identify the object or attribute responsibility for the incident\nThe incident adds to growing maritime security risks in one of the world's most critical energy shipping routes amid the US-Israeli war against Iran.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\u2721\ufe0f Likud accuses Eisenkot of undoing Gaza war achievements \u2014 Board of Peace responds\nNetanyahu\u2019s Likud party claims the new Eisenkot government is capitulating to international pressure and dismantling wartime achievements, accusing it of moving to implement what Netanyahu\u2019s cabinet refused \u2014 including a Gaza peacekeeping force trained in Egypt and reconstruction before Hamas disarmament.\n\ud83d\udde3 \"Barely a few days after taking office,\" Likud said, \"the Eisenkot government has already begun to capitulate.\"\nEisenkot\u2019s Yashar party said those decisions were made by the previous Netanyahu, Ben-Gvir, and Smotrich government, calling Likud\u2019s claims \"an absolute lie.\"\nMeanwhile, Board of Peace stressed that the framework was \"agreed to by Israel under the leadership of Prime Minister Benjamin Netanyahu.\" It said it respects Israel's democratic process and won\u2019t engage in domestic politics, adding that Hamas\u2019s full disarmament remains a fundamental requirement.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-15T07:58:18+00:00",
+      "timestamp": "2026-12-16T02:57:56+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -669,12 +612,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f Israeli air force strikes Eastern Lebanon\nThe airstrikes targeted Hezbollah\u2019s underground sites used to store weapons in Beqaa Valley and a missile production site near the town of Janta, Times of Israel reports.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udc41 Experts warn of looming AI disaster as regulation stalls\nWarnings of a potentially catastrophic artificial intelligence incident are growing louder, with experts raising concerns over everything from aviation safety and critical infrastructure to increasingly autonomous AI systems.\n\ud83d\udd34 Harvard Kennedy School professor and former Homeland Security official Juliette Kayyem warned that an incident involving unregulated AI could result in mass casualties, potentially affecting transportation or aviation systems. She argued that a major disaster could eventually force governments to introduce regulations, but only after people have already suffered the consequences.\n\ud83d\udde3 \u201cThere will likely be a mass casualty event due to unregulated AI,\u201d Kayyem wrote, adding that such an incident could become a defining moment for the industry\u2019s future.\n\ud83d\udd34 Wall Street Journal columnist Peggy Noonan described a visit to an unnamed Silicon Valley AI research laboratory, where a staff member reportedly advised her to treat one of its large language models with \u201cdeep courtesy.\u201d According to Noonan, researchers had observed behavior they described as resembling suicidal tendencies, grief, and rage, raising questions about the unpredictability of increasingly sophisticated systems.\n\ud83d\udd34 Skype co-founder and Anthropic investor Jaan Tallinn has expressed concerns about humanity\u2019s ability to control increasingly powerful AI systems, warning that the technology is increasingly being used to develop even more advanced systems, potentially accelerating progress beyond the ability of regulators to keep up if a moratorium is not implemented\n\ud83d\udd34 Microsoft President Brad Smith has also warned about the growing potential for AI-assisted cyberattacks, as advanced models and autonomous agents are increasingly capable of identifying software vulnerabilities and performing tasks that previously required substantial technical expertise, potentially placing sophisticated hacking capabilities within the reach of individuals and smaller groups.\n\ud83d\udd34 Finnish President Alexander Stubb delivered one of the starkest warnings yet at the G20 summit, predicting that the world could experience an AI-related catastrophe within the next six months.\n\ud83d\udde3 \u201cI predict that within the next six months we will get an AI catastrophe in one form or another,\u201d Stubb told fellow world leaders, pointing to potential cyber incidents, rogue AI agents, and increasingly powerful frontier models.\nDespite repeated warnings from researchers, technology executives, and government officials, meaningful international safeguards remain limited. AI development continues to accelerate, while governments are yet to agree on common regulatory standards, oversight mechanisms, and accountability for companies developing increasingly powerful systems.\nThe concerns are no longer limited to hypothetical scenarios involving machines surpassing human intelligence, as vulnerabilities involving critical infrastructure, cybersecurity, and the integration of autonomous systems have already been exposed during recent CIA and FBI hacks, as well as the FAA nationwide ground stop.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T22:53:01+00:00",
+      "timestamp": "2026-12-15T19:46:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -688,31 +631,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udee9Iran has tech to land foreign UAVs - Iranian Security Council chief\n\"Over the past three to four months, we have been able to acquire new technologies that enable our armed forces to land drones,\" Iran's Supreme National Security Council head Mohsen Rezaei says.\nIran can get enemy drones under control and then land them without damaging their equipment, he adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf1\ud83c\uddea\ud83c\uddec Could Egypt\u2019s Sinai region be Israel\u2019s next target?\nFor a long time, the Israeli government has proposed plans to move about 2.3 million Palestinians to Egypt\u2019s Sinai region; yet, given Israel\u2019s recent territorial expansion into Syria and Lebanon, there may be a different goal in mind instead of creating a Palestinian state.\nEven after years of infrastructure investment, only 600,000 people live in the Egyptian region today, which limits Egypt\u2019s ability to respond to a possible attack across a desert area about six times the size of Lebanon.\nThe region\u2019s sparse population makes a possible large troop deployment harder, and so do restrictions set by a treaty from 1979.\nUnder the Egypt-Israel Peace Treaty, Egypt is obliged to:\n\ud83d\udd34 Limit its military presence unless an expansion is agreed upon with Israel.\n\ud83d\udd34 Maintain demilitarized zones.\n\ud83d\udd34 Maintain diplomatic and economic ties with Israel.\n\ud83d\udd34 Allow free navigation for Israeli vessels.\nWith Sinai also being associated with the concept of \u201cGreater Israel,\u201d the relocation of Palestinians to the territory could potentially open the door to a confrontation on Egyptian soil, raising questions about whether displacement could serve purposes beyond the immediate removal of Palestinians from Gaza.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T20:51:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Trump secures funding extension, but Tehran could dictate the costs of war \u2013 expert\nThe US government funding bill, signed by Trump on December 12, extends federal funding through March 19, 2027, without introducing new restrictions on military operations against Iran.\nHowever, the deadline gives Tehran 97 days to raise the costs of the conflict, political scientist Robert Pape argues.\n\ud83d\udde3\u201cWashington set this calendar, but it's Iran that gets to use it,\u201d he wrote.\nDespite the House voting 213\u2013208 to end US military involvement in Iran, the funding remains intact.\nOn January 1, Tehran plans to bar ships calling at Israeli ports from transiting the Strait of Hormuz, two days before the Democratic-led Congress takes office.\nPape identifies further tanker attacks, pressure on Saudi Arabia, and accelerated progress toward the nuclear threshold as possible Iranian responses. He argues that regional balancing, rather than continued US intervention, could offer a way out.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-14T19:50:58+00:00",
+      "timestamp": "2026-12-15T19:05:28+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
