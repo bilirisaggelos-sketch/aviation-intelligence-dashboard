@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:51:57.522584+00:00",
+  "generated_at": "2026-12-17T09:31:18.823279+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -97,6 +97,44 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: WATA20\r",
+      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1143\r\nIssue Time: 2026 Dec 17 0837 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 18 : None (Below G1) Dec 19 : None (Below G1) Dec 20 : G1 (Minor) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: Potential impact of a CME that left the Sun early 17 Dec, likely arriving on the tail end of a high speed stream.\nCORRECTED\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-17 08:37:23.853",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WATA20\r",
+      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1143\r\nIssue Time: 2026 Dec 17 0836 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 18: None (Below G1) Dec 19: None (Below G1) Dec 20: G1 (Minor) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-17 08:36:08.173",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTK04\r",
       "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2701\r\nIssue Time: 2026 Dec 15 1200 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 15 1200 UTC\nSynoptic Period: 1200-1500\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
@@ -143,44 +181,6 @@
       "severity": "warning",
       "icon": "\ud83d\udef0\ufe0f",
       "timestamp": "2026-12-15 05:16:59.363",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3790\r\nIssue Time: 2026 Dec 13 1733 UTC\r\n\r\nALERT: Electron 2MeV Integral Flux exceeded 1,000pfu \nThreshold Reached: 2026 Dec 13 1655 UTC\nStation: GOES-19\nComment:",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-13 17:33:05.287",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTK04\r",
-      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2700\r\nIssue Time: 2026 Dec 12 0523 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 12 0523 UTC\nSynoptic Period: 0300-0600\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-12 05:23:33.830",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -360,25 +360,6 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Zelensky:\nWe are now discussing anti-ballistic missile systems together with Emmanuel Macron.\nWe will have a system that will be cheaper than the American Patriot and will also be European.\nWe will jointly own this system. We will not simply sell it. Above all, we will protect Europe.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-16T19:13:22+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -597,6 +578,63 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
+      "text": "Ukraine shot down or jammed 105 of 152 Russian drones overnight, including 67 of 90 jet-powered Shaheds, the Air Force said. As of 8:30 a.m., it had recorded strikes at 19 locations and falling debris at eight, with up to 10 attack drones still airborne.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-17T07:56:49+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "MORE: Saudi Arabia drone striking Houthi seniors home",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-17T06:54:57+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddf0\ud83c\uddfc The [U.S. State Department](https://kw.usembassy.gov/security-alert-u-s-embassy-kuwait-december-16-2026/) urged Americans in the Middle East to exercise heightened vigilance amid increased threats of attacks by Iran and Iranian-backed Houthis.\nThe alert cited Iranian attacks on U.S. assets in Bahrain and Kuwait, alongside Houthi attacks on Saudi civilian airports and critical infrastructure that caused civilian casualties and severe travel disruptions.\nIt warned that hostilities could escalate rapidly and urged Americans to anticipate flight cancellations, airspace closures and other travel disruptions.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-17T02:52:28+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
       "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\udde7\ud83c\uddf8\ud83c\udde8\ud83c\uddf4\ud83c\uddfb\ud83c\uddea OFAC sanctioned 17 individuals and six entities accused of operating a major Caribbean cocaine-trafficking network based in The Bahamas that trafficked 15,000 kgs of cocaine annually from Colombia and Venezuela. \nThey assess network operates across The Bahamas, Jamaica, Haiti, the Dominican Republic and other Caribbean territories, using private aircraft, cargo ships, fishing boats and yachts to transport drugs. \nThey used corrupt officials in the Caribbean to secure safe passage for narcotics shipments, distributing the United States, but also to Canada, Europe, Australia and Africa.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
@@ -673,6 +711,44 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf1 Israel\u2019s new leadership entrenches West Bank occupation\nLess than a week after Prime Minister Gadi Eisenkot took office, Israeli authorities advanced plans for 3,028 new settler homes in the occupied West Bank, The Cradle reports.\n\ud83d\udd34 Construction of 938 housing units received final approval, while another 2,090 cleared an earlier planning stage\n\ud83d\udd34 More than a third of the planned homes are earmarked for the Talmon settlement, with another 90 allocated to three recently established settlements in the northern West Bank\n\ud83d\udd34 Israeli Defense Minister Avigdor Liberman pledged to continue expanding settlements, declaring that his government was \u201ccommitted to strengthening the settlements.\u201d\nIsraeli settlement watchdog Peace Now had urged Eisenkot to halt the projects initiated under his predecessor Benjamin Netanyahu, warning that approvals would otherwise proceed \u201con autopilot\u201d and describing some of the projects as \u201cdiplomatic landmines\u201d that could trigger an international backlash against the new government.\nIsrael continues its settlement expansion despite UN Security Council Resolution 2334, which explicitly recognizes the establishment of settlements on occupied Palestinian territory as a violation of international law.\nThe expansion comes amid [relentless settler violence against Palestinians,](https://t.me/geopolitics_prime/78590) with the UN recording more than 420 attacks in the occupied West Bank between early September and mid-November alone.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-17T05:10:14+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2622\ufe0f America's $185 billion ICBM bill \u2014 while Russia and China race ahead\nThe US Air Force has finally finished its 2-year restructuring of the LGM-35A Sentinel program. The verdict: the total price tag is now $185 billion \u2014 more than double the 2020 estimate \u2014 and the schedule is years behind.\n\ud83d\udd34 The missile itself is only ~31% of the cost. The rest is infrastructure \u2014 450 new silos, command-and-control, and base construction across 82,880 km\u00b2 in 5 states.\n\ud83d\udd34 Each missile is projected at $281 million (in 2020 dollars) \u2014 up from $118 million originally.\n\ud83d\udd34 The independent review itself took 9 months, 17 site visits, and was one of the largest cost estimates in CAPE's history.\nMeanwhile, the competition isn't waiting:\n\ud83d\udd34 Russia has largely completed its strategic nuclear modernization \u2014 over 90% \u2014 fielding Yars and Sarmat ICBMs to replace older single-warhead models.\n\ud83d\udd34 China continues its steady buildout, with road-mobile and silo-based ICBMs like the DF-41 and DF-5C, plus a growing fleet of new ballistic missile submarines.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-17T04:31:29+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
       "text": "\ud83d\udd25 Golan blames Netanyahu for \"Jewish terrorism\" sweeping Israeli streets\nNew Public Security Minister Yair Golan has directly accused Benjamin Netanyahu of inciting the anti-Arab violence now gripping Israel, calling it \"Jewish terrorism\" that threatens the foundations of democracy itself.\n\ud83d\udcf9 During the protests, mobs blocked roads in Kiryat Ata and Nahariya, smashed cars, chanted \"death to Arabs,\" and beat an Arab bus driver, who told N12 they broke into his bus and wrecked everything around him.\n\"The racism and violence sweeping the streets are a direct result of the incitement led by Netanyahu and his people... No bus driver and no citizen in Israel should have to fear for their safety when they go out into the street,\" Golan wrote on X.\nYair Golan replaced Itamar Ben-Gvir as Public Security Minister.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
@@ -698,63 +774,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-17T00:10:12+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f Houthis strike Jizan power plant\nThe Saudi-led coalition says a power plant in Jazan was hit by a projectile fired by the Ansar Allah's forces, vowing the \"systematic attacks on civilians and civilian objects will be met with a response.\"\nLocal monitoring channels reported power outages following the strike.\n\ud83d\udc49 US embassies in Saudi Arabia, Bahrain, and Kuwait have warned citizens to exercise increased vigilance over the growing threat of armed attacks by the Houthis \u2014 and what they call Iran's efforts to target US officials and government facilities in the region. Americans are told to expect alerts, flight cancellations, airspace closures, and travel disruptions.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-16T20:45:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udde3 US has shifted from military pressure to economic warfare \u2014 Pezeshkian\nIran's president says the US has finally accepted that it cannot force Iran to surrender by force \u2014 so it is now trying to break the country from within through sanctions and economic hardship.\nPezeshkian told clerics in Fars province that despite the war, the blockade, and sanctions, goods remain available in Iranian markets that \"cannot even be found in Europe itself.\"\nThis is the same shift the Trump's administration has made across the board \u2014 sanctions, blockade, and pressure on shipping instead of direct confrontation. But Iran's message is that its shelves are stocked while Europe's aren't.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-16T19:53:10+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1 Israel\u2019s prison reform pledge faces long and uncertain road - report\nYair Golan, who replaced the far-right Itamar Ben-Gvir as Israeli internal security minister, said he would review detention policy \"as soon as possible\" and investigate allegations of abuse.\n\ud83d\udde3\ufe0f\"A country that does not protect human rights cannot call itself a democracy,\" he told the Guardian.\n\ud83d\udd34 During Ben-Gvir's tenure, severe abuses, including food deprivation, physical assaults such as sexual violence, and the denial of medical treatment, became [systemic](https://t.me/geopolitics_prime/78771) within Israeli prisons\n\ud83d\udd34 Thousands of detainees are held without charge or trial, and at least 106 Palestinians have died in custody since October 2023, with Red Cross visits barred\n\ud83d\udd34 Roughly 92 percent of Palestinian prisoners are held in less than three square meters of living space per person, while almost every fifth has to sleep directly on the floor\nAt the same time, despite the rhetoric about changing the system, the new government's actions diverge from its words. On December 14, the Knesset extended emergency prison powers, allowing Israel to keep Palestinians in overcrowded, substandard cells where diseases like scabies easily spread.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-16T16:41:13+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
