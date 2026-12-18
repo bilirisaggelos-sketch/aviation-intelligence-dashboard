@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:05:32.175869+00:00",
+  "generated_at": "2026-12-18T16:48:28.545270+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -55,6 +55,44 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WATA20\r",
+      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1145\r\nIssue Time: 2026 Dec 18 1457 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 19: None (Below G1) Dec 20: G1 (Minor) Dec 21: G1 (Minor) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: Added G1 watch for 21 Dec.\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-18 14:57:31.720",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WATA20\r",
+      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1144\r\nIssue Time: 2026 Dec 18 1457 UTC\r\n\r\nCANCEL WATCH: Geomagnetic Storm Category G1 Predicted \nCancel Serial Number: 1143\nOriginal Issue Time: 2026 Dec 17 0837 UTC\nCancelled Level Predicted:\nDec 18 : None (Below G1) Dec 19 : None (Below G1) Dec 20 : None (Below G1) \nThis watch is superseded by a subsequent Watch to add G1 Watch for 21 Dec. \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-18 14:57:25.647",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -116,42 +154,24 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5465\r\nIssue Time: 2026 Dec 15 1006 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 15 1006 UTC\nValid To: 2026 Dec 15 1500 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf7 Iran\u2019s Persian Gulf Strait Authority is in the holiday spirit:\n\u2018On the eve of the Gregorian New Year, vessels that illegally passed the Strait of Hormuz over the past five months may be eligible for special consideration in the review and remission process, provided they take remedial action by December 31st, 2026.\u2018",
+      "source": "Telegram",
+      "source_type": "telegram",
       "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-15 10:06:26.887",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-18T15:33:58+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "Geopolitics Prime",
+        "Middle East Spectator"
       ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5464\r\nIssue Time: 2026 Dec 15 0516 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 15 0516 UTC\nValid To: 2026 Dec 15 0900 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-15 05:16:59.363",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -212,6 +232,44 @@
     },
     {
       "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "General Motors will manufacture Tomahawk cruise missile components for RTX as the Pentagon seeks to replenish U.S. weapons stockpiles. \nGM is also producing Patriot missile parts and is in talks over drone production. \nThe automaker expects $700 million in defense revenue this year.\nSource: WSJ",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-18T15:54:49+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Russian Defense Minister Belousov:\nNo air defense system in the world provides a 100% guarantee.\nSome enemy drones break through to their targets, causing damage in one way or another.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-18T14:35:59+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
       "publisher": "Our Wars Today",
       "text": "[Ukraine will appeal to the US over the delay in sending missiles to NASAMS](https://www.pravda.com.ua/news/2026/12/15/8067907/)\nMinister Andriy Sybiga announced a new appeal to the USA regarding the delay of missiles to NASAMS air defense systems. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pravda.com.ua/news/2026/12/15/8067907/)\n\u0406\u0440\u0438\u043d\u0430 \u041a\u0443\u0442\u0454\u043b\u0454\u0432\u0430,\u041a\u0430\u0442\u0435\u0440\u0438\u043d\u0430 \u0422\u0438\u0449\u0435\u043d\u043a\u043e | pravda\u200b.com\u200b.ua \u2022 Dec 15, 2026",
       "source": "Telegram",
@@ -250,25 +308,6 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf1 \"I'll be back.\" Former Israeli Prime Minister Benjamin Netanyahu shared an AI-generated video on TikTok portraying him as the Terminator and promised to return to power.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-17T19:45:49+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "CASELS",
       "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf6\ud83c\uddee\ud83c\uddf6\ud83c\uddee\ud83c\uddf7 Footage from today showing Kataeb Hezbollah fighters evacuating Jurf Al Nasr ahead of the Iraqi government\u2019s Friday deadline for the group\u2019s withdrawal.\nThe fighters will be evacuated by the police towards PMF-designated facilities elsewhere in the country.",
       "source": "Telegram",
@@ -283,6 +322,102 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf7 Iran offers narrow amnesty window for ships that crossed Hormuz illegally \u2013 report\n\ud83d\udd0aVessels that passed through the Strait of Hormuz without permission over the past five months may be eligible for the \"special consideration\" during a review and remission process, provided they complete remedial action by December 31, 2026, Iran's Persian Gulf Strait Authority (PGSA) said.\nIranian authorities previously declared the Strait of Hormuz off-limits to unauthorized traffic, citing repeated US violations of the Islamabad Memorandum of Understanding. The [PGSA ](https://t.me/geopolitics_prime/70420)was created in May to enforce this policy, including monitoring routes, mandatory coordination with Iranian port authorities, and prosecution of vessels found in breach.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-18T16:47:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf3\ud83d\udee9\ufe0f India bets on Kanpur to boost self-reliance of military drones\nIndia is seeking to establish a military drone components manufacturing hub in Kanpur to produce carbon-fiber composites, lightweight propulsion systems, high-resolution cameras and long-range communications equipment to reduce its reliance on China, Bloomberg reports.\nThe Indian Institute of Technology (IIT) Kanpur will draw on its aerospace engineering expertise to drive research, development and testing of drone components. Just days earlier, Indian Defense Minister Rajnath Singh inaugurated the National Military Drone Technology Hub at IIT Kanpur, which is backed by an initial investment of $54.2 million, The Hindu reported.\nThe IIT-based hub, together with the proposed Drone Flight Testing Center, is expected to form part of the Uttar Pradesh Defense Industrial Corridor, a flagship government project spanning six nodes: Kanpur, Jhansi, Aligarh, Lucknow, Agra and Chitrakoot cities.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-18T16:06:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\udde9 Indonesia rebuffs Blackwater founder's push into national security\nErik Prince's reported efforts to secure a contract in Indonesia have hit a brick wall \u2013 unlike[ his earlier ventures in Haiti ](https://t.me/geopolitics_prime/76369)and the Democratic Republic of Congo (DRC), Intelligence Online reports.\n\ud83d\udc49Prince's private military company Vectus Global typically focuses on counterinsurgency operations, security for the extractive industries, and [drone warfare.](https://t.me/geopolitics_prime/75977)\nIndonesia, Southeast Asia\u2019s largest economy \u2013 spread across an archipelago of more than 17,000 islands \u2013 might seem a lucrative market for private security firms. It dominates regional production of critical minerals, including nickel, copper, gold and tin, while facing a persistent separatist insurgency in West Papua.\n\u27a1\ufe0fBut the country is reluctant to outsource domestic security to Western mercenaries. It has a powerful military, led by President Prabowo Subianto, a former Kopassus special forces general.\nJakarta also prefers government-to-government defense deals with suppliers ranging from China and Russia to Europe and the US, apparently viewing Prince as a potential proxy for the American intelligence and military-industrial apparatus.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-18T14:45:29+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "To Watch Such CLOSE POV of war clips & Missile striking\nJoin Global News\nhttps://t.me/+ExOFDe4V5ac5NTU1\nhttps://t.me/+ExOFDe4V5ac5NTU1",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-18T12:33:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udd0d\ud83d\udcd1 Over three-quarters of Pentagon's aircraft models flunk mission-readiness targets\nAging aircraft, spare-part shortages, supply chain disruptions and insufficient maintenance personnel have left the Pentagon struggling to keep its aircraft combat-ready, a new Government Accountability Office (GAO) report shows.\nThe study examined 53 manned and unmanned aircraft types between 2016 and 2025, finding that:\n\ud83d\udd34 77% of aircraft models never met their annual readiness targets over the decade\n\ud83d\udd34 96% of models missed their targets for over half the period\n\ud83d\udd34 only the Air Force's MQ-9 drone and UH-1N helicopter met their goals for most of the decade\n\ud83d\udd34 readiness rates declined for 34 aircraft models - 64% of those examined\nThe Air Force recorded the steepest decline, with overall readiness falling nearly 14% to 59%, while the Army's rate slipped from 73.3% to 69.9%.\nMeanwhile, maintenance costs rose 9% between 2016 and 2024, operating and support costs increased 6%, while flying hours dropped 14%.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-18T11:07:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
