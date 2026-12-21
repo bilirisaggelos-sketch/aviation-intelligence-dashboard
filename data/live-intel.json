@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:07:21.271990+00:00",
+  "generated_at": "2026-12-21T07:19:21.212606+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -10,25 +10,6 @@
       "severity": "critical",
       "icon": "\ud83d\udea8",
       "timestamp": "12/20/2026",
-      "location": "ZAB AZ",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, December 20, 2026 through Sunday, December 20, 2026 Local\nFacility: ZAB",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/16/2026",
       "location": "ZAB AZ",
       "lat": null,
       "lon": null,
@@ -135,14 +116,33 @@
       "verified_source_count": 1
     },
     {
-      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-      "text": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent\nThousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "text": "Drug-carrying drones leave India's Punjab gripped by fear and addiction\nAs drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
       "source": "BBC",
       "source_type": "osint",
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-20T11:14:22+00:00",
+      "timestamp": "2026-12-21T00:12:22+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "BBC World News"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "text": "'The young are dying': Drones carrying heroin plague skies of India's Punjab\nFamilies in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-21T06:24:40+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -302,6 +302,25 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\udde6 Images near the combat zones of the Russia-Ukrainian conflict show webs of frozen fiber-optic cables stretching through towns and woodlands.\nThe fiber-optic cables provide navigation for FPV drones.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-21T06:26:04+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
       ],
       "verified_source_count": 1
     },
