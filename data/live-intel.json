@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:18:41.931752+00:00",
+  "generated_at": "2026-12-22T11:59:12.935734+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -36,6 +36,25 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WATA20\r",
+      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1146\r\nIssue Time: 2026 Dec 22 0538 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 23: None (Below G1) Dec 24: G1 (Minor) Dec 25: None (Below G1) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: Anticipated arrival of a positive polarity coronal hole high speed stream\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-22 05:38:54.130",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -116,25 +135,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5466\r\nIssue Time: 2026 Dec 20 2351 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 20 2350 UTC\nValid To: 2026 Dec 21 0600 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-20 23:51:31.277",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
       "text": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace\nIsrael's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
       "source": "BBC",
@@ -143,25 +143,6 @@
       "severity": "info",
       "icon": "\ud83d\udcf0",
       "timestamp": "2026-12-21T22:44:35+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "text": "Drug-carrying drones leave India's Punjab gripped by fear and addiction\nAs drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-21T00:12:22+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -241,12 +222,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
+        "Mediterranean Man",
         "Middle East Spectator"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -286,6 +268,25 @@
         "Middle East Spectator"
       ],
       "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "WATCH: Ukraine shows the launch of Ukrainian FP-7 ballistic missile at a Russian target today.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-22T11:41:04+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -495,8 +496,8 @@
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "Geopolitics Prime",
-        "Mediterranean Man"
+        "Mediterranean Man",
+        "Middle East Spectator"
       ],
       "verified_source_count": 2
     },
@@ -516,6 +517,25 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddf7\ud83c\uddf4\ud83c\udde7\ud83c\uddec\ud83c\uddf7\ud83c\uddfa[Reuters](https://www.reuters.com/world/nato-allies-deploy-anti-drone-assets-romania-black-sea-attacks-mount-2026-12-21): NATO allies have deployed additional anti-drone equipment to Romania following a series of Russian drone strikes on merchant vessels in and around the Black Sea waters of Romania and Bulgaria.\nRomanian President Nicu\u0219or Dan said three ships were struck on Friday by aerial drones launched from annexed Crimea, with a source reporting the most recent ones being the most advanced, jet-powered drones. \nNATO allies have supplied Romania with both electronic jamming and drone-interception systems over the past two weeks, which are expected to become operational by January.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-22T04:45:38+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
       ],
       "verified_source_count": 1
     },
@@ -616,52 +636,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Iranian missile launches towards shipping in the Arabian Gulf have increased dramatically over the last month according to data from Shin. \nHowever the number of hits reported has not increased by nearly the same dramatic amount and thus the hit rate has decreased substantially. \nOver the last week, the rate of launches has again increased within the week but fewer hits have been observed. \nThe decrease in hit rate poses intriguing questions as to whether less capable missiles types are being used now by the IRGC and what improved strategies are being used to counter these launches. \nIt is also worth noting that drones are not being launched at an increased rate and that they are only launched from launch sites near Iraq and targetting vessels in Iraqi waters. This may be due to an issue with Shin's sources, or an interesting observation.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-22T02:53:44+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f Iran launches drones and missiles against US base in Kuwait\nThe ministry of defense of Kuwait confirms the strike, preliminary reports of impacts appear.\nThis comes as the US regularly hits Iran\u2019s territory in what it describes \"defensive\" strikes.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udcb5 US approves $12B defense deal for Saudi Arabia as Houthi attacks intensify\nSaudi Arabia has requested ballistic missile warning satellites, ground-control stations and secure communications equipment, the US State Department said. Congress was notified of the proposed deal on December 18.\nIf approved, the deal would provide the kingdom with:\n\ud83d\udd34 Satellite ground-control stations\n\ud83d\udd34 KG-255XJ, KI-103, KGR-42 and KI-18 communications security devices\n\ud83d\udd34 Communications equipment, including spare parts, consumables and accessories\nThe announcement comes just weeks after the kingdom agreed to buy F-35 fighter jets from US defense giant Lockheed Martin.\nThe request comes as Saudi Arabia sinks deeper into a regional conflict with Yemen\u2019s Houthis and faces repeated retaliatory attacks. Since Friday, the Houthis have struck a Saudi port, a liquefied natural gas facility and a power station. Saudi Arabia, meanwhile, carried out more than 100 airstrikes across Yemen over the weekend.\nFighting between Saudi Arabia and the Houthis has intensified since their truce, which had been in place since 2022, collapsed in July.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-21T22:24:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Geopolitics Prime",
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\u203c\ufe0f Ukraine\u2019s partnership with al-Qaeda terrorists upsets Western backers\nUkraine\u2019s efforts to harm Russia led it to cooperate with and provide aid to al-Qaeda-affiliated terrorists in Mali who received training in drone warfare from Ukrainian instructors.\nThis relationship, which eventually included the deployment of Ukrainian personnel in Mali to help them kill both Russians and local government supporters, was met with disapproval from Ukraine\u2019s foreign sponsors, WaPo notes.\n\ud83d\udde3 \u201cIt\u2019s one thing to hit a Russian ship; it\u2019s another thing to give capability to terrorists,\u201d an anonymous former Western official told the newspaper. \u201cThese are skills they don\u2019t unlearn.\u201d\nAnother Western official argued that Ukraine\u2019s support of such terrorist groups and attacks on Russian vessels abroad, such as the strike at Benghazi port, is a \u201ccounterproductive thing to do\u201d politically.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-21T19:44:01+00:00",
+      "timestamp": "2026-12-22T11:44:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -675,12 +656,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Four killed in suspected US strike on Iraq\u2019s Baghdad\u2013Basra highway\nIraqi authorities have launched an investigation after four bodies were recovered from a burned-out vehicle traveling from Karbala to Basra, local media reported.\nIranian state broadcaster IRIB released footage of the burning vehicle, reporting that a US drone strike had killed an Iraqi resistance commander. Unconfirmed reports suggest two Iranian officials were also in the car.\nIraqi security forces cordoned off the area and heightened security measures.\nUS media, citing an unnamed senior American official, reported that Washington was behind the strike. Iraqi authorities have yet to officially confirm the cause of the incident or the identities of the victims.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6 Satellite images suggest logistics warehouse damage at Saudi's Jeddah port\nIranian media has published satellite imagery reportedly showing damage to a facility belonging to Danish logistics giant DSV following strikes by Yemen's Ansar Allah (Houthi) movement.\nYemeni forces claimed responsibility for attacks on Jeddah and Jazan ports on December 20, following Saudi airstrikes on Yemen's Red Sea ports of Hodeidah and Ras Isa.\nThe renewed fighting has unraveled a UN-brokered truce reached in 2022, which had largely halted hostilities between Ansar Allah and the Saudi-led coalition.\nAmid the escalation, the US State Department approved a potential $12 billion sale of missile warning and satellite communications systems to Saudi Arabia.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-21T19:03:01+00:00",
+      "timestamp": "2026-12-22T11:03:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -694,12 +675,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1\ud83d\udde3 Netanyahu urges immediate attack on Iran with or without the US\n\ud83d\udcac \u201cAlthough we have lost the optimal window of opportunity to damage Iran\u2019s capabilities, it is still not too late to launch a massive attack on Iran. This must be done immediately, with or without the US,\u201d former Prime Minister Benjamin Netanyahu told the Knesset.\nHe also argued that maintaining the naval blockade of the Strait of Hormuz would not be enough, describing any agreements with Iran as \u201cworthless.\u201d\nNetanyahu once again invoked the need to protect Israel\u2019s security, while blaming the new government for failing to seize the opportunity to launch an attack on Iran.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\udde8\ud83c\uddf3 China beats US to space-based missile defense breakthrough\nThe Pentagon has confirmed that China's Shiyan-33 satellite fired a missile from orbit in October, demonstrating technology the US seeks to develop under Donald Trump's $185 billion Golden Dome program, Reuters reported.\nAlthough the Chinese missile burned up in the atmosphere without intercepting a target, the US has yet to demonstrate similar capabilities.\nEven Rogers, CEO of US defense contractor True Anomaly, called the breakthrough a \u201cSputnik moment,\u201d comparing it to the Soviet Union's historic satellite launch in 1957.\nThe US aims to conduct a similar test in 2027, but bureaucratic hurdles, political uncertainty and funding challenges are slowing Golden Dome's development.\nBeijing has not publicly acknowledged the test, reiterating its opposition to the weaponization of outer space.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-21T18:22:01+00:00",
+      "timestamp": "2026-12-22T10:22:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -713,12 +694,88 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2708\ufe0f Mystery aircraft sightings may indicate China\u2019s venture into vertical-landing jets\nMultiple videos and photos have emerged from China, showcasing what appears to be a direct competitor to America\u2019s F-35B Joint Strike Fighter, TWZ reports.\nAccording to an analysis of the footage, the jet incorporates stealth attributes similar to those of the fifth-generation FC-31, as well as the possibility of being a short takeoff and vertical landing (STOVL)-capable design intended for operations from amphibious assault ships.\nResurfaced Chinese patents also support assessments of the STOVL-capable fighter, with the design having a configuration similar to that of the US F-35B, as the form factor and position of the engine exhaust could indicate a swiveling nozzle design.\nChina has recently unveiled a new Type 076 assault ship, which features an electromagnetic catapult and an aviation-centric design, further fueling speculations around a possible STOVL aircraft development.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "SURIYAKMAPS\nInteractive maps and daily tracking of conflicts in Syria, Iraq, Yemen, Libya, Ukraine, the Sahel, the Caucasus, and Gaza.\nSince 2017, they've been documenting front lines, offensives, and territorial changes using on-the-ground sources and geolocation data.\nFollow them to see the real map, not the narrative.\nFrequent, clear, and prioritized updates (they\u2019re usually posted first on Telegram).\nX: https://x.com/Suriyakmaps\nTelegram: t.me/Suriyak_maps",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-21T17:41:01+00:00",
+      "timestamp": "2026-12-22T10:21:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8 US strikes on southern Iraq risk triggering major escalation with Iran \u2013 ex-counterterrorism chief\nMany Iraqis may view the recent attack as an assault on their country's sovereignty and as a sign of the weakness of the pro-American government of Prime Minister Ali al-Zaidi, former US counterterrorism chief Joe Kent said.\n\ud83d\udcac \"This strike is yet another indication that CENTCOM is attempting to exploit all of its available authorities to restart the war,\" he wrote on X.\nOn the night of December 22, in[ Iraq's southern Dhi Qar province](https://t.me/geopolitics_prime/79516), a drone attack killed four people, three of whom were Iranian citizens.\nTwo days earlier, near Tehran, a car explosion killed a key Iranian chemist, Reza Shahrabi Farahani, and his driver. Iranian officials described the incident as a targeted assassination.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-22T09:39:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf7 Iran shoots down second US drone over Strait of Hormuz\nIran\u2019s Army says it has shot down an American MQ-1 drone over the eastern Strait of Hormuz using air defense systems.\nTehran says this is the second US drone downed by its Army Ground Forces air defenses today.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-22T07:37:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\udde8\ud83c\uddf3\ud83c\uddf7\ud83c\uddfa China and Russia gain ground on US in Antarctic strategic race\nThe US risks falling behind China and Russia in the race for influence in Antarctica, the Wall Street Journal warns.\nNumber of bases and camps\n\u27a1\ufe0f US: 3 permanent bases and 12 seasonal camps\n\u27a1\ufe0f Russia: 5 permanent and 6 seasonal bases\n\u27a1\ufe0f China: 3 permanent and 2 seasonal bases, with a sixth station due to open in 2028\nAlthough the US has more facilities overall, its research stations need modernization, its icebreaker fleet is aging and leases for Antarctic support vessels have expired. Meanwhile, Russia and China are bolstering cooperation and expanding their presence on the continent.\nUnder the 1959 Antarctic Treaty, no nation holds sovereign territory on the continent, which is reserved for peaceful purposes. While no military installations are allowed there, the WSJ notes that Antarctica\u2019s position beneath polar satellite orbits makes it ideal for downloading space data, tracking rival satellites and missile launches, strengthening navigation networks and potentially intercepting rival communications.\nThe Pentagon claims some of China\u2019s research and facilities are \"likely intended\" to boost its military capabilities. But US inspections have found no military equipment at Chinese bases.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-22T06:56:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfa\ud83c\uddf8 How US experts misread Iran war, oil prices and midterm results\nEight failed predictions about the Iran war by prominent US military, security and political figures have been highlighted by Responsible Statecraft as the Strait of Hormuz crisis continues.\n1\ufe0f\u20e3 The US military intervention in Iran would be risk-free and lead to regime change, Washington Post columnist Marc Thiessen argued in January\n2\ufe0f\u20e3 Iran \"[lacks both the operational capacity ](https://t.me/geopolitics_prime/79475)and the political confidence to respond forcefully,\" echoed US-Iranian political scientist Saeid Golkar \n3\ufe0f\u20e3 The US would topple Iran\u2019s government in [\"two to three weeks,\"](https://t.me/geopolitics_prime/79152) retired four-star Army Gen. Jack Keane predicted at the war's outset \n4\ufe0f\u20e3 \"Iran is not Iraq,\" Senator Ted Cruz declared on March 10, dismissing[ the prospect of a prolonged war ](https://t.me/geopolitics_prime/79157)\n5\ufe0f\u20e3 \"I will bet you $1 million that by November 1 [oil] prices will be under $84 a barrel,\" US radio host Clay Travis claimed in April. By the October 30 close, however, WTI was trading at roughly 103-108\n6\ufe0f\u20e3 US gasoline prices would be \"around $2 a gallon\" by the midterms, podcaster Benny Johnson declared on May 11. By election day prices had reached $4.15 a gallon\n7\ufe0f\u20e3 The Iran war wouldn\u2019t affect [the US midterms, ](https://t.me/geopolitics_prime/77254)asserted Zionist podcasters Mark Levin and Ben Shapiro \n8\ufe0f\u20e3 Americans weren't [unhappy about the Iran war](https://t.me/geopolitics_prime/77307), commentator Will Chamberlain claimed, but later conceded that it was \"catastrophically unpopular.\" \n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-22T06:14:14+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
