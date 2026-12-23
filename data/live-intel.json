@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:21:12.127696+00:00",
+  "generated_at": "2026-12-23T23:49:53.251447+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -127,12 +127,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "BBC World News"
+        "BBC World News",
+        "CASELS"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -184,13 +185,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man",
         "Middle East Spectator"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -246,44 +246,6 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "French Foreign Minister Jean-No\u00ebl Barrot on Israel:\nTo deny that there has been a change of direction compared with Netanyahu's government is to play politics.\nYou only need to look at what is happening in Israel, where new ministers are being attacked by Benjamin Netanyahu and his friends on the racist and supremacist far right.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T12:59:05+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "French Foreign Minister Jean-No\u00ebl Barrot on Israel:\nAt the heart of our discussions with the new government were our expectations for Gaza: the implementation of the peace plan and the massive, immediate and unhindered entry of humanitarian aid.\nIt means an end to rampant settlement expansion, an end to violence and acts of terrorism by settlers in the West Bank, and the release of Palestinian Authority funds that have been frozen for years.\nIt also means a much more constructive approach in Lebanon and Syria that can bring peace and stability not only to Israel but to the entire region.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T12:57:42+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -422,91 +384,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddee\ud83c\uddf1\u274c\ud83c\uddf1\ud83c\udde7 \u2014 Israeli Defense Forces: \nA short while ago, the Israeli Air Force, guided by intelligence, struck components within a military site used by the Hezbollah terrorist organization, which was previously used for missile production, in the Janta area of the Beqaa region in Lebanon.\nThe strike targeted components within the site, following an identification of activity by Hezbollah terrorists in the area. The strike was carried out to prevent the restoration of the terrorist organization's weapons production capabilities.\nThroughout the war, the Hezbollah terrorist organization used the site to produce strategic weapons. The IDF struck the site several times during the war.\nThe IDF will not allow the Hezbollah terrorist organization to restore its capabilities and harm Israeli civilians and IDF soldiers. The IDF will continue to act to remove threats while remaining committed to the ceasefire agreement.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T10:27:42+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddee\ud83c\uddf7\u274cIslamic Revolutionary Guard Corps (IRGC): \nA third American MQM-170 drone was intercepted in the southern part of Qeshm Island.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T09:03:35+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf6\ud83c\uddee\ud83c\uddf7 Hadi Al-Amiri contacted the leaders of the Islamic Republic, and they informed him that they would not refuse his request. However, if Iraq, as a government, wants to avoid being seen as an enemy like the Gulf states, it must open its land borders, open its airports, and stop harming the Iraqi resistance groups.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T18:28:16+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf6/\ud83c\uddee\ud83c\uddf7/\ud83c\uddee\ud83c\uddf6 BREAKING: Following the Iraqi government\u2019s pressure on resistance groups and its complicity in recent U.S. crimes, Iran will no longer let Iraqi oil pass safely through the Strait of Hormuz, according to sources\nIran has conveyed a list of conditions and demands to the Iraqi government.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T17:38:15+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Mediterranean Man",
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf6\ud83c\uddee\ud83c\uddf7 Initial reports suggest that clashes erupted between Kata'ib Hezbollah fighters and Iraqi security forces in Jurf al-Sakhar, Iraq, with heavy gunfire heard in the area. \nThis comes following the government's claim of control over the area and days of Pro-Kata'ib Hezbollah protests across the country.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "The Israeli Air Force bombed facilities at a Hezbollah missile production base in eastern Lebanon a short while ago, the military says.\nThe subterranean missile manufacturing site near Janta in the Beqaa Valley has been struck by the IDF at least eight times before, most recently on December 15.\nThe IDF says it conducted the latest strike against \"components\" at the site, after identifying activities by Hezbollah operatives in the area.\nThe strike was \"intended to prevent the restoration of the organization's weapons production capabilities,\" the military says.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T04:27:21+00:00",
+      "timestamp": "2026-12-23T23:45:27+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -514,6 +398,178 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Still image taken from a car dashcam video captured the moment a Russian ballistic missile, appearing to likely be a Iskander-M (SS-26), struck the busy Podilsky Bridge this morning in the Ukrainian capital of Kyiv. Five civilians were killed in the attack and at least a dozen others injured, only hours before the start of the Christmas Truce.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T23:44:15+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "The International Committee of the Red Cross (ICRC) has confirmed as well as condemned a Russian drone strike this morning against the committee\u2019s main offices in the Ukrainian capital of Kyiv, which resulted in injuries to one staff member, with at least six others killed across the city in the major drone and missile attack only two days from Christmas.\nThe President of the ICRC said in a statement following the attack: \u201cToday's incident reflects the dangerous reality that people in Ukraine, including our colleagues, have been living through for years. This cannot continue. International humanitarian law is clear: civilians and civilian objects, including humanitarian facilities, must be spared at all times.\u201d",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T23:43:43+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "#Myanmar \ud83c\uddf2\ud83c\uddf2: Burmese Forces (Tatmadaw) carried out a drone strike allegedly targeting People's Defense Forces (#PDF) Drone unit.\nSeemingly Tatmadaw used a Drone armed with a modified Air-dropped 60mm HE MK II / 60ER mortar bomb.\nhttps://x.com/war_noir/status/2135652748326543572",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T20:49:49+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Only hours before the \u201cChristmas Truce\u201d between Russia and Ukraine negotiated by U.S. President Donald J. Trump was set to begin, Russia launched a major drone and missile attack against the Ukrainian capital of Kyiv, killing an unknown number of civilians and injuring dozens more, with one missile striking the Podilsky Bridge while it was filled with midday traffic killing at least 5.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T20:49:39+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "The Finnish Border Guard announces that it has launched an investigation into today\u2019s suspected territorial violation by a drone or missile from the territory of Russia, with the next update on the investigation to be released on December 24, 2026. The Finnish Border Guard is in contact with the Russian Border Guard Service.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T20:49:36+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Image from the crash site of the drone or missile that was shot down by the Finnish Air Force this morning over Central Finland, after entering the country via its border with Russia.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T20:49:34+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "The Finnish Defence Forces have stated that they can not yet confirm if the object tracked and shot down this morning over Central Finland was a drone or a missile, but that the object was believed to have been carrying explosives and entered Finland\u2019s Airspace via its eastern border with Russia. Officials add that the object was downed by a AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM) fired by one of the two F/A-18 Hornets that tracked the object from the moment it crossed into Finland from Russia.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T20:49:30+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "BBC World News",
+        "CASELS"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Earlier this morning, at around 11:55 a.m. local time, the Finnish Air Force tracked and shot down a suspected drone near the town of Pyh\u00e4j\u00e4rvi in Central Finland, located roughly a hundred miles from both the Gulf of Bothnia to the west and to the east Russia. F/A-18 Hornets intercepted the drone prior to the shoot down, with the wreckage said to have landed somewhere near Havukkam\u00e4ki. Several no-fly zones and security areas have been established near the site of the crash by the Finnish Ministry of Defense.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T20:49:26+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2694\ufe0f US may start operation against Cuba in weeks \u2014 Clinton\n\"I will say I think they're going to move on Cuba, and I think they're going to move on Cuba sometime in the next two to four weeks,\" former US State Secretary Hillary Clinton says.\nAt the same time, the Democrats should \"rein in\" the war against Iran, she adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T21:11:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -573,45 +629,6 @@
         "Geopolitics Prime"
       ],
       "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 Nvidia chips powered Iranian drones against US - report\nUS intelligence found Nvidia chips have turned up inside Iranian drones, according to the NYT.\nThose UAVs were widely used against American forces and their allies in the Middle East over the past six months. Destroyed or partially intact drones recovered from the attacks were examined by US intelligence in August. Inside were Jetson Orin and Jetson Thor chips, Nvidia models introduced in 2022 and 2025 that can drive robotics and autonomous machines.\nThe revelations have intensified scrutiny of Nvidia and CEO Jensen Huang over how its AI chips reach China and other rival countries despite US trade laws. On December 21, the US Congress voted 331 to 0 to finalize legislation tightening semiconductor export controls.\nAI chips enable drones to identify and strike targets without operator approval, or to launch swarms of dozens of small drones capable of breaching air defenses. At the G20 this month, Trump called chips a \u201cmodern day weapon.\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T10:37:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8\ud83c\uddee\ud83c\uddf7Iran\u2019s IRGC captures 13th US MQM-170 drone\nIranian Aerospace Force officers seized control of an American unmanned aerial vehicle over southern Qeshm Island in a precision electronic warfare operation, the Islamic Revolutionary Guard Corps (IRGC) said.\nOf the 13 US MQM-170 drones captured so far:\n\ud83c\udf0f Eight were seized by the IRGC Aerospace Force\u2019s electronic warfare specialists\n\ud83c\udf0f Five were captured by the IRGC Navy\u2019s electronic warfare and drone command\nThe IRGC said US military losses continue to mount despite American commanders\u2019 claims of technological superiority.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T09:17:13+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 2
     },
     {
       "title": "Telegram",
