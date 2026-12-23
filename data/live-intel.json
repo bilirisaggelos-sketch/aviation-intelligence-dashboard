@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:43:38.968327+00:00",
+  "generated_at": "2026-12-23T19:21:12.127696+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -21,14 +21,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WATA20\r",
-      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1146\r\nIssue Time: 2026 Dec 22 0538 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 23: None (Below G1) Dec 24: G1 (Minor) Dec 25: None (Below G1) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: Anticipated arrival of a positive polarity coronal hole high speed stream\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "title": "Space Weather Message Code: ALTK05\r",
+      "text": "Space Weather Message Code: ALTK05\r\nSerial Number: 2065\r\nIssue Time: 2026 Dec 23 1837 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 23 1800 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
       "source": "NOAA Space Weather",
       "source_type": "official",
       "publisher": "NOAA Space Weather Prediction Center",
       "severity": "warning",
       "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-22 05:38:54.130",
+      "timestamp": "2026-12-23 18:37:35.353",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -41,13 +41,51 @@
     },
     {
       "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5468\r\nIssue Time: 2026 Dec 20 2357 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 20 2350 UTC\nValid To: 2026 Dec 21 1200 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5470\r\nIssue Time: 2026 Dec 23 1813 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5469\nValid From: 2026 Dec 23 1332 UTC\nNow Valid Until: 2026 Dec 24 0300 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
       "source_type": "official",
       "publisher": "NOAA Space Weather Prediction Center",
       "severity": "warning",
       "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-20 23:57:14.543",
+      "timestamp": "2026-12-23 18:13:21.447",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK05\r",
+      "text": "Space Weather Message Code: WARK05\r\nSerial Number: 2278\r\nIssue Time: 2026 Dec 23 1714 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Dec 23 1713 UTC\nValid To: 2026 Dec 24 0300 UTC\nWarning Conditions: Onset\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-23 17:14:39.377",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTK04\r",
+      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2702\r\nIssue Time: 2026 Dec 23 1713 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 23 1711 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-23 17:13:25.830",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -60,13 +98,13 @@
     },
     {
       "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5467\r\nIssue Time: 2026 Dec 20 2356 UTC\r\n\r\nCANCEL WARNING: Geomagnetic K-index of 4 expected \nCancel Serial Number: 5466\nOriginal Issue Time: 2026 Dec 20 2351 UTC\nCancelling redundant warning 1/2 \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5469\r\nIssue Time: 2026 Dec 23 1333 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 23 1332 UTC\nValid To: 2026 Dec 23 2100 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
       "source_type": "official",
       "publisher": "NOAA Space Weather Prediction Center",
       "severity": "warning",
       "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-20 23:56:10.083",
+      "timestamp": "2026-12-23 13:33:48.800",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -78,40 +116,21 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5466\r\nIssue Time: 2026 Dec 20 2351 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 20 2350 UTC\nValid To: 2026 Dec 21 0600 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-20 23:51:31.303",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "text": "Finland says unmanned object shot down after crossing eastern border with Russia\nOfficials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-23T16:54:36+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5466\r\nIssue Time: 2026 Dec 20 2351 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 20 2350 UTC\nValid To: 2026 Dec 21 0600 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-20 23:51:31.280",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "BBC World News"
       ],
       "verified_source_count": 1
     },
@@ -154,41 +173,41 @@
       "verified_source_count": 1
     },
     {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "text": "What we know about Ukraine's new ballistic missile\nPresident Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-22T20:04:03+00:00",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf6/\ud83c\uddee\ud83c\uddf7/\ud83c\uddee\ud83c\uddf6 BREAKING: Following the Iraqi government\u2019s pressure on resistance groups and its complicity in recent U.S. crimes, Iran will no longer let Iraqi oil pass safely through the Strait of Hormuz, according to sources\nIran has conveyed a list of conditions and demands to the Iraqi government.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T17:33:49+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "BBC World News",
-        "Our Wars Today"
+        "Mediterranean Man",
+        "Middle East Spectator"
       ],
       "verified_source_count": 2
     },
     {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "text": "Houthis and Yemen government trade blame after strike kills 17\nThe Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-22T17:11:51+00:00",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf7/\ud83c\udde6\ud83c\uddea/\ud83c\uddf4\ud83c\uddf2 NEW: The IRGC announces it struck 5 oil tankers in the Strait of Hormuz today, as well as downing an MQM-170 surveillance drone over Qeshm Island",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T17:00:29+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "BBC World News"
+        "Middle East Spectator"
       ],
       "verified_source_count": 1
     },
@@ -232,32 +251,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7/\ud83c\uddf0\ud83c\uddfc BREAKING: Iran has launched ballistic missiles and drones at U.S. military bases in Kuwait\nAlerts are sounding in the country.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-21T21:55:10+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Western intelligence agencies warn that Russia\u2019s hybrid campaign against Europe will intensify in 2027, with the GRU shifting towards more sophisticated sabotage operations and recruiting more capable proxy agents.\nMoscow is increasingly targeting facilities linked to Ukraine\u2019s defense industry, including drone manufacturers, military supply chains and explosives suppliers. \nEuropean governments are strengthening their intelligence capabilities to counter the threat while seeking to avoid a wider military confrontation with Russia.\nSource: WaPo",
+      "text": "French Foreign Minister Jean-No\u00ebl Barrot on Israel:\nTo deny that there has been a change of direction compared with Netanyahu's government is to play politics.\nYou only need to look at what is happening in Israel, where new ministers are being attacked by Benjamin Netanyahu and his friends on the racist and supremacist far right.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T12:39:01+00:00",
+      "timestamp": "2026-12-23T12:59:05+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -271,12 +271,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "NEW: Finnish Air Force shot down a probable drone suspected of violating Finnish airspace over Central Finland.\nThe Air Force tracked the unmanned aerial vehicle as soon as it entered Finnish airspace, and F/A-18 Hornet fighter jets followed it. \nSource: yle",
+      "text": "French Foreign Minister Jean-No\u00ebl Barrot on Israel:\nAt the heart of our discussions with the new government were our expectations for Gaza: the implementation of the peace plan and the massive, immediate and unhindered entry of humanitarian aid.\nIt means an end to rampant settlement expansion, an end to violence and acts of terrorism by settlers in the West Bank, and the release of Palestinian Authority funds that have been frozen for years.\nIt also means a much more constructive approach in Lebanon and Syria that can bring peace and stability not only to Israel but to the entire region.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T12:38:35+00:00",
+      "timestamp": "2026-12-23T12:57:42+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -318,13 +318,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "BBC World News",
         "Our Wars Today"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -405,6 +404,25 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6\ud83c\udde8\ud83c\uddf3 In the Ibb Governorate in central Yemen, about 350 km from the border with Saudi Arabia, the remains of a solid-fuel rocket engine were found, presumably belonging to a Chinese DF-15A medium-range ballistic missile.\nThis incident occurred after similar debris was found in Marib on September 14, and then in the Al-Jawf Governorate in late November.\nAnalysts suggest that these missiles were launched by Saudi Arabia, but Riyadh has not declared either the possession of missiles of this type or their use.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T14:47:42+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
       "text": "\ud83c\uddee\ud83c\uddf1\u274c\ud83c\uddf1\ud83c\udde7 \u2014 Israeli Defense Forces: \nA short while ago, the Israeli Air Force, guided by intelligence, struck components within a military site used by the Hezbollah terrorist organization, which was previously used for missile production, in the Janta area of the Beqaa region in Lebanon.\nThe strike targeted components within the site, following an identification of activity by Hezbollah terrorists in the area. The strike was carried out to prevent the restoration of the terrorist organization's weapons production capabilities.\nThroughout the war, the Hezbollah terrorist organization used the site to produce strategic weapons. The IDF struck the site several times during the war.\nThe IDF will not allow the Hezbollah terrorist organization to restore its capabilities and harm Israeli civilians and IDF soldiers. The IDF will continue to act to remove threats while remaining committed to the ceasefire agreement.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
@@ -443,32 +461,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddf7\ud83c\uddfa\u274c\ud83c\uddfa\ud83c\udde6 \u2014 Footage shows Russian missile strikes on energy infrastructure in Kyiv. Power outages have been reported across the city.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-22T22:37:47+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddf8\ud83c\udde6 The US State Department has approved the sale of multiple undisclosed (classified) ground-based Ballistic Missile warning systems, Satellite-based early warning systems, along with multiple Satellite Ground Control (SGC) systems. The total cost comes to $12.2 Billion (USD).",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf6\ud83c\uddee\ud83c\uddf7 Hadi Al-Amiri contacted the leaders of the Islamic Republic, and they informed him that they would not refuse his request. However, if Iraq, as a government, wants to avoid being seen as an enemy like the Gulf states, it must open its land borders, open its airports, and stop harming the Iraqi resistance groups.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T02:04:58+00:00",
+      "timestamp": "2026-12-23T18:28:16+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -482,97 +481,22 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\udde6 The US State Dept has approved the sale of x16 MH-60 Blackhawk multiuse helicopters, along with: x58 VHF/Line of Sight Radios, x38 spare engines (T-700GE-701Ds), x38 Eagle M429 Embedded GPS systems, x20 AN/AAR-57(v)3 Counter Missile Warning Systems, & x20 AN/APR-39(v)2 radar warning receivers, along with a slew of unlisted components for the cost of $1.30 Billion (USD).",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf6/\ud83c\uddee\ud83c\uddf7/\ud83c\uddee\ud83c\uddf6 BREAKING: Following the Iraqi government\u2019s pressure on resistance groups and its complicity in recent U.S. crimes, Iran will no longer let Iraqi oil pass safely through the Strait of Hormuz, according to sources\nIran has conveyed a list of conditions and demands to the Iraqi government.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T02:02:04+00:00",
+      "timestamp": "2026-12-23T17:38:15+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Mediterranean Man"
+        "Mediterranean Man",
+        "Middle East Spectator"
       ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddf6\ud83c\udde6 The U.S State Dept has approved a sale of x400 AIM-9X Block II Short Range Air-to-Air missiles to the Qatari Government for $432 Million (USD).",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T01:56:12+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddfa\ud83c\uddf8 \u2014 Full Statement Issued by Iran's Islamic Revolutionary Guard Corps:\n\u201cThe criminal and child-killing America, after suffering a series of military and political defeats in its war with the Islamic Republic of Iran, sought to cover up its incompetence and repeated failures. It committed another act of terrorism, taking the lives of four Iranian citizens who were returning from a visit to the shrine of Imam Hussein in Karbala, Iraq.\nThe Islamic Revolutionary Guard Corps extends its condolences to the Islamic world, the people of Iran and Iraq, the Resistance Front, and the families of the victims of this heinous crime.\nUndoubtedly, the aggressor America will receive a decisive and firm response within the framework of the right to self-defense. Furthermore, this inhumane crime committed by America against Iranian pilgrims places a great responsibility on the Iraqi government to pursue legal action, to prosecute and punish those responsible for this inhumane assassination, and to ensure the security of Iranian citizens in Iraq.\nThe attack on Iranian citizens in Iraqi territory, in addition to violating national sovereignty, airspace, and the security of this country, contradicts the fundamental principles of international law and obligations related to respecting the territorial integrity of states. Those who committed and were involved in this act cannot evade responsibility for violating Iraq's sovereignty and attacking Iranian citizens by resorting to flimsy claims. The presence of criminal America, whether on land, at sea, or in the air, and under any pretext or guise, is a factor in destabilizing security and committing crimes. This attack on national sovereignty and the territorial integrity of countries in the region underscores the urgent need to expel American forces from the Southwest Asian region as soon as possible. American leaders must know that they are responsible for the consequences of this action.\u201d",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-22T20:36:15+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf6\ud83c\uddfa\ud83c\uddf8 Iraqi Prime Minister Ali al-Zaidi tells US Charg\u00e9 d\u2019Affaires Steven Fagin that Iraq will not tolerate violations of its sovereignty or attacks on its citizens, following a drone strike in Dhi Qar that killed three Iranian nationals and one Iraqi citizen.\nHe also vows to prevent Iraqi territory from being used to launch attacks against neighboring countries.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-22T19:48:36+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\udde6 US approves a possible $1.295 billion arms sale to Canada.\n\u2014 Up to 16 UH-60M Black Hawk helicopters\n\u2014 38 T700-GE-701D engines\n\u2014 Missile-warning systems and infrared countermeasures\n\u2014 Radar-warning receivers and navigation systems\n\u2014 58 communications radios\n\u2014 18 M240H machine guns.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-22T19:48:18+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -590,6 +514,44 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf7 Iran war drains US Patriot missile stockpile; replenishment could take until 2029\nThe US has expended an estimated two-thirds of its Patriot interceptors in the conflict with Iran over the past nine months, the Financial Times reports, citing the Center for Strategic and International Studies (CSIS).\nMilitary supplies to Ukraine have further depleted available stocks, leaving Ukrainian forces increasingly vulnerable to Russian missile strikes.\nDespite efforts to ramp up production, the US faces a three-year gap between funding approval and missile delivery due to manufacturing bottlenecks and strained supply chains.\nLockheed Martin expects to manufacture over 700 advanced Patriot interceptors in 2026, each costing around $4M, with annual output projected to reach 2,000 by 2030.\nAccording to CSIS estimates, US stockpiles will not return to pre-Iran-war levels until late 2029.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T16:03:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfa\ud83c\uddf8 US strategic petroleum reserves drop to historic low nearing legal limits\nThe US Strategic Petroleum Reserve has dropped to its lowest level in recorded history \u2014 to just 259.4 billion barrels \u2014 nearing the president\u2019s legal limits of 252.4 million barrels to withdrawal, according to data from the Department of Energy.\nIn December, an additional 10 million barrels were withdrawn to counter the oil shortages caused by the US-Israeli war on Iran.\nThe Trump administration has claimed that 216 million barrels are contractually due back beginning in early 2027, but DOE inventory data show no repayments yet under this year\u2019s emergency release program.\nSince the war broke out, the IRGC has effectively blocked the Strait of Hormuz, forcing the US to withdraw 156 million barrels \u2014 or close to 40% \u2014 since March, as maritime traffic and oil shipments remain limited.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-23T15:21:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -650,25 +612,6 @@
         "Geopolitics Prime"
       ],
       "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf8\ud83c\udde6\ud83c\uddfa\ud83c\uddf8 Could Saudi\u2019s bet on US defense and security work out?\nGulf states have long relied on Washington for security, hosting US military bases and buying billions of dollars\u2019 worth of weapons. Yet this partnership has exposed them to retaliation since the US-Israeli war against Iran began in February.\nDespite mounting regional threats, Riyadh is deepening its ties with Washington. On Monday, the US approved a potential $12 billion sale of missile-warning satellites and associated equipment. Hours later, Saudi authorities issued an emergency alert in the Eastern Province.\nHowever, Riyadh could face years of waiting:\n\ud83d\udd36 No contractor or delivery schedule has been announced. For comparison, two US SBIRS missile-warning satellites ordered in 2014 were launched seven and eight years later.\n\ud83d\udd36 Saudi personnel will require specialized training. US Space Force operators undergo 75 days of technical training alone.\n\ud83d\udd36 Such satellites typically detect missile launches using infrared sensors but cannot intercept them. Their effectiveness against drones and cruise missiles remains unclear.\nThe package also includes American encryption equipment, software, maintenance, and technical support, potentially deepening Riyadh\u2019s dependence on Washington for years to come.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T05:36:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
     },
     {
       "title": "Telegram",
