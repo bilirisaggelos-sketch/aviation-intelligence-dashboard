@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-23T23:49:53.251447+00:00",
+  "generated_at": "2026-12-24T05:43:51.812288+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, December 27, 2026 through Thursday, December 31, 2026 Local\nFacility: ZAB",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/24/2026",
+      "location": "ZAB AZ",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, December 20, 2026 through Thursday, December 24, 2026 Local\nFacility: ZAB",
@@ -21,71 +40,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTK05\r",
-      "text": "Space Weather Message Code: ALTK05\r\nSerial Number: 2065\r\nIssue Time: 2026 Dec 23 1837 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 23 1800 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-23 18:37:35.353",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5470\r\nIssue Time: 2026 Dec 23 1813 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5469\nValid From: 2026 Dec 23 1332 UTC\nNow Valid Until: 2026 Dec 24 0300 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-23 18:13:21.447",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Space Weather Message Code: WARK05\r",
-      "text": "Space Weather Message Code: WARK05\r\nSerial Number: 2278\r\nIssue Time: 2026 Dec 23 1714 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Dec 23 1713 UTC\nValid To: 2026 Dec 24 0300 UTC\nWarning Conditions: Onset\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "text": "Space Weather Message Code: WARK05\r\nSerial Number: 2280\r\nIssue Time: 2026 Dec 24 0528 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 5 expected\nExtension to Serial Number: 2280\nValid From: 2026 Dec 23 1713 UTC\nNow Valid Until: 2026 Dec 24 2100 UTC\nWarning Condition: Persistence\nCORRECTED\r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
       "source": "NOAA Space Weather",
       "source_type": "official",
       "publisher": "NOAA Space Weather Prediction Center",
       "severity": "warning",
       "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-23 17:14:39.377",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTK04\r",
-      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2702\r\nIssue Time: 2026 Dec 23 1713 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 23 1711 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-23 17:13:25.830",
+      "timestamp": "2026-12-24 05:28:06.463",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -98,13 +60,13 @@
     },
     {
       "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5469\r\nIssue Time: 2026 Dec 23 1333 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 23 1332 UTC\nValid To: 2026 Dec 23 2100 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5472\r\nIssue Time: 2026 Dec 24 0527 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5472\nValid From: 2026 Dec 23 1332 UTC\nNow Valid Until: 2026 Dec 24 2359 UTC\nWarning Condition: Persistence\nCORRECTED\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
       "source_type": "official",
       "publisher": "NOAA Space Weather Prediction Center",
       "severity": "warning",
       "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-23 13:33:48.800",
+      "timestamp": "2026-12-24 05:27:44.590",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -112,6 +74,82 @@
       "verification_confidence": 100,
       "verified_sources": [
         "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK06\r",
+      "text": "Space Weather Message Code: WARK06\r\nSerial Number: 674\r\nIssue Time: 2026 Dec 24 0518 UTC\r\n\r\nWARNING: Geomagnetic K-index of 6 expected \nValid From: 2026 Dec 24 0517 UTC\nValid To: 2026 Dec 24 0900 UTC\nWarning Conditions: Onset\nNoaa Scale: G2 - Moderate\nComment: \r\n\r\nNOAA Scale: G2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\r\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\r\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\r\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\r\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-24 05:18:00.527",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTTP2\r",
+      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1537\r\nIssue Time: 2026 Dec 24 0459 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 24 0458 UTC\nEstimate Velocity: 1377 km/s\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-24 04:59:11.697",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTK05\r",
+      "text": "Space Weather Message Code: ALTK05\r\nSerial Number: 2066\r\nIssue Time: 2026 Dec 24 0447 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 24 0436 UTC\nSynoptic Period: 0300-0600\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-24 04:47:20.630",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use\nIn a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-23T23:54:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "BBC World News"
       ],
       "verified_source_count": 1
     },
@@ -127,51 +165,32 @@
       "location": "Global",
       "lat": null,
       "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "BBC World News"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf7/\ud83c\uddf8\ud83c\udde6/\ud83c\udde7\ud83c\udded BREAKING: Alerts were issued in Bahrain and eastern Saudi Arabia a few moments ago due to Iranian missiles and drones; the alerts have now been lifted",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T00:49:34+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "BBC World News",
-        "CASELS"
+        "Alsaa Plus EN",
+        "Middle East Spectator"
       ],
       "verified_source_count": 2
-    },
-    {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "text": "SpaceX makes historic double catch of Starship rocket\nThe catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-22T20:13:34+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "text": "Somalia's national airline is back, but for how long can it stay airborne?\nMany obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-23T00:23:56+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -246,6 +265,44 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[Zelensky warned Trump that the Russian Federation was preparing a massive missile attack on Ukraine and called on him to intervene,](https://t.me/astrapress/134809)\nZelensky warned Trump that the Russian Federation was preparing a massive\nmissile attack on Ukraine and called on him to intervene - Axios\nUkrainian President Vladimir Zelensky in an interview with Axios told\n[https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire],\nthat he spoke with the US President by phone and asked Donald Trump, through his\nteam or American intelligence, to convey a signal of restraint to the Russian\nside, but within a few hours Russia launched one of the most massive attacks\nduring the war.\nThe Ukrainian president feared that new damage to energy infrastructure would\nlead to interruptions in electricity and water supplies during the holidays.\n> \u201cTrump said: \u2018Yes, I will try to convey this message,\u2019\u201d Zelensky said.\n> According to him, the US Pr...\n | t\u200b.me \u2022 Dec 24, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T01:49:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[SpaceX says drone warfare use behind restrictions in Ukraine](https://apnews.com/article/spacex-musk-ukraine-drones-speed-restrictions-starlink-starshield-5a5add1d3a101667fc9902d5eb0c78d6)\nElon Musk\u2019s SpaceX company has offered an explanation for why its satellite systems restricted the speeds of Ukrainian drones fighting against Russia. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://apnews.com/article/spacex-musk-ukraine-drones-speed-restrictions-starlink-starshield-5a5add1d3a101667fc9902d5eb0c78d6)\nBen Finley,Konstantin Toropin | apnews\u200b.com \u2022 Dec 23, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T01:48:17+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
       ],
       "verified_source_count": 1
     },
@@ -327,51 +384,33 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[Satellite images: Ukrainian strikes destroyed tanks at the Ilya Refinery](https://www.pravda.com.ua/news/2026/12/21/8068758/)\nUkrainian drones hit the Ily oil refinery in the Krasnodar Territory - the ninth attack by the Armed Forces of Ukraine in 2026. At least two tanks were destroyed. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pravda.com.ua/news/2026/12/21/8068758/)\n\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0428\u0443\u043c\u0456\u043b\u0456\u043d | pravda\u200b.com\u200b.ua \u2022 Dec 21, 2026",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\uddf8\ud83c\udde6\u26a1Saudi Arabia acknowledges that the Eastern Province was subjected to a Yemeni missile attack.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-21T16:23:52+00:00",
+      "timestamp": "2026-12-24T01:56:12+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Our Wars Today"
+        "Alsaa Plus EN",
+        "Middle East Spectator"
       ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says](https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says)\nRail traffic on a landmark bridge linking Russia to the illegally annexed Crimean Peninsula resumed Monday after Ukrainian drone and rocket strikes damaged the structure a day earlier, Russian authorities said. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pbs.org/newshour/world/rail-traffic-resumes-on-crimeas-kerch-bridge-a-day-after-ukrainian-attack-russian-official-says)\npbs\u200b.org \u2022 Dec 21, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-21T16:23:40+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddfe\ud83c\uddea\ud83c\uddf8\ud83c\udde6\ud83c\udde8\ud83c\uddf3 In the Ibb Governorate in central Yemen, about 350 km from the border with Saudi Arabia, the remains of a solid-fuel rocket engine were found, presumably belonging to a Chinese DF-15A medium-range ballistic missile.\nThis incident occurred after similar debris was found in Marib on September 14, and then in the Al-Jawf Governorate in late November.\nAnalysts suggest that these missiles were launched by Saudi Arabia, but Riyadh has not declared either the possession of missiles of this type or their use.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\udde7\ud83c\udded\ud83c\uddfa\ud83c\uddf8 Reports of a drone and ballistic missile attack targeting US military sites in Bahrain.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T14:47:42+00:00",
+      "timestamp": "2026-12-24T00:40:36+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -384,13 +423,51 @@
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The Israeli Air Force bombed facilities at a Hezbollah missile production base in eastern Lebanon a short while ago, the military says.\nThe subterranean missile manufacturing site near Janta in the Beqaa Valley has been struck by the IDF at least eight times before, most recently on December 15.\nThe IDF says it conducted the latest strike against \"components\" at the site, after identifying activities by Hezbollah operatives in the area.\nThe strike was \"intended to prevent the restoration of the organization's weapons production capabilities,\" the military says.",
+      "publisher": "Alsaa Plus EN",
+      "text": "\ud83d\udea8\ud83c\udde7\ud83c\udded\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7 \u2014 Reports of a drone and ballistic missile attack targeting US military sites in Bahrain, with further reports of ongoing explosions at US bases in the country.\n\u2b50 Follow",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T23:45:27+00:00",
+      "timestamp": "2026-12-24T00:37:25+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf1\ud83c\uddee\ud83c\uddf7 Israeli Defense Minister Avigdor Liberman has called for criminal proceedings against former Prime Minister Benjamin Netanyahu over his order to launch another strike on Iran.\n\u201cHe was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\u201d Liberman told The Jerusalem Post. The minister added that he intended to approach the state comptroller and the attorney general to demand \u201cthat he be investigated and prosecuted.\u201d",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T00:24:38+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf7\ud83c\uddfaMinutes before the holiday ceasefire began Ukraine launched several drones at the Russian regional capital city of Rostov, causing a massive fire to break out. \n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T04:45:41+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -404,12 +481,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Still image taken from a car dashcam video captured the moment a Russian ballistic missile, appearing to likely be a Iskander-M (SS-26), struck the busy Podilsky Bridge this morning in the Ukrainian capital of Kyiv. Five civilians were killed in the attack and at least a dozen others injured, only hours before the start of the Christmas Truce.",
+      "text": "\u26a1\ufe0f\ud83c\uddf1\ud83c\udde7\ud83c\uddee\ud83c\uddf1 Three airstrikes targeted the area around Arnoun-Kfar Tebnit.\nAdditionally an Israeli drone reportedly exploded in the town of Mayfadoun.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T23:44:15+00:00",
+      "timestamp": "2026-12-24T04:32:39+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -423,12 +500,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "The International Committee of the Red Cross (ICRC) has confirmed as well as condemned a Russian drone strike this morning against the committee\u2019s main offices in the Ukrainian capital of Kyiv, which resulted in injuries to one staff member, with at least six others killed across the city in the major drone and missile attack only two days from Christmas.\nThe President of the ICRC said in a statement following the attack: \u201cToday's incident reflects the dangerous reality that people in Ukraine, including our colleagues, have been living through for years. This cannot continue. International humanitarian law is clear: civilians and civilian objects, including humanitarian facilities, must be spared at all times.\u201d",
+      "text": "The Marine Corps\u2019 push to field autonomous \u201cnarco-subs\u201d extends beyond the recent DIU prototyping contracts.\nThe Pentagon has announced $62.07M in accelerated procurement funding across two named ALPV projects, WhaleShark and Liberty. Moreover, senior leaders have been waxing poetic about this capability at every industry convention they\u2019ve attended for the last few years (sarcasm, a little bit).\nThe point? Saronic\u2019s contributions here are one piece of a considerably broader cross -service acquisition effort that could result in a capability for Navy and Marine Corps that never fully existed before: the ability to sustain men on far flung islands without risking countless civilian mariners and sailors to keep severely contested maritime logistics flowing.\nTWZ (\nMarines Getting Autonomous \u2018Narco-Sub\u2019 Capable Of Hauling Nine-Tons\nSaronic is best known for its Corsair drone boats, but it is now building a supersized semi-submersible designed for stealthy logistics deep in contested waters.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T23:43:43+00:00",
+      "timestamp": "2026-12-24T04:06:46+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -442,12 +519,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "#Myanmar \ud83c\uddf2\ud83c\uddf2: Burmese Forces (Tatmadaw) carried out a drone strike allegedly targeting People's Defense Forces (#PDF) Drone unit.\nSeemingly Tatmadaw used a Drone armed with a modified Air-dropped 60mm HE MK II / 60ER mortar bomb.\nhttps://x.com/war_noir/status/2135652748326543572",
+      "text": "The UK is establishing drone exclusion zones over 155 additional defense sites, including permanent restrictions at RAF Lakenheath, Mildenhall and Fairford, which host U.S. forces. Military personnel at those facilities will have expanded authority to neutralize threats. - MOD",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T20:49:49+00:00",
+      "timestamp": "2026-12-24T04:06:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -461,12 +538,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Only hours before the \u201cChristmas Truce\u201d between Russia and Ukraine negotiated by U.S. President Donald J. Trump was set to begin, Russia launched a major drone and missile attack against the Ukrainian capital of Kyiv, killing an unknown number of civilians and injuring dozens more, with one missile striking the Podilsky Bridge while it was filled with midday traffic killing at least 5.",
+      "text": "Ukrainian Foreign Minister Andrii Sybiha says some Russian missiles crossed Belarusian airspace during Wednesday's massive attack on Ukraine, calling Belarus \"an accomplice to Russian aggression\" and urging stronger pressure on Minsk.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T20:49:39+00:00",
+      "timestamp": "2026-12-24T04:05:15+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -479,78 +556,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The Finnish Border Guard announces that it has launched an investigation into today\u2019s suspected territorial violation by a drone or missile from the territory of Russia, with the next update on the investigation to be released on December 24, 2026. The Finnish Border Guard is in contact with the Russian Border Guard Service.",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\udde8\ud83c\uddf3\ud83c\uddfa\ud83c\uddf8US and allies prepare for potential Chinese missile strikes on airbases\n\u00a0\nAmerican, Japanese, and Canadian troops practiced restoring damaged military airfields during October\u2019s Keen Sword exercises across Japan, Defense News reported.\n\u00a0\nThe drills underscore growing concerns over China\u2019s expanding missile arsenal and the US military\u2019s ability to sustain air operations in a potential Pacific conflict.\n\u00a0\nExperts warn that repeated strikes on multiple airfields could overwhelm available repair crews and logistical resources, highlighting the need for aircraft capable of operating without conventional runways. \n \ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T20:49:36+00:00",
+      "timestamp": "2026-12-24T04:54:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Image from the crash site of the drone or missile that was shot down by the Finnish Air Force this morning over Central Finland, after entering the country via its border with Russia.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T20:49:34+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The Finnish Defence Forces have stated that they can not yet confirm if the object tracked and shot down this morning over Central Finland was a drone or a missile, but that the object was believed to have been carrying explosives and entered Finland\u2019s Airspace via its eastern border with Russia. Officials add that the object was downed by a AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM) fired by one of the two F/A-18 Hornets that tracked the object from the moment it crossed into Finland from Russia.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T20:49:30+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "BBC World News",
-        "CASELS"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Earlier this morning, at around 11:55 a.m. local time, the Finnish Air Force tracked and shot down a suspected drone near the town of Pyh\u00e4j\u00e4rvi in Central Finland, located roughly a hundred miles from both the Gulf of Bothnia to the west and to the east Russia. F/A-18 Hornets intercepted the drone prior to the shoot down, with the wreckage said to have landed somewhere near Havukkam\u00e4ki. Several no-fly zones and security areas have been established near the site of the crash by the Finnish Ministry of Defense.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T20:49:26+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -601,25 +620,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-23T15:21:02+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\u2708\ufe0f US disabled Iraq\u2019s air defenses ahead of deadly drone strike \u2013 report\nAll five of Iraq\u2019s main air surveillance radars had been out of service for a considerable period, with no urgent repairs or effective replacements in place, Press TV reports.\nThe revelation follows a December 21 [drone strike](https://t.me/geopolitics_prime/79536) in southern Iraq that killed three Iranian nationals and a commander of the Iraqi Shia armed group Kata\u2019ib Hezbollah. Iran blamed the US for the attack.\nAccording to the report, the US exploited its technical control over sensitive military equipment to disable Iraq\u2019s air defense systems.\nThe failure of the surveillance systems reportedly left Iraqi authorities unable to determine the attacking drone\u2019s flight path, origin, or launch location.\nIraqi authorities condemned[ the strike ](https://t.me/geopolitics_prime/79516)as a violation of the country\u2019s sovereignty and ordered an investigation.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T12:37:27+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
