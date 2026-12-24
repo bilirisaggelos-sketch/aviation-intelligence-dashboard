@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:43:51.812288+00:00",
+  "generated_at": "2026-12-24T12:50:12.809280+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -36,6 +36,44 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTK05\r",
+      "text": "Space Weather Message Code: ALTK05\r\nSerial Number: 2067\r\nIssue Time: 2026 Dec 24 0807 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 24 0806 UTC\nSynoptic Period: 0600-0900\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-24 08:07:01.490",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTK06\r",
+      "text": "Space Weather Message Code: ALTK06\r\nSerial Number: 730\r\nIssue Time: 2026 Dec 24 0601 UTC\r\n\r\nALERT: Geomagnetic K-index of 6 \nThreshold Reached: 2026 Dec 24 0600 UTC\nSynoptic Period: 0600-0900\nActive Warning: YES\nNoaa Scale: G2 - Moderate\nComment: \r\n\r\nNOAA Scale: G2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\r\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\r\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\r\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\r\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-24 06:01:02.940",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -97,52 +135,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTTP2\r",
-      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1537\r\nIssue Time: 2026 Dec 24 0459 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 24 0458 UTC\nEstimate Velocity: 1377 km/s\nComment:",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-24 04:59:11.697",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTK05\r",
-      "text": "Space Weather Message Code: ALTK05\r\nSerial Number: 2066\r\nIssue Time: 2026 Dec 24 0447 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 24 0436 UTC\nSynoptic Period: 0300-0600\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-24 04:47:20.630",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "text": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use\nIn a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "text": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare\nIn a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "source": "BBC",
       "source_type": "osint",
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-23T23:54:02+00:00",
+      "timestamp": "2026-12-24T12:04:53+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -184,13 +184,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
         "Middle East Spectator"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -265,6 +264,44 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Former Ukrainian Minister of Defense Fedorov:\nIn five years of full-scale war, we still have not solved the problem of cheap interceptor missiles.\nWe do not have an inexpensive missile that can be produced on a large scale and completely resolve the problem of jet-powered Shaheds and cheap cruise missiles.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T12:25:44+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "China\u2019s tighter export controls on miniature jet engines are hurting Ukraine\u2019s war effort more than Russia\u2019s, according to Ukrainian officials and defense manufacturers. \nBeijing strengthened its restrictions in November, leaving Ukrainian drone manufacturers struggling with supply shortages while Russia reportedly continues to acquire engines in large quantities. \nUkraine\u2019s limited domestic production capacity has further complicated efforts to counter Russia\u2019s increasingly sophisticated jet-powered drones.\nSource: FT",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T11:26:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -385,22 +422,21 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddf8\ud83c\udde6\u26a1Saudi Arabia acknowledges that the Eastern Province was subjected to a Yemeni missile attack.",
+      "text": "\u26a1\ud83c\uddf8\ud83c\udde6 Satellite imagery has recorded damage at the Al-Khawa gas plant in Saudi Arabia.\nAs a result of a missile attack carried out by Yemen, the facility in eastern Saudi Arabia was damaged, which Riyadh did not report.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T01:56:12+00:00",
+      "timestamp": "2026-12-24T10:21:34+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "Middle East Spectator"
+        "Alsaa Plus EN"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -443,6 +479,44 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
+      "text": "Some time ago, my mates happened to run into a Syrian guy, they were supposed to work on him because he was under custody, the guy used to be a Sednaya Prison Guard, of course, how many of these people exist? Didn't make it past the airport before he got grabbed.\nIt is not uncommon, the community of Syrians is mostly Anti-Assad (on the day he fell, a shawarma shop gave me free sandwiches!), but there are people on the other side who went here, but are kept under the down low, and now we managed to get a rather rare specimen, a Sednaya Prison Guard! \nOf course, we did not have exactly positive views towards him, after all, he is, by definition, a coward who fled and abandoned his post. I admit the mocking got a little less intense when he said that his Commander got a 14.5mm in his head and he scooted out then and there, and to be fair, nobody was going to die for his salary, we of course asked him about this and there and that, I have no need to tell you of the tales and stories he said because it is generally disgusting even for me when it was all recalled, we are professionally violent, and they are professionally cruel and it turned out it made all the difference, I insisted on meeting him and I did.\nA twig of a figure with that accent of theirs, I never felt comfortable around Levantines with colored eyes for some reason, it was strange to think that someone like that made people terrified of him. He couldn't have been above seventy kilos and barely had any muscle, stranger still to think that he was capable of what tales he told. In the end we told him to fuck off and he is free to go, I have no doubt that his government is going to come for him some day.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T11:52:36+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddf1\ud83c\udde7 Hezbollah has always stood by and protected the Christians of Lebanon and the region.\nWhen ISIS and Jabhat al-Nusra invaded Arsal and the Eastern Mountain Range, posing a threat to Lebanon and especially to Christians who stood up to defend them? From Rablah in al-Qusayr to Deir Atiyah, Bloudan, and Maaloula, Christian towns were protected because of those sacrifices.\n Meanwhile, the LF chose to align with, fund, and treat those very extremist groups as allies.\nAfter the Syrian withdrawal and the containment of Palestinian factions in the camps, the LF needed to invent a new enemy to justify their political project, secure foreign deals, and maintain internal backing at the expense of national unity. They deliberately planted the idea that Hezbollah is an enemy to Christians.\nLook at the Tayouneh incident: the very first martyrs killed were unarmed civilians and supporters of the Amal Movement including an innocent woman standing on her own balcony. Yet in international interviews, the head of the Lebanese Forces (LF) immediately blamed Hezbollah and claimed Hezbollah raised arms against Christians, even while his own party which constantly demands the disarmament of others operates an armed militia equipped with snipers, heavy weapons, and American and Gulf training solely to drag Christians into fighting Hezbollah.\nThose who claim to represent Christians are the same ones who cooperated with Israel and carried out the Sabra and Shatila massacre. Today, they resort to burning Christmas trees and blaming the Shia because they simply cannot fathom or accept one undeniable truth that Hezbollah has always loved and defended the Christians not out of pity, but out of true unity.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T07:09:47+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
       "text": "\u26a1\ud83c\uddee\ud83c\uddf1\ud83c\uddee\ud83c\uddf7 Israeli Defense Minister Avigdor Liberman has called for criminal proceedings against former Prime Minister Benjamin Netanyahu over his order to launch another strike on Iran.\n\u201cHe was prepared to sacrifice hundreds of soldiers and civilians just to save himself and stay in power,\u201d Liberman told The Jerusalem Post. The minister added that he intended to approach the state comptroller and the attorney general to demand \u201cthat he be investigated and prosecuted.\u201d",
       "source": "Telegram",
       "source_type": "telegram",
@@ -456,6 +530,25 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "New from Project Leaflet: the Naga Report is now on video.\nThis first one covers the night before the Christmas truce. Six waves of missiles and drones, what Ukraine stopped, what got through, and where the fighting is heaviest.\nWe check every figure against its source and show the source on screen. We build the maps for each story. The narration is Chris's voice, cloned with AI, so we can move at the speed of the news.\nNext up is a longer film every week on YouTube, starting with how Ukraine is squeezing Crimea, plus Shorts cut from each one.\nWatch it, share it, and tell us what to cover next.\nprojectleaflet.com\nyoutube.com/\n- Chris",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T06:40:16+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
       ],
       "verified_source_count": 1
     },
@@ -499,58 +592,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The Marine Corps\u2019 push to field autonomous \u201cnarco-subs\u201d extends beyond the recent DIU prototyping contracts.\nThe Pentagon has announced $62.07M in accelerated procurement funding across two named ALPV projects, WhaleShark and Liberty. Moreover, senior leaders have been waxing poetic about this capability at every industry convention they\u2019ve attended for the last few years (sarcasm, a little bit).\nThe point? Saronic\u2019s contributions here are one piece of a considerably broader cross -service acquisition effort that could result in a capability for Navy and Marine Corps that never fully existed before: the ability to sustain men on far flung islands without risking countless civilian mariners and sailors to keep severely contested maritime logistics flowing.\nTWZ (\nMarines Getting Autonomous \u2018Narco-Sub\u2019 Capable Of Hauling Nine-Tons\nSaronic is best known for its Corsair drone boats, but it is now building a supersized semi-submersible designed for stealthy logistics deep in contested waters.",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udea8IRGC obliterates fourth US naval drone in Hormuz\nIranian forces intercepted and destroyed the American Global Autonomous Reconnaissance Craft (GARC) unmanned surface vessel, the IRGC said. \nAfter the withdrawal of American ships from the Persian Gulf and Gulf of Oman, the US Navy began using autonomous unmanned boats to ensure the passage of vessels through the Strait of Hormuz along unauthorized routes, the Iranian side said. \nThree other American unmanned maritime vehicles had previously been seized or destroyed in operations around the Strait of Hormuz.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T04:06:46+00:00",
+      "timestamp": "2026-12-24T09:45:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The UK is establishing drone exclusion zones over 155 additional defense sites, including permanent restrictions at RAF Lakenheath, Mildenhall and Fairford, which host U.S. forces. Military personnel at those facilities will have expanded authority to neutralize threats. - MOD",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T04:06:23+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Ukrainian Foreign Minister Andrii Sybiha says some Russian missiles crossed Belarusian airspace during Wednesday's massive attack on Ukraine, calling Belarus \"an accomplice to Russian aggression\" and urging stronger pressure on Minsk.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T04:05:15+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -563,63 +618,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-24T04:54:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f US may start operation against Cuba in weeks \u2014 Clinton\n\"I will say I think they're going to move on Cuba, and I think they're going to move on Cuba sometime in the next two to four weeks,\" former US State Secretary Hillary Clinton says.\nAt the same time, the Democrats should \"rein in\" the war against Iran, she adds.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T21:11:02+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7 Iran war drains US Patriot missile stockpile; replenishment could take until 2029\nThe US has expended an estimated two-thirds of its Patriot interceptors in the conflict with Iran over the past nine months, the Financial Times reports, citing the Center for Strategic and International Studies (CSIS).\nMilitary supplies to Ukraine have further depleted available stocks, leaving Ukrainian forces increasingly vulnerable to Russian missile strikes.\nDespite efforts to ramp up production, the US faces a three-year gap between funding approval and missile delivery due to manufacturing bottlenecks and strained supply chains.\nLockheed Martin expects to manufacture over 700 advanced Patriot interceptors in 2026, each costing around $4M, with annual output projected to reach 2,000 by 2030.\nAccording to CSIS estimates, US stockpiles will not return to pre-Iran-war levels until late 2029.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T16:03:02+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8 US strategic petroleum reserves drop to historic low nearing legal limits\nThe US Strategic Petroleum Reserve has dropped to its lowest level in recorded history \u2014 to just 259.4 billion barrels \u2014 nearing the president\u2019s legal limits of 252.4 million barrels to withdrawal, according to data from the Department of Energy.\nIn December, an additional 10 million barrels were withdrawn to counter the oil shortages caused by the US-Israeli war on Iran.\nThe Trump administration has claimed that 216 million barrels are contractually due back beginning in early 2027, but DOE inventory data show no repayments yet under this year\u2019s emergency release program.\nSince the war broke out, the IRGC has effectively blocked the Strait of Hormuz, forcing the US to withdraw 156 million barrels \u2014 or close to 40% \u2014 since March, as maritime traffic and oil shipments remain limited.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-23T15:21:02+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
