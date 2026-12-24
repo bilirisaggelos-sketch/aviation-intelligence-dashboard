@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:28:11.317800+00:00",
+  "generated_at": "2026-12-24T23:44:13.363047+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -17,6 +17,25 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTK06\r",
+      "text": "Space Weather Message Code: ALTK06\r\nSerial Number: 731\r\nIssue Time: 2026 Dec 24 2046 UTC\r\n\r\nALERT: Geomagnetic K-index of 6 \nThreshold Reached: 2026 Dec 24 2040 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G2 - Moderate\nComment: \r\n\r\nNOAA Scale: G2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\r\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\r\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\r\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\r\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-24 20:46:40.557",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -93,63 +112,6 @@
       "verification_confidence": 100,
       "verified_sources": [
         "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5473\r\nIssue Time: 2026 Dec 24 1744 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5472\nValid From: 2026 Dec 23 1332 UTC\nNow Valid Until: 2026 Dec 25 0859 UTC\nWarning Condition: Persistence\nExtended.\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-24 17:44:54.803",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "text": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare\nIn a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-24T12:52:12+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "text": "Finland says unmanned object shot down after crossing eastern border with Russia\nOfficials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-23T16:54:36+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
       ],
       "verified_source_count": 1
     },
@@ -272,164 +234,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nI think we know something about how to run economies. We really do. \nWe can do this. I think I know something about running economies.",
+      "text": "Q: The New York Times found that some Iranian drones had NVIDIA chips in them.\nTrump: Well, then the chips aren't very good because they're not doing much damage.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T19:09:54+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nWe're ahead of Germany. We're ahead of France. We're ahead of Britain. We're ahead of Italy. We're ahead of just about all the nations of Western Europe.\nAnd we're number 13 in the world in GDP per capita. I predicted that, given my reforms, we would be in the top 10 around this time. \nWe are in the top 10 if you eliminate small countries that are like banks.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T19:08:55+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nI think that if my statements lead to an attack on Iran soon, you too will be grateful for it. Every citizen here will be grateful for it. \nAnd if there is no attack, that will be very bad. Very bad.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T18:11:42+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nYes, I would have acted alone against Iran.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T18:10:04+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nEven when dealing with our best friends \u2014 and we have no greater friend than the United States \u2014 an Israeli prime minister must say yes when possible and no when necessary.\nBy the way, it doesn't matter which language you use. \nIn both Hebrew and English, it is only two letters.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T18:09:04+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nNow we have seen that the current Iranian regime is trying not only to restore its nuclear capabilities but also to develop other capabilities that are very, very dangerous to the State of Israel.\nWe decided to launch another joint operation, but it was postponed time and time again. \nMeanwhile, these special capabilities continue to be developed.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T18:07:40+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "BIG: T\u00fcrkiye's homegrown KAAN fighter jet takes to the skies again as the new P1 prototype makes its first flight.\nThe KAAN is a fifth-generation fighter developed by Turkish Aerospace (TUSA\u015e) to eventually replace the Turkish Air Force's F-16s.\nThe first KAAN prototype made its maiden flight in February 2024.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T17:18:00+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nGadi Eisenkot could have chosen a different path, the path I proposed, the path of unity. Instead, he chose to tear the nation apart.\nInstead of uniting the public at a time when Israel faces enormous threats, he chose to establish a dangerous government that is entirely dependent on supporters of terrorism and enemies of Israel.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T17:09:56+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nGolan wants to trample on the most fundamental rights in a democracy.\nThis is something we did not do, did not consider doing, and never even crossed our minds.\nDo you know where they do this? In Iran, in North Korea, in totalitarian regimes.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T17:07:41+00:00",
+      "timestamp": "2026-12-24T22:24:08+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -613,25 +423,6 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\ud83c\uddee\ud83c\uddf1\ud83c\uddf5\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\u26a1 Israel\u2019s new leadership has pledged to the United States that it will step up the implementation of Washington\u2019s plan to resolve the conflict in the Gaza Strip in the coming days, the Al-Monitor news website reported, citing sources. \nThe agreements were reached during recent talks between Israeli Prime Minister Gadi Eisenkot and US President Donald Trump. \nAxios reported earlier that Eisenkot believed his predecessor Benjamin Netanyahu had made a mistake by delaying the implementation of the peace plan, arguing that it had allowed the radical Palestinian movement Hamas to strengthen its military capabilities.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T14:04:21+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "CASELS",
       "text": "Zaporizhzhia has lit its main Christmas tree for the first time in 4 years of full-scale war. To ensure safety, the tree is covered with anti-drone netting.",
       "source": "Telegram",
@@ -672,6 +463,63 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcb2 \u2018I know how to run economy\u2019 \u2014 Netanyahu\n\"I think we know something about how to run economies. We really do. We can do this. I think I know something about running economies,\" former Israeli PM Benjamin Netanyahu says.\nIsrael is economically \"in the top 10 if you eliminate small countries that are like banks,\" he adds, going full Trump mode.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T22:21:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2694\ufe0f Every Israeli citizen would be grateful for attack on Iran \u2014 Netanyahu\n\"I think that if my statements lead to an attack on Iran soon, you too will be grateful for it. Every citizen here will be grateful for it. And if there is no attack, that will be very bad. Very bad,\" former Israeli PM Benjamin Netanyahu says.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T21:20:14+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udea8 Kiev plunged into blackout as traffic chaos paralyzes the city\nKiev has been experiencing widespread power outages since yesterday, December 23, amid emergency restrictions on electricity supplies.\nThe Ukrainian capital is also facing massive traffic jams and transport disruption. The blackout regime remains in effect, as the city has so far been unable to switch to scheduled power cuts.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-24T20:19:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
       "text": "\ud83c\uddee\ud83c\uddf7 Iran\u2019s tally of downed US MQ-9 drones reaches 60\nAnother US MQ-9 reconnaissance and combat drone was shot down south of Jask, bringing the total to 60, IRGC announced.\nAccording to the IRGC, the drone was detected, tracked and destroyed using a new air defense system operated by its Aerospace Force.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
@@ -688,25 +536,6 @@
         "Middle East Spectator"
       ],
       "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8IRGC obliterates fourth US naval drone in Hormuz\nIranian forces intercepted and destroyed the American Global Autonomous Reconnaissance Craft (GARC) unmanned surface vessel, the IRGC said. \nAfter the withdrawal of American ships from the Persian Gulf and Gulf of Oman, the US Navy began using autonomous unmanned boats to ensure the passage of vessels through the Strait of Hormuz along unauthorized routes, the Iranian side said. \nThree other American unmanned maritime vehicles had previously been seized or destroyed in operations around the Strait of Hormuz.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T09:45:23+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
     },
     {
       "title": "Telegram",
