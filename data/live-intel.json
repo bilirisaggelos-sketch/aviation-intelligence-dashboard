@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:27:20.073028+00:00",
+  "generated_at": "2026-12-25T10:59:51.167794+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -17,6 +17,25 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3792\r\nIssue Time: 2026 Dec 25 0927 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3791\nBegin Time: 2026 Dec 24 1830 UTC\nYesterday Maximum 2MeV Flux: 2560 pfu\nMax time: 2026 Dec 24 1900 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-25 09:27:22.663",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -86,25 +105,6 @@
       "severity": "warning",
       "icon": "\ud83d\udef0\ufe0f",
       "timestamp": "2026-12-24 17:47:41.247",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK05\r",
-      "text": "Space Weather Message Code: WARK05\r\nSerial Number: 2281\r\nIssue Time: 2026 Dec 24 1746 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 5 expected\nExtension to Serial Number: 2280\nValid From: 2026 Dec 23 1713 UTC\nNow Valid Until: 2026 Dec 24 2359 UTC\nWarning Condition: Persistence\nExtended\r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-24 17:46:12.210",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -232,12 +232,31 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Trump on Ukraine:\nWe're going to help get them some Patriot missiles. They were asking if they could do that. \nWe're going to provide them with some. We're sending them to Europe. We're sending them to NATO. \nNATO pays for them. But we're going to get them some Patriots. Yes, they need them desperately.",
+      "text": "WATCH: India's AMCA stealth fighter was supposed to fly in 2017.\nThe date kept slipping.\nThe first flight is now targeted around 2029.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-25T00:04:28+00:00",
+      "timestamp": "2026-12-25T10:03:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Cuba\u2019s Ambassador to the UN, Ernesto Sober\u00f3n Guzm\u00e1n:\nI suppose the American people remember what happened in Cuba in 1961 with the Bay of Pigs. \nI assume also that the American people remember what happened in Cuba in 1962 with the missile crisis.\nWhat I can tell you is that the Cuban people, from the oldest to the youngest, are all ready to defend our sovereignty.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T09:40:14+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -326,25 +345,6 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\udde7\ud83c\udded\ud83c\uddfa\ud83c\uddf8 Reports of a drone and ballistic missile attack targeting US military sites in Bahrain.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-24T00:40:36+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Mediterranean Man",
       "text": "\u271d\ufe0f\ud83d\ude4f And it came to pass in those days, that there went out a decree from Caesar Augustus, that all the world should be taxed.\n(And this taxing was first made when Cyrenius was governor of Syria.)\nAnd all went to be taxed, every one into his own city.\nAnd Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem; (because he was of the house and lineage of David:)\nTo be taxed with Mary his espoused wife, being great with child.\nAnd so it was, that, while they were there, the days were accomplished that she should be delivered.\nAnd she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.\nAnd there were in the same country shepherds abiding in the field, keeping watch over their flock by night.\nAnd, lo, the angel of the Lord came upon them, and the glory of the Lord shone round about them: and they were sore afraid.\nAnd the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.\nFor unto you is born this day in the city of David a Saviour, which is Christ the Lord.\nAnd this shall be a sign unto you; Ye shall find the babe wrapped in swaddling clothes, lying in a manger.\nAnd suddenly there was with the angel a multitude of the heavenly host praising God, and saying,\nGlory to God in the highest, and on earth peace, good will toward men.",
       "source": "Telegram",
@@ -359,6 +359,120 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "#Pakistan \ud83c\uddf5\ud83c\uddf0: Tehrik-e #Taliban Pakistan (#TTP) carried out a drone strike targeting Pakistani Army post in Dera Ismail Khan.\nTTP militants used a Quadcopter Drone which was armed with multiple (at least 4x) 30mm VOG-17 pattern grenades / Improvised HE-Frag bombs.\nhttps://x.com/war_noir/status/2136386962730758606",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T09:03:49+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Russian occupiers used 4,033 kamikaze drones and shelled 665 times on the first day of the Christmas ceasefire, Ukraine's General Staff says. There were 101 combat clashes, and occupiers kept assaulting and shelling settlements despite the declared ceasefire. Their losses over the day were 1,167 people.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T09:00:58+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Rescuers freed the woman trapped in a Kherson apartment building after a Russian FPV drone hit her apartment overnight, despite the Christmas ceasefire. She inhaled carbon monoxide and is in hospital.\nShe was reportedly sleeping in a room on the opposite side of the building, which saved her life. The fire spread to a neighboring apartment, leaving at least two badly damaged.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T08:32:04+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Three Hamas terrorists, including two who participated in the October 7 onslaught, were killed in recent Israeli strikes in the central Gaza Strip, the military announces.\nThey are identified by the IDF and Shin Bet as Ziad Issam Naim Salhi, a Hamas cell commander who raided Kibbutz Be'eri on October 7, 2023; Momen Fawaz Odeh Abu Abed, a deputy platoon commander in Hamas's Nukhba Force, who invaded Israel during the onslaught; and Yousef Abd al-Rahman Othman Tayeh, a Hamas platoon commander.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T07:16:48+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Only hours after Turkey\u2019s S-400 Surface-to-Air Missile Systems were spotted packed up and on the tarmac at Murted Air Base in Ankara on Thursday, Reuters is now reporting that the Turkish S-400s - purchased from Russia in 2019 leading Turkey to be removed from the F-35 Program - will be on their way to Indonesia in the coming hours, following an unknown deal between the governments of Turkey and Indonesia. \nDuring last week\u2019s G20 Summit in Miami, President Trump stated that Turkey had made a \u201cdeal\u201d to to \u201cget rid of\u201d of its S-400s, in exchange for being allow to rejoin the F-35 Program and for the possible sale of advanced variant F-16s from the United States. Six completed F-35s intended for Turkey are currently in storage with Lockheed Martin, though pilots and maintainers in the Turkish Air Force will still require training before the aircraft can be handed over to Turkey.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T05:13:57+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddf1\ud83c\udde7\ud83c\uddf8\ud83c\uddfe\ud83c\uddf5\ud83c\uddf8 The Lebanese Army says that on December 24 its units carried out security operations in the Bekaa, the North and the South, including raids and temporary checkpoints, detaining 6 Lebanese citizens, 52 Syrians and 1 Palestinian.\nOne Lebanese citizen was detained in Anjar for transporting rocket shells by motorcycle, four for drug possession and one for carrying an unlicensed pistol and live ammunition. The Palestinian was held on an arrest warrant for firing a gun, and the 52 Syrians for entering Lebanon illegally.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T03:49:18+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
       ],
       "verified_source_count": 1
     },
@@ -397,6 +511,44 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfa\ud83c\uddf8\u2694\ufe0f\ud83c\udde8\ud83c\uddfa Why Invading Cuba Could Cost the US Dearly at Home\nA US invasion of Cuba could draw American troops into a guerrilla war just 90 miles from Florida. On the US side of the strait, the threat of Cuban retaliation alone could shut down ports and interrupt offshore oil production even if every drone sent toward the coast was intercepted.\nUS Southern Command confirmed on December 22 that it was holding military exercises near the US naval base at Guant\u00e1namo Bay. US officials told The New York Times that the Trump administration had stepped up planning for possible strikes on Cuba, including attacks on its drone fleet.\nThe CIA put Cuba\u2019s active-duty military at roughly 50,000 personnel in 2025. Much of its equipment dates back to the Soviet era. But anyone trying to occupy the island would have to reckon with a far larger force.\nSome 1 million Cubans belong to militias and paramilitary units, former Pentagon official Frank Mora told Bloomberg. Under Cuba\u2019s \u201cWar of All the People\u201d defense doctrine, those groups would be expected to wage a guerrilla campaign if US forces invaded.\nCubans have been rehearsing that role. In April, territorial militias trained alongside regular troops in the mountains of Villa Clara province. Local defense officials also reviewed how to keep essential services running in mountain communities during a war.\nAcross the Florida Straits, US officials are concerned about whether Cuban drones could reach Florida. Axios reported in May that Cuba had acquired over 300 military drones, including attack drones from Russia and Iran. The report cited classified US intelligence. Their ability to reach Florida remains unverified. Cuba\u2019s embassy accused Washington of using the island\u2019s defensive preparations as a pretext for war.\nEven a failed attack could disrupt travel and shipping, according to Rafael Ch, a senior analyst at Signum Global Advisors. Airlines could cancel flights, cruise lines could divert ships and insurers could raise premiums on vessels sailing through the region.\nThe US learned in Vietnam and Afghanistan how hard it is to hold territory against a determined insurgency. In Cuba, Washington would face an added problem. The longer US troops spent fighting for control of the island, the longer American ports, offshore oil producers and airlines would have to plan around a war on their doorstep.\n us on X](https://x.com/NewRulesGeo?t=6cJ2ZyQr-1f_lBvKPNggKw&s=09)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T09:24:46+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcd1Mossad used marketing campaign to deceive Hezbollah ahead of deadly pager attacks \u2013 report\nConcerns over the commercial appeal of the devices developed for the operation prompted the Israeli intelligence agency to invest in marketing, former Mossad chief David Barnea told Channel 12. \nHis account sheds light on Israel\u2019s preparations:\n\ud83d\udd34 Mossad conducted dozens of experiments before launching its marketing campaign\n\ud83d\udd34 When presented with the pager, then-PM Benjamin Netanyahu questioned who would want to buy such an [ugly device](https://t.me/geopolitics_prime/75082), prompting Barnea to explain the advertising strategy\n\ud83d\udd34 The project was underway months before the October 7, 2023 Hamas attack on Israel, with demand growing significantly after the outbreak of hostilities\n\ud83d\udd34 Suspicions within Hezbollah raised fears among Israeli security officials that the entire operation could be exposed\n\ud83d\udd34 Despite opposition from the Israeli military, Netanyahu supported the operation, with Barnea recalling that the prime minister \u201cwas with me\u201d\n\ud83d\udd34 The former intelligence chief acknowledged that the operation was deliberately designed to maximize injuries\nOn September 17 and 18, 2024, pagers and walkie-talkies exploded across Lebanon, killing at least 32 people and injuring more than 3,000, including civilians. The attacks preceded Israel\u2019s large-scale military offensive against Hezbollah.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-25T06:31:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
