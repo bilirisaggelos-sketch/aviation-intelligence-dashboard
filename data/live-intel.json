@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-27T09:29:45.761874+00:00",
+  "generated_at": "2026-12-27T16:34:37.283423+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nMAYPORT, FL, Monday, December 28, 2026 through Thursday, December 31, 2026 Local\nFacility: ZJX",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/27/2026",
+      "location": "ZJX FL",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nSalt Lake City, UT, Thursday, December 31, 2026 through Thursday, December 31, 2026 Local\nFacility: ZLC",
@@ -211,6 +230,25 @@
       "verified_source_count": 1
     },
     {
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "text": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say\nThe deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-27T12:01:12+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "BBC World News"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "text": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile\nFinland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "source": "BBC",
@@ -250,20 +288,77 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\ud83c\uddf7\ud83c\uddfa\u274c\ud83c\uddf5\ud83c\uddf1 \u2014 A Russian drone violated Polish airspace at 19:24 local time, most likely due to Ukrainian electronic warfare, according to the Polish military.\nSearch teams have been dispatched to the suspected crash site approximately 12 km south of Hrubiesz\u00f3w.",
+      "publisher": "Clash Report",
+      "text": "Zelensky Confirms Sapsan Ballistic Missiles Were Used in Strike on Bryansk Plant\nSapsan\u2019s current range is 280 km, with a planned increase to 480 km.\n[READ MORE](https://clashreport.com/world/articles/zelensky-confirms-sapsan-ballistic-missiles-were-used-in-strike-on-bryansk-plant-jjkkzrowdfa/)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-26T19:20:23+00:00",
+      "timestamp": "2026-12-27T13:07:29+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Middle East Spectator"
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "EXCLUSIVE: Sudan Army\u2019s AKINCI drone destroys UAE-backed RSF terror group's Chinese-made JY-11B mobile air surveillance radar near Kurmuk.\n[READ MORE](https://clashreport.com/defense/articles/sudan-army-akinci-destroys-rsf-s-chinese-jy-11b-radar-near-kurmuk-a7yv0hi9no)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-27T11:27:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Ukraine hit the Elektrodetal plant in Karachev, Russia's Bryansk region with a combined missile attack that included at least two FP-7 ballistic missiles.\nThe factory, part of Rostec's KRET, makes connectors and wiring used in Iskander and Kinzhal missiles, armored vehicles and drones. \nIt lies about 115 km from the Ukrainian border and was previously struck in 2025.\n[READ MORE](https://clashreport.com/world/articles/ukraine-strikes-iskander-and-kinzhal-parts-plant-in-bryansk-with-fp-7-missiles-ukc77o54il)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-27T11:08:14+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Germany wants its next-generation Taurus Neo cruise missiles to fly without U.S. engines. \nAn \u20ac80 million study will examine European alternatives that could free the weapon from Washington\u2019s export controls, though none has been selected.\n[READ MORE](https://clashreport.com/defense/articles/germany-funds-80m-study-to-replace-u-s-engine-in-cruise-missile-j3003iuavhh/)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-27T10:17:48+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -308,12 +403,12 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddf9\ud83c\uddf7\u26a1\ufe0f \u2014 Baykar\u2019s Bayraktar Ak\u0131nc\u0131 UCAV successfully conducted its first live-fire test with the \u015eahin-SOM-B1 cruise missile on 25 December 2026, scoring a direct hit on the designated target.\nThe Ak\u0131nc\u0131 (prototype PT-5) took off from the \u00c7orlu Flight Training and Test Center in Tekirda\u011f, flew to the Karap\u0131nar Firing Test Range in Konya, launched the missile, and safely returned to \u00c7orlu.\nUnlike the SOM-A, the SOM-B1 features an imaging infrared (IIR) seeker and a two-way data link, allowing it to receive in-flight updates and be retargeted after launch.\nThe missile's guidance system combines an inertial navigation system (INS), anti-jamming GPS and terrain-referenced navigation (TRN), with an IIR seeker providing automatic target acquisition and recognition (ATA) during the terminal phase. Its network-enabled data link also allows for in-flight updates and retargeting.\nThe SOM has a range of approximately 250 km and carries a 230 kg warhead. The SOM-B2 variant is equipped with a tandem penetrator warhead designed to engage hardened targets.\nThe missile initially used a French-made Microturbo TRI-40 engine, but newer versions are being equipped with Turkey\u2019s domestically developed KTJ-3200 turbojet engine.",
+      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8 The U.S. Navy destroyer DDG 98 Mustin is currently the only combat ship in the American fleet equipped with the new Mark 38 Mod 4 naval gun system.\nThis system combines a 30 mm cannon and a 12.7 mm machine gun and is designed to counter drones and small surface targets.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T03:07:01+00:00",
+      "timestamp": "2026-12-27T14:28:20+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -326,20 +421,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1\ud83c\uddee\ud83c\uddea\ud83c\udde7\ud83c\uddea\ud83c\uddf3\ud83c\uddf1 The US state of Florida has imposed sanctions on Ireland, Belgium and the Netherlands over their decision to ban imports of products from Israeli settlements.\nUnder the decision adopted on December 15, Florida's pension fund, which manages assets worth $230 billion, will no longer be able to invest in the government bonds of these three countries.\nThey join Spain and the Scottish government, which are already on Florida's sanctions list.\nAt the same time, state authorities are considering imposing sanctions against the governments of the United Kingdom, France, Canada and Norway over their position on Israel.\nFlorida is the only US state that has extended measures against the boycott of Israel to sovereign states as well.",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ufe0f \ud83c\uddfa\ud83c\uddf8 USNS Waters, a technical ship meant as a designated aid during operations to track & guide ballistic missiles, cruise missiles, as well as \u2018strategic support\u2019 of submarines; entered the Caribbean via the Panama Canal sometime in the early afternoon on 26 DEC 2026.\nThis could be a big nothingburger, as this vessel makes regular port at Cape Canaveral in Florida; and this vessel also recently just did operations in the pacific regarding the US\u2019s land-based ICBM, the Minuteman III and the new \u2018Dark Eagle\u2019 prototypes; so this could 100% just be a funny coincidence as it heads back to port.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-26T22:23:26+00:00",
+      "timestamp": "2026-12-27T13:34:19+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
@@ -536,12 +631,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8 US rattles Cuba with military buildup as Trump keeps attack option open\nThe recent major [US military buildup ](https://t.me/geopolitics_prime/79698)in Florida, including the deployment of dozens of [US Air Force aerial refueling tankers](https://t.me/geopolitics_prime/79698), are all part of the Trump administration\u2019s pressure campaign to keep Cuba\u2019s leaders on edge, CNN reported.\nPlanning for possible military action has reportedly intensified, although Trump has not made a final decision on using force.\nThe pressure campaign includes:\n\ud83d\udd34 deploying dozens of US Air Force aerial refueling tankers to Florida\n\ud83d\udd34 holding military exercises near Guantanamo Bay\n\ud83d\udd34 increasing surveillance flights around the island\nOne potential option reportedly under consideration is a strike against Cuba\u2019s drone fleet, seen as a key part of its limited air defenses and a possible threat to US forces at Guantanamo.\nThe US has also held quiet talks with Cuban officials, reportedly pushing some leaders to accept exile in a third country, yet negotiations have so far failed to produce a breakthrough.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddfa\ud83c\uddf8 Trump\u2019s Cuba operation would be no repeat of Venezuela and could turn ugly \u2013 US military expert\nA potential US military clash with Cuba could end badly for Washington: the US naval base at Guantanamo Bay is surrounded by Cuban artillery, while the US appears to have no allies in Havana, says former US Army officer David Pyne.\nAlthough Cuba\u2019s military relies largely on Soviet-era ground weapons, the US base is [poorly defended](https://t.me/geopolitics_prime/79715). \u00abCuban artillery could take out a lot of [US] troops,\u00bb he warns.\nThere is also no politician in the Cuban Communist Party resembling Venezuela\u2019s Delcy Rodriguez with whom Washington could strike a deal.\nPyne expects Washington to resort to an air-assault-type operation, suggesting that the military drones Cuba reportedly possesses could be used in Havana\u2019s retaliatory [operations against Florida.](https://t.me/geopolitics_prime/79788)\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T06:04:02+00:00",
+      "timestamp": "2026-12-27T16:07:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -555,69 +650,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7 Iran flaunts its Shahed-191 stealth drone as 'nightmare for American aggressors\u2019\nA promotional post and video highlighting [Iran's Shahed-191 stealth combat drone ](https://t.me/geopolitics_prime/79491)has been published by the official X account of the Iranian Embassy in Sierra Leone.\nIt details the drone\u2019s capabilities:\n\ud83d\udd36 reusable, tailless flying-wing aircraft used for both reconnaissance and strike missions\n\ud83d\udd36 can stay airborne for up to 4.5 hours\n\ud83d\udd36 carries two guided munitions inside internal bays before returning to base\nThe caption frames the drone as a major threat to adversaries:\n\ud83d\udcac \u201cA ghost in the sky and a nightmare for American aggressors.\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf1 Israel rains more bombs on Lebanon after killing Hezbollah commander\nIsrael launched a new wave of airstrikes across eastern Lebanon on Sunday. \n\ud83d\udd34 Israeli aircraft struck a building in the village of Nabi Chit with two airstrikes, while a separate bombardment targeted the nearby Shaara Heights, per reports and witness accounts\n\ud83d\udd34 before the attack, IDF Arabic-language spokesperson Lt. Col. Ella Waweya issued an evacuation warning - Israel\u2019s first such warning in Lebanon since early September\n\ud83d\udd34 the Shaara Heights bombardment involved eight Israeli fighter jets and more than 17 airstrikes\n\ud83d\udd34 the area near the Syrian border has previously been linked to Hezbollah\u2019s underground missile infrastructure\nThe escalation follows Saturday\u2019s [assassination](https://t.me/geopolitics_prime/79762) of Hezbollah\u2019s Chief of Staff Muhammad Ali Sharaf, known as \u00abHaj Abu Issa,\u00bb near Beirut.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T05:23:02+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcb5 The true cost of the Iran war is already heading past $1T\nThe US war with Iran is burning through $2 billion a day in short-term spending alone, according to Harvard war budgeting expert Linda Bilmes, and she warns the final bill will hit at least $1 trillion.\nThe Pentagon lists older missiles at their original price, not replacement cost. A Tomahawk billed at $2 million now costs $3\u20133.5 million; a Patriot interceptor runs $4\u20135 million \u2014 fired at Iranian Shahed drones that cost $30,000 apiece.\nRepairs, extended operations, and the massive cost of ramping up missile production lines were also left out.\nRoughly 55,000 US troops deployed in the conflict have already been exposed to burning fuel, chemical residues, and toxins known to cause long-term, potentially deadly harm.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T03:59:07+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8 Air traffic suspended at Kuwait International Airport\nFlight-tracking data shows airspace disruptions over Kuwait tonight.\nFootage from social media shows dense fog over the area, suggesting weather conditions are likely the cause of the disruptions.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T03:13:59+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udea8 Israeli helicopters strike Quneitra as artillery pounds Daraa\nIsraeli helicopters are carrying out air raids on sites in the vicinity of Tel al-Ahmar in the Quneitra countryside, as ground and air activity along the Syrian frontier intensifies.\nThe shelling coincided with the movement of heavy machinery inside the border area.\nIllumination flares have been fired over the airspace above Tel Ahmar, west of southern Quneitra countryside.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T02:05:02+00:00",
+      "timestamp": "2026-12-27T11:36:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
