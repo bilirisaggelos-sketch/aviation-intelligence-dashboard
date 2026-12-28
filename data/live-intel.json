@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:05:35.710907+00:00",
+  "generated_at": "2026-12-28T01:13:51.465976+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -79,14 +79,14 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nSanta Fe, NM, Friday, January 1, 2027 through Friday, January 1, 2027 Local\nFacility: ZAB",
+      "text": "FAA SECURITY TFR\nPasadena, CA, Wednesday, December 30, 2026 through Thursday, December 31, 2026 Local\nFacility: ZLA",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
       "severity": "critical",
       "icon": "\ud83d\udea8",
       "timestamp": "12/26/2026",
-      "location": "ZAB NM",
+      "location": "ZLA CA",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -98,14 +98,14 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nPasadena, CA, Wednesday, December 30, 2026 through Thursday, December 31, 2026 Local\nFacility: ZLA",
+      "text": "FAA SECURITY TFR\nSanta Fe, NM, Friday, January 1, 2027 through Friday, January 1, 2027 Local\nFacility: ZAB",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
       "severity": "critical",
       "icon": "\ud83d\udea8",
       "timestamp": "12/26/2026",
-      "location": "ZLA CA",
+      "location": "ZAB NM",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -288,25 +288,6 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2013 \ud83c\uddf8\ud83c\udde6/\ud83c\uddfe\ud83c\uddea NEW: Yemeni ballistic missiles and drones struck a powerplant in Jeddah, Saudi Arabia",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T16:35:34+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Clash Report",
       "text": "Trump on Cuba:\nCuba has drones and missiles, and they are building more drones and missiles. \nI'm not happy about it.\n[READ MORE](https://clashreport.com/world/articles/trump-says-we-have-a-chance-to-free-cuba-decries-alleged-drone-buildup-7pf4h9eqq56)",
       "source": "Telegram",
@@ -317,12 +298,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Clash Report"
+        "Clash Report",
+        "Geopolitics Prime"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -333,25 +315,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-27T20:39:00+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "German politician Sahra Wagenknecht:\nThere are hawks in Russia, too. \nIf someone else were sitting in the Kremlin, missiles would already be hitting us here.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T20:22:54+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -536,12 +499,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Overnight, the IDF said it struck and killed a gunman who opened fire on one of its military posts in southern Syria.\nFollowing sounds of gunfire heard near the army post, an Israeli Air Force drone \"struck and killed the terrorist to remove the threat,\" the military said.\nThe military said it was continuing scans in the area to rule out any additional possible threats, and was remaining in contact with Israeli border communities.",
+      "text": "Preliminary reports say missiles struck the aviation plant in Smolensk, which works for Russia\u2019s defense industry.\nLocals say the plant is burning right now after a missile hit. The fire is large, and ambulances from across the city are heading to the site.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T07:03:41+00:00",
+      "timestamp": "2026-12-28T01:13:45+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -555,12 +518,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\ud83c\uddf2\ud83c\udde9\ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\udde6 Apparently, two Russian Geran-5 jet-powered drones entered Moldovan airspace from Ukraine, possibly due to electronic warfare, before crashing. Nothing has been officially confirmed so far.",
+      "text": "Right now, Russian monitoring channels are reporting missiles, possibly ballistic, heading for Moscow. A missile alert has been declared in Moscow region.\nIf our translations help you stay informed, consider supporting the project.\nIt keeps WarTranslated independent and active every day.\n\ud83e\ude75 Patreon: patreon.com/c/WarTranslated\n\u2615\ufe0f BuyMeACoffee: buymeacoffee.com/wartranslated",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T03:18:45+00:00",
+      "timestamp": "2026-12-28T01:13:40+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -574,12 +537,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddfa\ud83c\uddfa\ud83c\uddf8 The FAA issued new military NOTAM for Naval Air Station Key West keeping the airfield and tower open until further notice.\nThe notices take effect Dec. 27 at 03:30 UTC and remain active through Jan. 4, 2027, at 12:00 UTC.",
+      "text": "The drone that crashed in Poland on December 26 was a Russian Geran-5 carrying a warhead, PAP reports. Three farms were damaged and their windows were blown out.\nIt crossed into Polish airspace at 19:24 and covered about 20 km in roughly 2.5 minutes. Poland\u2019s Defense Ministry says the drone got in because of Ukrainian electronic warfare.\nOn PAP\u2019s [map](https://www.rmf24.pl/regiony/lublin/news-gieran-5-spadl-kolo-hrubieszowa-byl-wyposazony-w-glowice-boj,nIdn,1031853) of airspace violations in Poland since 2022, this incident is marked as number 14.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T02:52:04+00:00",
+      "timestamp": "2026-12-28T01:13:37+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -593,12 +556,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Ukrainian missile capabilities are increasing: three different missiles with different altitude and trajectory bypassed Russian air defenses to hit their target.\nThe Karachev plant of the VPK \"Elektrodetal\" was hit by several missiles this evening; preliminary reports indicate that the targets were successfully struck by a \"Neptune\" cruise missile, an FP-5 \"Flamingo\" missile, and a ballistic missile, FP-7.\nThe plant specializes in the development and production of electrical connectors for defense, aerospace, and industrial electronics.\nMap belongs to Dnipro OSINT",
+      "text": "A massive drone and missile attack is underway right now on Crimea, including the Crimean Bridge, and on southern Russia.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T02:39:22+00:00",
+      "timestamp": "2026-12-28T01:13:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -612,12 +575,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u2757\ufe0fA Russian Geran-5 attack drone reportedly flew over Moldova toward Romania before crashing near the village of Groznita.",
+      "text": "Aftermath of last night's missile attack on the Elektrodetal plant in Karachev, Bryansk Oblast.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T02:38:59+00:00",
+      "timestamp": "2026-12-28T01:13:29+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -631,12 +594,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "NEW: Iraqi Kataaib Hezbollah are calling on their fighters to not take any action until new orders are issued.\nFaytuks Network (\nIraqi Iranian-backed militia Kata'ib Hezbollah has announced new threats at Iraqi Prime Minister Al-Zaidi companies and the US embassy in Baghdad.\nIn a statement, they said residents should be 250m clear of the US embassy in Baghdad and warned employees of Al-Zaidi's companies.",
+      "text": "Local authorities published the aftermath of the ballistic and cruise missile attack on Karachev, and Sapsan missiles were used besides FP-7, Dnipro OSINT says. Damaged civilian buildings are visible.\nThere is a small crater, likely from a downed missile, more than 600 meters from the Elektrodetal plant. Debris of a downed missile, likely a Sapsan, was also recorded.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-26T23:48:23+00:00",
+      "timestamp": "2026-12-28T01:11:45+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -650,12 +613,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ud83c\uddf1\ud83c\udde7 Beirut\u2013Rafic Hariri International Airport is set to suspend operations from 6 a.m. until noon local time on December 27, according to a newly issued NOTAM.\nThe suspension comes after roadblocks by Hezbollah which prevented airport personnel from reaching their duty stations, resulting in staff shortages.",
+      "text": "For the first time, Ukrainian forces hit a target in Russia using only Ukrainian ballistic missile capabilities, Zelensky says. The target was the Elektrodetal plant in Bryansk region, and today's operation combined FP-5, Neptune, Sapsan and FP-7 missiles.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-26T23:30:00+00:00",
+      "timestamp": "2026-12-28T01:11:42+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -665,6 +628,121 @@
         "CASELS"
       ],
       "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Zelensky says Russian occupiers launched more than 1,750 strike drones, almost 1,000 guided aerial bombs and 87 missiles at Ukraine this week alone, despite 48 hours of quiet. About half of the missiles were ballistic.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T01:11:39+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "The Elektrodetal plant in Karachev, Bryansk Oblast, was attacked overnight, reportedly with Neptune missiles and at least two FP-7 ballistic missiles.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T01:11:29+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Ukrainian drones and missiles hit at least three sites in Russia: Khanskaya airfield (477 km), the Karachev plant via Neptune, Flamingo, and Pelican missiles (116 km), and a Tambov substation (402 km). Novorossiysk port and Krymsk airfield were also targeted, per Oko Gora.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T01:11:24+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Over the past few hours, Russian \ud83c\uddf7\ud83c\uddfa military operations against Europe \ud83c\uddea\ud83c\uddfa have kept intensifying.\nToday, Geran-5 drones twice used Moldovan \ud83c\uddf2\ud83c\udde9 territory for operations against Ukraine \ud83c\uddfa\ud83c\udde6, and one of them crashed in the middle of the country. Yesterday, another Geran-5 entered Polish \ud83c\uddf5\ud83c\uddf1 airspace for several minutes.\nThis follows a wider rise in hostile Russian actions: a Russian missile flew 270 km into Finland \ud83c\uddeb\ud83c\uddee (officially by mistake). There were also sabotage, attempted sabotage and arson against several defence companies in Sweden \ud83c\uddf8\ud83c\uddea, France \ud83c\uddeb\ud83c\uddf7, Belgium \ud83c\udde7\ud83c\uddea and Poland. In Serbia \ud83c\uddf7\ud83c\uddf8, the Prva Iskra plant exploded, with suspected links to Russia.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T01:10:46+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u25ab\ufe0f South: Lyman and Operation Vivaldi\nIn the south, Ukrainian clearing and infiltration missions began at the end of the winter. From mid-May, they developed into a general offensive led by the 3rd Army Corps of the Ukrainian army. Within a few months, Ukrainian forces isolated part of the Russian 20th Army, capturing several hundred soldiers and killing several thousand.\nUkraine restored full control over Lyman, which had been infiltrated, and by the end of the year had reached the Zherebets river, a little further east, along much of its length. This allows Ukrainian forces to control Russian infiltrations, which now have to pass through a few dams and old fortifications, while protecting the northern Donbas from the offensive.\nThis well-executed operation, carried out in several phases with a frontal diversionary attack and an envelopment from the north, is an overall success for the Ukrainian command, its most important in several years. The Ukrainian army won a significant victory, allowing it to redeploy forces further south to defend the Donbas.\n\u25ab\ufe0f Centre: Borova\nFurther north, Ukrainian forces also began advancing around Borova towards Kupiansk. This advance appears to be ongoing and could continue next year, with the aim of retaking the territory lost in the area in 2024. From Lyman to Borova, the Russian salient has been cut off, and supply routes are usable again, in particular the Izium\u2013Sloviansk road and the various crossings over the Oskil and Siverskyi Donets rivers.\n\u25ab\ufe0f North: Kupiansk\nFurther north, the situation is much more complicated. Ukrainian forces are holding positions east of Kupiansk despite a continuing Russian offensive. The 1st Guards Tank Army, supported to the north by the Russian 6th Army, has failed to take the whole of eastern Kupiansk and is struggling to infiltrate the western part of the city, notably because the Ukrainian army took control of the gas pipelines that had allowed Russian infiltrations for several months.\nAt the same time, Ukrainian forces, with the help of their Colombian volunteers/mercenaries, have retaken several important forests north of Kupiansk, despite sometimes heavy losses.\n\u25ab\ufe0f Assessment\nOf the three most important directions, this is the one where the Ukrainian army achieved the most success this year. It reversed the balance of power against the Russian 20th and 25th Armies, halted the 1st Guards Tank Army and is still fighting the 6th Army.\nThe situation is not perfect, however. Russian strikes in depth have intensified, particularly with FPV and fixed-wing drones, and logistics have become more complicated, especially around bridges. In Kupiansk, Russian forces remain present throughout the city, which remains a grey zone, like Kostiantynivka, covered previously. Further north, which will be the next topic, the situation is also complicated, with a continuing Russian offensive.\nNext year, this direction could well become a new area of Ukrainian offensive, possibly towards Svatove or Kupiansk, to relieve the pressure, right now, as per Russian sources, the Ukrainian advantage in drones is 4 to 1. This front, the third most important after the Donbas and the South, remains very active, with mainly Ukrainian offensives and regular Russian attacks, notably infiltrations, which achieved no success this year.\nNext, we will look at the situation along the border in the Kharkiv and Sumy regions, and in Kherson along the Dnipro.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T01:10:43+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udde3 Trump invents new pretext: Cuba has drones and missiles\n\ud83d\udcac \"Cuba has drones and missiles, and they are building more drones and missiles. I'm not happy about it.\"\nWith warships, refueling tankers, and hundreds of troops already massed near the island, Trump has now found his casus belli \u2014 Cuba's supposed drone and missile buildup.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-27T22:28:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Clash Report",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -713,25 +791,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-27T16:07:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1 Israel rains more bombs on Lebanon after killing Hezbollah commander\nIsrael launched a new wave of airstrikes across eastern Lebanon on Sunday. \n\ud83d\udd34 Israeli aircraft struck a building in the village of Nabi Chit with two airstrikes, while a separate bombardment targeted the nearby Shaara Heights, per reports and witness accounts\n\ud83d\udd34 before the attack, IDF Arabic-language spokesperson Lt. Col. Ella Waweya issued an evacuation warning - Israel\u2019s first such warning in Lebanon since early September\n\ud83d\udd34 the Shaara Heights bombardment involved eight Israeli fighter jets and more than 17 airstrikes\n\ud83d\udd34 the area near the Syrian border has previously been linked to Hezbollah\u2019s underground missile infrastructure\nThe escalation follows Saturday\u2019s [assassination](https://t.me/geopolitics_prime/79762) of Hezbollah\u2019s Chief of Staff Muhammad Ali Sharaf, known as \u00abHaj Abu Issa,\u00bb near Beirut.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T11:36:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
