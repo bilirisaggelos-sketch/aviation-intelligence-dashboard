@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:13:51.465976+00:00",
+  "generated_at": "2026-12-28T08:20:04.409368+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -155,6 +155,25 @@
     },
     {
       "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3795\r\nIssue Time: 2026 Dec 28 0507 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3794\nBegin Time: 2026 Dec 24 1830 UTC\nYesterday Maximum 2MeV Flux: 4492 pfu\nMax time: 2026 Dec 27 1530 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-28 05:07:00.697",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
       "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3794\r\nIssue Time: 2026 Dec 27 0723 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3793\nBegin Time: 2026 Dec 24 1830 UTC\nYesterday Maximum 2MeV Flux: 7434 pfu\nMax time: 2026 Dec 26 1605 UTC",
       "source": "NOAA Space Weather",
       "source_type": "official",
@@ -230,21 +249,21 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTK05\r",
-      "text": "Space Weather Message Code: ALTK05\r\nSerial Number: 2070\r\nIssue Time: 2026 Dec 24 1841 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Dec 24 1833 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-24 18:41:44.833",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "text": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles\nUkraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-27T23:05:52+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "BBC World News"
       ],
       "verified_source_count": 1
     },
@@ -268,33 +287,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "text": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile\nFinland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-26T16:48:08+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Trump on Cuba:\nCuba has drones and missiles, and they are building more drones and missiles. \nI'm not happy about it.\n[READ MORE](https://clashreport.com/world/articles/trump-says-we-have-a-chance-to-free-cuba-decries-alleged-drone-buildup-7pf4h9eqq56)",
+      "publisher": "Middle East Spectator",
+      "text": "\ud83c\uddfa\ud83c\uddf8\u274c\ud83c\udde8\ud83c\uddfa \u2014 White House Chief of Staff Stephen Miller:\nUnmanned attack drones 90 miles from our shores are a clear and present danger to the United States. \nPresident Trump will never allow these lethal weapons of autonomous warfare to be deployed by a hostile regime mere minutes from our territory in our own hemisphere. \nCuba\u2019s leaders have gravely miscalculated.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T20:40:04+00:00",
+      "timestamp": "2026-12-28T08:17:07+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -302,19 +302,212 @@
       "verification_confidence": 65,
       "verified_sources": [
         "Clash Report",
-        "Geopolitics Prime"
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\udde8\ud83c\uddfa BREAKING: The United States announces it struck a warehouse containing drones, at a naval shipyard in Havana, the capital of Cuba",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T08:13:12+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Geopolitics Prime",
+        "Middle East Spectator"
       ],
       "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Trump on Cuba:\nWe have a chance to free Cuba.\nSource: Fox News\n[READ MORE](https://clashreport.com/world/articles/trump-says-we-have-a-chance-to-free-cuba-decries-alleged-drone-buildup-7pf4h9eqq56)",
+      "text": "Stephen Miller:\nUnmanned attack drones 90 miles from our shores are a clear and present danger to the United States.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T20:39:00+00:00",
+      "timestamp": "2026-12-28T08:05:22+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Clash Report",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Hegseth on Cuba:\nThe Cuban military knows that any retaliation will be met with overwhelming force.\n[READ MORE](https://clashreport.com/defense/articles/hegseth-says-u-s-f-35-jets-hit-havana-shipyard-destroyed-attack-drones-hjf6l3a6t9)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T07:40:50+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "U.S. forces struck four military warehouses in Havana housing Cuban underwater and aerial drones without entering Cuban airspace, CBS News reports, citing U.S. officials.\n[READ MORE](https://clashreport.com/defense/articles/u-s-hit-4-havana-warehouses-at-2-a-m-no-further-strikes-planned-cbs-jvtj0hdzsy)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T07:37:13+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "CASELS",
+        "Clash Report"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Trump:\nThe United States is ready, willing, and able, to help Cuba be free, joyous, and successful.\n[READ MORE](https://clashreport.com/defense/articles/trump-says-u-s-strike-destroyed-havana-shipyard-tied-to-drone-program-56orrebxo59)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T07:30:07+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "The U.S. military operation against Cuba was limited, with no further strikes planned, two U.S. officials told CBS News.\n[READ MORE](https://clashreport.com/defense/articles/trump-says-u-s-strike-destroyed-havana-shipyard-tied-to-drone-program-56orrebxo59)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T07:28:32+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "BREAKING: Trump says the U.S. launched a precision strike on Cuba, destroying a military facility and naval shipyard in the Port of Havana. \nHe threatened a far stronger attack if Havana retaliates.\n[READ MORE](https://clashreport.com/defense/articles/trump-says-u-s-strike-destroyed-havana-shipyard-tied-to-drone-program-56orrebxo59)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T07:28:18+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Trump posts photos following the U.S. strike on Cuba.\n[READ MORE](https://clashreport.com/defense/articles/trump-posts-10-images-of-alleged-cuban-drones-vessels-before-havana-strike-sm5ncsw6sy)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T07:18:21+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Trump on Cuba:\nIf Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. \nWe are locked and loaded and ready to go!\n[READ MORE](https://clashreport.com/defense/articles/trump-says-u-s-strike-destroyed-havana-shipyard-tied-to-drone-program-56orrebxo59)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T07:16:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "BREAKING: Trump announces U.S. military strike on Cuba.\n[READ MORE](https://clashreport.com/defense/articles/trump-says-u-s-strike-destroyed-havana-shipyard-tied-to-drone-program-56orrebxo59)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T07:12:08+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Ukrainian forces struck the Smolensk Aviation Plant in western Russia, sparking a massive fire.\nThe plant produces cruise missiles, drones and aircraft and is part of Russia\u2019s state-owned Tactical Missile Systems Corporation.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-28T06:28:50+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -423,12 +616,12 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f \ud83c\uddfa\ud83c\uddf8 USNS Waters, a technical ship meant as a designated aid during operations to track & guide ballistic missiles, cruise missiles, as well as \u2018strategic support\u2019 of submarines; entered the Caribbean via the Panama Canal sometime in the early afternoon on 26 DEC 2026.\nThis could be a big nothingburger, as this vessel makes regular port at Cape Canaveral in Florida; and this vessel also recently just did operations in the pacific regarding the US\u2019s land-based ICBM, the Minuteman III and the new \u2018Dark Eagle\u2019 prototypes; so this could 100% just be a funny coincidence as it heads back to port.",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddfa The FAA has banned US airlines and most US-registered aircraft from all Cuban-controlled airspace until 2 pm ET, citing \"ongoing military activity.\" \nThe emergency order was issued at 1:59 am ET, one minute before the strikes began.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T13:34:19+00:00",
+      "timestamp": "2026-12-28T08:18:17+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -442,50 +635,12 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "There is fighter jet activity in the skies over Beirut, along with low-altitude surveillance drones above Nabatieh.",
+      "text": "\u26a1\ufe0f\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\u2694\ufe0f\ud83c\udde8\ud83c\uddfa Multiple sources have reported that the limited precision strikes from the US have hit the following in Havana:\n\u2022 x4 Warehouses, allegedly containing homemade loitering munitions drones and Sahed-style drones.\n\u2022 a Shipyard within the port of Havana that contained \u201claunchers for offensive-only weapons in nature.\u201d\n\u2022 An electric generation facility (power plant)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T09:21:21+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddf5\ud83c\uddf8\ud83c\uddee\ud83c\uddf1On this day in 2008, the Zionist enemy launched Operation Cast Lead against the Gaza Strip with the aim of eliminating Qassam rockets and overthrowing Hamas rule. Eighty warplanes simultaneously attacked, destroying hundreds of homes, mosques, schools, government sites, and resistance infrastructure, using prohibited weapons such as white phosphorus and depleted uranium. On the first day alone, 200 people were martyred.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T09:07:45+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddf1\ud83c\udde7\ud83c\uddee\ud83c\uddf1While the Israeli enemy is violating the airspace of the Bekaa Valley, and while the blood of a great leader who dedicated his life to protecting Lebanon and its people is still on the ground, president of humiliation and shame Aoun and Salam condemn the closure of airport roads and hold the party calling for escalation responsible.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T08:58:55+00:00",
+      "timestamp": "2026-12-28T07:29:56+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -499,298 +654,52 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Preliminary reports say missiles struck the aviation plant in Smolensk, which works for Russia\u2019s defense industry.\nLocals say the plant is burning right now after a missile hit. The fire is large, and ambulances from across the city are heading to the site.",
+      "text": "U.S. officials to CBS News: Four Havana military warehouses holding Cuban aerial and underwater drones were hit by U.S. forces.\nCuban airspace was never entered.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:13:45+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Right now, Russian monitoring channels are reporting missiles, possibly ballistic, heading for Moscow. A missile alert has been declared in Moscow region.\nIf our translations help you stay informed, consider supporting the project.\nIt keeps WarTranslated independent and active every day.\n\ud83e\ude75 Patreon: patreon.com/c/WarTranslated\n\u2615\ufe0f BuyMeACoffee: buymeacoffee.com/wartranslated",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:13:40+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The drone that crashed in Poland on December 26 was a Russian Geran-5 carrying a warhead, PAP reports. Three farms were damaged and their windows were blown out.\nIt crossed into Polish airspace at 19:24 and covered about 20 km in roughly 2.5 minutes. Poland\u2019s Defense Ministry says the drone got in because of Ukrainian electronic warfare.\nOn PAP\u2019s [map](https://www.rmf24.pl/regiony/lublin/news-gieran-5-spadl-kolo-hrubieszowa-byl-wyposazony-w-glowice-boj,nIdn,1031853) of airspace violations in Poland since 2022, this incident is marked as number 14.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:13:37+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "A massive drone and missile attack is underway right now on Crimea, including the Crimean Bridge, and on southern Russia.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:13:32+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Aftermath of last night's missile attack on the Elektrodetal plant in Karachev, Bryansk Oblast.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:13:29+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Local authorities published the aftermath of the ballistic and cruise missile attack on Karachev, and Sapsan missiles were used besides FP-7, Dnipro OSINT says. Damaged civilian buildings are visible.\nThere is a small crater, likely from a downed missile, more than 600 meters from the Elektrodetal plant. Debris of a downed missile, likely a Sapsan, was also recorded.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:11:45+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "For the first time, Ukrainian forces hit a target in Russia using only Ukrainian ballistic missile capabilities, Zelensky says. The target was the Elektrodetal plant in Bryansk region, and today's operation combined FP-5, Neptune, Sapsan and FP-7 missiles.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:11:42+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Zelensky says Russian occupiers launched more than 1,750 strike drones, almost 1,000 guided aerial bombs and 87 missiles at Ukraine this week alone, despite 48 hours of quiet. About half of the missiles were ballistic.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:11:39+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The Elektrodetal plant in Karachev, Bryansk Oblast, was attacked overnight, reportedly with Neptune missiles and at least two FP-7 ballistic missiles.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:11:29+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Ukrainian drones and missiles hit at least three sites in Russia: Khanskaya airfield (477 km), the Karachev plant via Neptune, Flamingo, and Pelican missiles (116 km), and a Tambov substation (402 km). Novorossiysk port and Krymsk airfield were also targeted, per Oko Gora.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:11:24+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "Over the past few hours, Russian \ud83c\uddf7\ud83c\uddfa military operations against Europe \ud83c\uddea\ud83c\uddfa have kept intensifying.\nToday, Geran-5 drones twice used Moldovan \ud83c\uddf2\ud83c\udde9 territory for operations against Ukraine \ud83c\uddfa\ud83c\udde6, and one of them crashed in the middle of the country. Yesterday, another Geran-5 entered Polish \ud83c\uddf5\ud83c\uddf1 airspace for several minutes.\nThis follows a wider rise in hostile Russian actions: a Russian missile flew 270 km into Finland \ud83c\uddeb\ud83c\uddee (officially by mistake). There were also sabotage, attempted sabotage and arson against several defence companies in Sweden \ud83c\uddf8\ud83c\uddea, France \ud83c\uddeb\ud83c\uddf7, Belgium \ud83c\udde7\ud83c\uddea and Poland. In Serbia \ud83c\uddf7\ud83c\uddf8, the Prva Iskra plant exploded, with suspected links to Russia.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:10:46+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\u25ab\ufe0f South: Lyman and Operation Vivaldi\nIn the south, Ukrainian clearing and infiltration missions began at the end of the winter. From mid-May, they developed into a general offensive led by the 3rd Army Corps of the Ukrainian army. Within a few months, Ukrainian forces isolated part of the Russian 20th Army, capturing several hundred soldiers and killing several thousand.\nUkraine restored full control over Lyman, which had been infiltrated, and by the end of the year had reached the Zherebets river, a little further east, along much of its length. This allows Ukrainian forces to control Russian infiltrations, which now have to pass through a few dams and old fortifications, while protecting the northern Donbas from the offensive.\nThis well-executed operation, carried out in several phases with a frontal diversionary attack and an envelopment from the north, is an overall success for the Ukrainian command, its most important in several years. The Ukrainian army won a significant victory, allowing it to redeploy forces further south to defend the Donbas.\n\u25ab\ufe0f Centre: Borova\nFurther north, Ukrainian forces also began advancing around Borova towards Kupiansk. This advance appears to be ongoing and could continue next year, with the aim of retaking the territory lost in the area in 2024. From Lyman to Borova, the Russian salient has been cut off, and supply routes are usable again, in particular the Izium\u2013Sloviansk road and the various crossings over the Oskil and Siverskyi Donets rivers.\n\u25ab\ufe0f North: Kupiansk\nFurther north, the situation is much more complicated. Ukrainian forces are holding positions east of Kupiansk despite a continuing Russian offensive. The 1st Guards Tank Army, supported to the north by the Russian 6th Army, has failed to take the whole of eastern Kupiansk and is struggling to infiltrate the western part of the city, notably because the Ukrainian army took control of the gas pipelines that had allowed Russian infiltrations for several months.\nAt the same time, Ukrainian forces, with the help of their Colombian volunteers/mercenaries, have retaken several important forests north of Kupiansk, despite sometimes heavy losses.\n\u25ab\ufe0f Assessment\nOf the three most important directions, this is the one where the Ukrainian army achieved the most success this year. It reversed the balance of power against the Russian 20th and 25th Armies, halted the 1st Guards Tank Army and is still fighting the 6th Army.\nThe situation is not perfect, however. Russian strikes in depth have intensified, particularly with FPV and fixed-wing drones, and logistics have become more complicated, especially around bridges. In Kupiansk, Russian forces remain present throughout the city, which remains a grey zone, like Kostiantynivka, covered previously. Further north, which will be the next topic, the situation is also complicated, with a continuing Russian offensive.\nNext year, this direction could well become a new area of Ukrainian offensive, possibly towards Svatove or Kupiansk, to relieve the pressure, right now, as per Russian sources, the Ukrainian advantage in drones is 4 to 1. This front, the third most important after the Donbas and the South, remains very active, with mainly Ukrainian offensives and regular Russian attacks, notably infiltrations, which achieved no success this year.\nNext, we will look at the situation along the border in the Kharkiv and Sumy regions, and in Kherson along the Dnipro.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T01:10:43+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udde3 Trump invents new pretext: Cuba has drones and missiles\n\ud83d\udcac \"Cuba has drones and missiles, and they are building more drones and missiles. I'm not happy about it.\"\nWith warships, refueling tankers, and hundreds of troops already massed near the island, Trump has now found his casus belli \u2014 Cuba's supposed drone and missile buildup.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T22:28:01+00:00",
+      "timestamp": "2026-12-28T07:46:36+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "Clash Report",
-        "Geopolitics Prime"
+        "CASELS",
+        "Clash Report"
       ],
       "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd0d US Air Force wasn't ready for war with Iran, secret RAND study shows\nA classified study commissioned by the Air Force's Air Combat Command has exposed damning planning, targeting, and communications failures in the first 40 days of the Iran war, The New York Times reports.\n\ud83c\udf0f Munitions burned twice as fast as planned: Rebuilding stocks to the level needed for a war with China could take 5 to 10 years.\n\ud83c\udf0f Targeting chaos: After one missile base strike, battle damage assessment took 2\u20133 days \u2014 by which time Iran had already repaired the base.\n\ud83c\udf0f Communications collapse: Iran took down secure US systems; officers fell back on Signal during blackouts of up to 24 hours. The breakdown contributed to Kuwaiti forces accidentally shooting down three US F-15Es.\nRAND warned the US \"will not be able to execute a China fight at the speed, scope and scale necessary for success.\"\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udea8US hits Cuba's drone & missile program in precision strike\nThe US military and Southern Command have destroyed a Cuban military facility and naval shipyard in Havana, the US president wrote on Truth Social.\nAccording to Trump:\n\ud83d\udd36 the \u201csuccessful precision strike\u201d targeted the island\u2019s offensive drone and missile program\n\ud83d\udd36 the operation eliminated facilities where Cuba \u201chas been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States\u201d\nTrump warned of a much more powerful attack if Cuba makes any \u201coffensive moves\u201d against the US.\n\u201cWe are locked and loaded and ready to go!\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T20:44:08+00:00",
+      "timestamp": "2026-12-28T07:31:02+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Geopolitics Prime"
+        "Geopolitics Prime",
+        "Middle East Spectator"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udeeb\ud83c\udf0f No spare parts in sight for Ukraine\u2019s aging European-supplied F-16 jets\nThe US-made F-16 Block 15 aircraft supplied to Ukraine by its European allies are already old and heavily used, while a global shortage of spare parts is making repairs increasingly difficult, Belgian Defense Minister Theo Francken wrote on X.\n\ud83d\udd0a\"The Block 15 has been out of production since 1996,\" Francken noted. \"Parts therefore have to be largely salvaged from other older F-16s. The same applies to the Block 15\u2019s Pratt & Whitney F100-PW-220 jet engine.\"\nNeither Belgium nor its European allies have the necessary spare parts in stock, leaving a request for US assistance as the only solution. \n\ud83d\udd0a\"In the Arizona desert, there is an aircraft boneyard where hundreds of older F-16s and F-15s are stored,\" Francken wrote, adding that accessing them would require political approval from the US government and Congress.\nExplaining why Ukrainian F-16s are breaking down so quickly, Francken said they are routinely used to shoot down Russian attack drones. \nHowever, the drones often explode in midair, close to the pursuing Ukrainian aircraft. As a result, small fragments are regularly sucked into the jet engines, causing significant damage.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83d\udd25 Geran drones hit Kiev overnight \u2014 fire breaks out\nRussian drones struck the Ukrainian capital overnight, according to local monitoring channels.\nOfficials confirm a \"non-residential building\" was hit in the city's Dniprovskyi district.\nThe attack is part of Russia's sustained campaign against Ukrainian infrastructure and logistics.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T19:48:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8 Trump\u2019s Cuba operation would be no repeat of Venezuela and could turn ugly \u2013 US military expert\nA potential US military clash with Cuba could end badly for Washington: the US naval base at Guantanamo Bay is surrounded by Cuban artillery, while the US appears to have no allies in Havana, says former US Army officer David Pyne.\nAlthough Cuba\u2019s military relies largely on Soviet-era ground weapons, the US base is [poorly defended](https://t.me/geopolitics_prime/79715). \"Cuban artillery could take out a lot of [US] troops,\" he warns.\nThere is also no politician in the Cuban Communist Party resembling Venezuela\u2019s Delcy Rodriguez with whom Washington could strike a deal.\nPyne expects Washington to resort to an air-assault-type operation, suggesting that the military drones Cuba reportedly possesses could be used in Havana\u2019s retaliatory [operations against Florida](https://t.me/geopolitics_prime/79788).\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-27T16:07:01+00:00",
+      "timestamp": "2026-12-28T04:40:09+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
