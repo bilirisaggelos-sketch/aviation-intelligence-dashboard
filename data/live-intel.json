@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-29T18:05:44.612920+00:00",
+  "generated_at": "2026-12-29T23:43:19.584585+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nLas Vegas, NV, Thursday, December 31, 2026 Local\nFacility: ZLA",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/29/2026",
+      "location": "ZLA NV",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nLansing, MI, Friday, January 1, 2027 Local\nFacility: ZOB",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/29/2026",
+      "location": "ZOB MI",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nCaldwell, ID, Thursday, December 31, 2026 Local\nFacility: ZLC",
@@ -79,14 +117,14 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nPasadena, CA, Wednesday, December 30, 2026 through Thursday, December 31, 2026 Local\nFacility: ZLA",
+      "text": "FAA SECURITY TFR\nSanta Fe, NM, Friday, January 1, 2027 through Friday, January 1, 2027 Local\nFacility: ZAB",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
       "severity": "critical",
       "icon": "\ud83d\udea8",
       "timestamp": "12/26/2026",
-      "location": "ZLA CA",
+      "location": "ZAB NM",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -98,14 +136,14 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nSanta Fe, NM, Friday, January 1, 2027 through Friday, January 1, 2027 Local\nFacility: ZAB",
+      "text": "FAA SECURITY TFR\nPasadena, CA, Wednesday, December 30, 2026 through Thursday, December 31, 2026 Local\nFacility: ZLA",
       "source": "FAA",
       "source_type": "official",
       "publisher": "Federal Aviation Administration",
       "severity": "critical",
       "icon": "\ud83d\udea8",
       "timestamp": "12/26/2026",
-      "location": "ZAB NM",
+      "location": "ZLA CA",
       "lat": null,
       "lon": null,
       "verification_status": "OFFICIAL",
@@ -154,6 +192,63 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: WATA20\r",
+      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1148\r\nIssue Time: 2026 Dec 29 2211 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 30: G1 (Minor) Dec 31: None (Below G1) Jan 01: None (Below G1) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-29 22:11:20.893",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTK04\r",
+      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2704\r\nIssue Time: 2026 Dec 29 2152 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 29 2152 UTC\nSynoptic Period: 2100-2400\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-29 21:52:15.013",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5475\r\nIssue Time: 2026 Dec 29 2148 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 29 2147 UTC\nValid To: 2026 Dec 30 0600 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-29 21:48:49.980",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: WARK05\r",
       "text": "Space Weather Message Code: WARK05\r\nSerial Number: 2282\r\nIssue Time: 2026 Dec 29 0650 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Dec 29 0650 UTC\nValid To: 2026 Dec 29 1500 UTC\nWarning Conditions: Persistence\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
       "source": "NOAA Space Weather",
@@ -192,63 +287,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5474\r\nIssue Time: 2026 Dec 29 0448 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 29 0447 UTC\nValid To: 2026 Dec 29 1500 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-29 04:48:41.710",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3795\r\nIssue Time: 2026 Dec 28 0507 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3794\nBegin Time: 2026 Dec 24 1830 UTC\nYesterday Maximum 2MeV Flux: 4492 pfu\nMax time: 2026 Dec 27 1530 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-28 05:07:00.697",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3794\r\nIssue Time: 2026 Dec 27 0723 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3793\nBegin Time: 2026 Dec 24 1830 UTC\nYesterday Maximum 2MeV Flux: 7434 pfu\nMax time: 2026 Dec 26 1605 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-27 07:23:42.827",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
       "text": "\u2014 \ud83c\uddf8\ud83c\udde6/\ud83c\uddf8\ud83c\uddfe/\ud83c\uddfe\ud83c\uddea NEW: A high-ranking Syrian military official from the Ministry of Defense has been killed by a Yemeni missile strike, shortly after arriving in Saudi Arabia\nYemeni strikes previously killed the commander of Syria\u2019s Navy.",
@@ -270,7 +308,26 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Mike Waltz on Cuba:\nLet's remember, in 1962, the same regime begged the Soviet Union for nuclear missiles capable of hitting Washington.\nAnd then it begged again for the Soviets to use those missiles in a first strike on the American city.\nAnd of all people, then-Soviet leader Khrushchev, no friend of the United States, it was him who had to talk this same regime down.",
+      "text": "Trump was briefed in summer 2025 on Israeli intelligence claiming Iran had supplied Cuba with drones that could threaten U.S. targets, including Mar-a-Lago.\nIt remains unclear whether the Israeli intelligence influenced Trump\u2019s decision to strike Cuba.\nSource: Reuters",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T21:40:29+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Mike Waltz on Cuba:\nLet's remember, in 1962, the same regime begged the Soviet Union for nuclear missiles capable of hitting Washington.\nAnd then it begged again for the Soviets to use those missiles in a first strike on the American city.\nAnd of all people, then-Soviet leader Khrushchev, no friend of the United States, it was him who had to talk this same regime down.\n[READ MORE](https://clashreport.com/world/articles/waltz-defends-cuba-strikes-at-un-as-guterres-urges-both-sides-to-step-back-pu679dmbtj)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -289,50 +346,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Mike Waltz:\nWe have seen over and over again this drone technology proliferating all over the world. And it has one purpose, and it has been denounced by this very council.\nAnd with the right technology and the wrong intentions, in this case, the Iranian-backed terrorist group, the Houthis, has held commercial commerce hostage in a key choke point.",
+      "text": "Mike Waltz:\nWe have seen over and over again this drone technology proliferating all over the world. And it has one purpose, and it has been denounced by this very council.\nAnd with the right technology and the wrong intentions, in this case, the Iranian-backed terrorist group, the Houthis, has held commercial commerce hostage in a key choke point.\n[READ MORE](https://clashreport.com/world/articles/waltz-defends-cuba-strikes-at-un-as-guterres-urges-both-sides-to-step-back-pu679dmbtj)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-29T17:16:51+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Mike Waltz on Cuba:\nI must say there is zero reason to have an arsenal of one-way suicide attack drones, subsurface, surface, and aerial, to be developed right off our shores.\nWhat is the reason for having that offensive capability? Is it to attack Jamaica? Is it the Dominican Republic? Is it the Bahamas?",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T17:13:37+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "EXCLUSIVE: Sudan Army\u2019s AKINCI drone destroys RSF terror group\u2019s UAE-supplied Chinese-made JY-11 3D TWA radar from 43 km away in a follow-up strike near El Galabat.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T16:51:45+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -359,6 +378,44 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Our Wars Today"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\uddf0\ud83c\uddf5 Kim Jong Un:\nTwo new strategic missile divisions will be brought to combat readiness starting in January 2027.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T22:10:06+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf3\ud83c\uddf7\ud83c\uddfa According to Indian sources, India plans to integrate Russian RVV-BD (R-37M) missiles with Su-30MKI fighter jets. India has currently purchased about seven to eight missiles for integration work.\nAfter the integration process is completed, India may purchase another 52\u201355 such missiles from Russia.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T21:20:22+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
       ],
       "verified_source_count": 1
     },
@@ -402,20 +459,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\udde8\ud83c\uddfa\ud83c\uddfa\ud83c\uddf8 \u2014 Ali Akbar Salehi, former head of the Iranian Atomic Energy Organization:\nYesterday, the talk was about weapons of mass destruction. Today, there are allegations about Cuban drones.\nAnd tomorrow, somewhere else, a new, fabricated \"existential threat\" will be presented.\nThe scenario never changes: they first fabricate a false pretext, then present it as a threat, and then they launch missiles.\nAnd the result? The suffering and tragedies of the people.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddf6\ud83c\udde6 Qatar Gas Transport Company confirms that its LNG carrier Bu Samra was struck by multiple unidentified objects while transiting the Strait of Hormuz.\nNo crew members were injured, but the vessel sustained damage.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T14:44:31+00:00",
+      "timestamp": "2026-12-29T21:32:53+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
@@ -530,6 +587,44 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udd25 Two F-16s collide on Tucson taxiway and burst into flames\nTwo US Air Force F-16 fighter jets collided on the ground at Tucson International Airport, sending a massive plume of black smoke into the sky.\nSouthwest Airlines warned of delays and cancellations and advised customers to avoid the airport until further notice.\nA new-build Block 70/72 F-16 runs roughly $60\u201380 million per airframe and engine \u2014 meaning the two jets represent up to $120\u2013160 million in replacement cost.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T23:11:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcb5 Ukraine resells NATO weapons to insurgents worldwide \u2013 Tucker Carlson\nThe Ukrainian military sold equipment received from NATO members to guerrilla groups in Africa and Mexican drug cartels, American journalist Tucker Carlson said in a podcast.\u00a0\nThe US had made the same mistake before\u2014providing weapons to Taliban fighters in the 1980s, which led to major security destabilization for decades, the American political commentator noted.\n\ud83d\udde3 \u201cAnd it\u2019s happening right now. Nobody cared,\u201d Carlson stressed.\nRussia has repeatedly emphasized that Ukraine has morphed into a major illegal arms market, from which Western military arms shipments are seeping across the world due to corruption and ending up in the hands of various militants and terrorist groups.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T20:38:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
