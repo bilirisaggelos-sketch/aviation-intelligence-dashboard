@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:34:26.296230+00:00",
+  "generated_at": "2026-12-29T10:04:25.071808+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -154,6 +154,63 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: WARK05\r",
+      "text": "Space Weather Message Code: WARK05\r\nSerial Number: 2282\r\nIssue Time: 2026 Dec 29 0650 UTC\r\n\r\nWARNING: Geomagnetic K-index of 5 expected \nValid From: 2026 Dec 29 0650 UTC\nValid To: 2026 Dec 29 1500 UTC\nWarning Conditions: Persistence\nNoaa Scale: G1 - Minor\nComment: \r\n\r\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-29 06:50:58.437",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTK04\r",
+      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2703\r\nIssue Time: 2026 Dec 29 0601 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 29 0559 UTC\nSynoptic Period: 0300-0600\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-29 06:01:19.380",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5474\r\nIssue Time: 2026 Dec 29 0448 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 29 0447 UTC\nValid To: 2026 Dec 29 1500 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-29 04:48:41.710",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTEF3\r",
       "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3795\r\nIssue Time: 2026 Dec 28 0507 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3794\nBegin Time: 2026 Dec 24 1830 UTC\nYesterday Maximum 2MeV Flux: 4492 pfu\nMax time: 2026 Dec 27 1530 UTC",
       "source": "NOAA Space Weather",
@@ -192,109 +249,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3793\r\nIssue Time: 2026 Dec 26 0501 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3792\nBegin Time: 2026 Dec 24 1830 UTC\nYesterday Maximum 2MeV Flux: 3050 pfu\nMax time: 2026 Dec 25 1710 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-26 05:01:35.787",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3792\r\nIssue Time: 2026 Dec 25 0927 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3791\nBegin Time: 2026 Dec 24 1830 UTC\nYesterday Maximum 2MeV Flux: 2560 pfu\nMax time: 2026 Dec 24 1900 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-25 09:27:22.663",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTK06\r",
-      "text": "Space Weather Message Code: ALTK06\r\nSerial Number: 731\r\nIssue Time: 2026 Dec 24 2046 UTC\r\n\r\nALERT: Geomagnetic K-index of 6 \nThreshold Reached: 2026 Dec 24 2040 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G2 - Moderate\nComment: \r\n\r\nNOAA Scale: G2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\r\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\r\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\r\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\r\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-24 20:46:40.557",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "text": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles\nUkraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "text": "Putin admits Russian cruise missile entered Finnish airspace\nThe Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
       "source": "BBC",
       "source_type": "osint",
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-27T23:05:52+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "text": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say\nThe deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-27T12:01:12+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "text": "Cuban drone pictures shared by US 'underwhelming' - analyst\nThe Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
-      "source": "BBC",
-      "source_type": "osint",
-      "publisher": "BBC World News",
-      "severity": "info",
-      "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-28T14:47:15+00:00",
+      "timestamp": "2026-12-28T20:03:17+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -327,7 +289,64 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "U.S. intelligence sources dismissed the Trump administration\u2019s claim that Cuba\u2019s drone program posed a direct threat to the U.S.\nFour sources described Cuba\u2019s domestically produced drones as rudimentary, hobbyist-level systems. \nTwo called the administration\u2019s claim \u201cbullshit,\u201d while a third described the strikes as \u201cso fking stupid.\u201d\nSource: CNN",
+      "text": "Q: This president, in his second term, has ordered military strikes in eight countries: Somalia, Iraq, Yemen, Iran, Syria, Nigeria, Venezuela, now Cuba.\nMike Waltz: Those were ongoing messes. He's cleaning up.\nAnd I can't tell you how many Christians are thanking me that he's actually standing up for Christians in Nigeria, where half the world's Christians that are being attacked are in one country.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T06:31:06+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Q: The Senate co-chair of the Senate Intelligence Committee says \"'I've seen no intelligence indicating that Cuba posed an imminent threat to the U.S.\"\nMike Waltz: The programme has existed. It's growing in scope. It's growing in scale. It's growing in sophistication. \nThe president isn't going to wait until it's an overwhelming threat.\n[READ MORE](https://clashreport.com/world/articles/u-s-intelligence-sources-dispute-trump-s-claim-of-a-cuban-drone-threat-zx34a1cq89)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T06:27:31+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Mike Waltz on Cuba:\nWhat we will not let happen, what the president will not let happen, is the Cuban regime becoming the Houthis of the Caribbean, where these cheap drones can threaten commercial shipping and then use that as leverage or a bargaining chip against the United States.\n[READ MORE](https://clashreport.com/world/articles/u-s-intelligence-sources-dispute-trump-s-claim-of-a-cuban-drone-threat-zx34a1cq89)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T06:25:35+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "U.S. intelligence sources dismissed the Trump administration\u2019s claim that Cuba\u2019s drone program posed a direct threat to the U.S.\nFour sources described Cuba\u2019s domestically produced drones as rudimentary, hobbyist-level systems. \nTwo called the administration\u2019s claim \u201cbullshit,\u201d while a third described the strikes as \u201cso fking stupid.\u201d\nSource: CNN\n[READ MORE](https://clashreport.com/world/articles/u-s-intelligence-sources-dispute-trump-s-claim-of-a-cuban-drone-threat-zx34a1cq89)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -422,6 +441,25 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf3 Four Indian Army personnel were killed after an avalanche triggered by heavy snowfall buried their forward post in the Machil sector along the Line of Control (LoC) in Kupwara district on Sunday.\nTheir bodies were recovered on Monday following a rescue operation hampered by heavy snowfall and high-altitude conditions.\nThis marks the third avalanche to strike an Indian Army post near the LoC since December 22. Two soldiers were rescued following an avalanche in the Gurez sector on Saturday, while another avalanche in the Nowgam sector on December 22 killed one soldier and injured another.\nJammu and Kashmir has been battered by record snowfall, with at least 16 people reported dead in snow-related incidents since Friday.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T06:16:08+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
       "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddfa\ud83c\udde7\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddef\ud83c\uddf2 As of current, there are x2 KC-135Rs, x1 KC-135T, x1 KC-46A and a P-8 Poseidon remaining between the Bahamas, Cuba & the State of Florida.\nOne of the KC-135Rs has made multiple passes and circles around Freeport, while the KC-46A appears to be merging lanes with the P-8, likely to refuel it as it makes multitudes of passes between Jamaica & Cuba.",
       "source": "Telegram",
       "source_type": "telegram",
@@ -498,12 +536,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Ukrainian [SOF](https://t.me/c/1721372338/3789) strike drones continue to burn down Russian logistics, hitting bridges, pontoons, crossings, and embankments in the occupied part of the Donetsk region.",
+      "text": "Freedom fighters of the Afghanistan Freedom Front (AFF) targeted a Taliban military base at Jalalabad Airport, in Nangarhar province at approximately 6:30 p.m. on Monday December 28, 2026.\nAs a result of the attack, three Taliban terrorists were killed and two other Taliban militiamen were wounded.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T02:32:40+00:00",
+      "timestamp": "2026-12-29T06:54:03+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -517,12 +555,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "In the Sumy region, Russians tried to cross a field on makeshift motorized sleds with a trailer. They received a very \"warm\" welcome from the drone pilots of the unmanned systems battalion of the [71st](https://t.me/c/2363511612/1926) Separate Airmobile Brigade.",
+      "text": "Iraqi Prime Minister Ali al-Zaidi ordered security services to arrest most of Kataib Hezbollah's Shura Council immediately after the militia claimed responsibility for attacks on Kuwait, an Iraqi source told the pro-Saudi newspaper Asharq Al-Awsat. The members were detained early Saturday during a meeting at a safe house southwest of Baghdad. Under questioning, they admitted to attacking oil tankers in Gulf waters, and their confessions exposed drone attacks in Gulf areas controlled by Iran's IRGC, according to the paper's sources. Kataib Hezbollah is an Iraqi Shia militia directed by the IRGC Quds Force.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T02:32:36+00:00",
+      "timestamp": "2026-12-29T06:26:41+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -536,12 +574,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "The Israel Defense Forces is inaugurating a new fourth branch of the military, focused on robotics and artificial intelligence systems, with a future goal of having completely autonomous fighting units.\nUntil now, the IDF has had three branches -- the Ground Forces, Air Force, and Navy -- each headed by a major general. Plans to establish a fourth branch were first announced by IDF Chief of Staff Lt. Gen. Eyal Zamir in September.\nAt a ceremony this evening, the military's existing Depth Corps -- a shadowy, multidisciplinary unit responsible for operations beyond Israel's borders -- is being reorganized as the Robotics, Autonomy and Depth Branch.\nThe commander of the Depth Corps, Maj. Gen. Dan Goldfus, is now the chief of the new branch, which will include a new Robotics Division, an AI Division, and the Multi-Domain commando unit, alongside the existing Depth Corps units.\nThe new branch will oversee the development, procurement, and integration of robotic systems across all other branches of the military.\nIt has set a target of procuring some 1 million drones, 10,000 ground-based robots, and 1,000 autonomous naval vessels by the end of 2028, numbers that senior officers say could increase over time.\nThe elite Multi-Domain unit, which until now was subordinate to the Ground Forces, is set to become the branch's main operational unit for developing and testing new capabilities. The branch is also establishing new field technology teams and remote-operating units for robotic systems.\nAccording to the IDF, the goal of the new branch is \"to create a reality in which robotic capabilities become a significant and central part of the battlefield,\" incorporating both fully autonomous capabilities and systems operated alongside or under human control.",
+      "text": "Colombian authorities are comparing Trump's photos of alleged Cuban drones with explosive drones recovered in Colombia. Sources say early checks found some similarities - FOX",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T02:32:18+00:00",
+      "timestamp": "2026-12-29T03:40:12+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -555,69 +593,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "According to an advisory issued by the Federal Aviation Administration (FAA) a ground stop has been issued for Miami International Airport due to a \u201csecurity incident.\u201d\nIt\u2019s yet unclear what the incident was but the loss of Runway 27 was where the incident happened, per the advisory.",
+      "text": "Lufthansa, Swiss and Austrian Airlines are staying out of Cuban airspace for at least 24 hours after the US strikes - Reuters",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T02:30:59+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The FAA has replaced its emergency order prohibiting U.S. flights and pilots from operating within the Havana flight information region until 9a.m. ET December 29th, extending the original order that was issued at 2a.m. ET today and was due to expire at 2p.m. ET.\nThe prohibition applies to all U.S. airlines, commercial operators, FAA credentialed pilots and U.S. registered aircraft due to ongoing military activity.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T02:29:22+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "The Federal Aviation Administration (FAA) has issued a Notice-to-Airmen (NOTAM) for the entirety of the Havana Flight Information Region, directing airlines based in the United States to avoid Cuban Airspace until at least 2:00 P.M. EST due to \u201csafety-of-flight risks associated with ongoing military activity.\u201d This NOTAM by the FAA follows U.S. airstrikes tonight against the Cuban capital of Havana.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T02:25:09+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "CASELS"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "U.S. official tells FOX News following tonight\u2019s strike against Cuba: \u201cWe are talking to Cuban officials.\u201d\nOfficials state that a total of four warehouses were hit with stand-off munitions fired by F-35A Lightning lls outside of Cuban Airspace. The operation was a \u201climited strike\u201d targeting a military facility and naval shipyard in the Port of Havana where officials say Cubans were building and assembling and testing attack drones - amphibious and aerial. \u201cSome were acquired\u201d from a foreign source and \u201csome were modified,\u201d the official told FOX.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T02:24:34+00:00",
+      "timestamp": "2026-12-29T03:36:31+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -631,12 +612,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8 Is Trump\u2019s Cuba attack an Epstein scandal distraction?\nUS President Donald Trump\u2019s strikes against Cuba have increasingly been linked to the looming release of the Epstein files.\n\ud83d\udcac \"Donald Trump just bombed Cuba to bury the Epstein files,\" the US-based grassroots media network Really American said on X, dismissing the alleged Cuban drone threat as ludicrous and arguing that the timing was no accident.\nLess than two weeks before Washington\u2019s strikes on Cuba, Congress overrode a presidential veto, making the Epstein Files Transparency Act II law on December 17. On December 25, Democratic lawmaker Robert Garcia accused the Trump administration of a cover-up after it missed the December 24 deadline to release additional Epstein files. Three days later, Cuba was attacked.\nOrdinary Americans are connecting the dots, too. One C-SPAN caller addressed Trump on air: \"We know why you are doing this. It\u2019s all a big distraction from the second Epstein files release.\"\nAnother caller, Ryan, an independent voter from Pennsylvania, noted: \"Every time the Epstein files are in the news, what happens? They bomb a place.\" Both suspect Trump has something to hide.\nDemocratic lawmakers Daniel Goldman and Abdul El-Sayed also see the Pentagon\u2019s attacks on Venezuela, Iran and Cuba as part of the same pattern: a bid to divert attention from the Epstein case. Yet neither is a dove: both actively support arming Ukraine.\nInternational observers share the suspicion. Former Al Jazeera reporter Sana Saeed called the White House\u2019s statement on X on the attack on Cuba a \"vile and crude PR exercise\" designed to steer attention away from the Epstein files.\nWhat\u2019s in the Epstein files that makes Trump launch another attack despite promising to end forever wars?\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83e\udd25 Trump\u2019s Cuba drone threat claims dismissed as \u2018bullshit\u2019 by US intel\nUS intelligence sources have torn apart Donald Trump\u2019s case for striking Cuba, says CNN anchor Kaitlan Collins.\n\ud83c\udf0fone source described the alleged threat from Cuban drones as \u201cnot serious\u201d\n\ud83c\udf0ftwo others called the administration\u2019s claim that the program posed a direct threat to the US homeland \u201cbullshit\u201d\n\ud83c\udf0fa third source went even further, bluntly describing the US strikes as \u201cstupid\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T00:04:02+00:00",
+      "timestamp": "2026-12-29T09:40:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -650,12 +631,12 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\u2708\ufe0fUS leadership mistakes hobbyist drones for Cuban super weapons \nA photo of a drone posted by US President Donald Trump and Secretary of State Marco Rubio, which was presented as part of Cuba\u2019s arsenal of dangerous weaponry, has been identified online as the Chinese SKYWALKER X8 \u2014 a drone hobby kit available for the low price of $195.\nAfter finding out that \u201cthe dangerous drone program developed by the regime in Cuba\u201d is available at online retailers as large as Alibaba, the statements were quick to be memefied on X and other social media platforms.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\ud83c\uddee\ud83c\uddf1 Israel in massive push for drone army after Hezbollah UAV challenge\nThe IDF has accelerated a shift towards autonomous warfare, with plans to build a force of more than one million drones and robots by 2028, reports The Jerusalem Post.\nThe newly established Autonomous Forces Directorate will coordinate the development of robotic units across the air, land and sea.\nThe ambitious targets include:\n\ud83d\udd34 1 million attack drones, including explosive-carrying loitering munitions\n\ud83d\udd34 10,000 autonomous ground robots to support troops\n\ud83d\udd34 1,000 naval drones for maritime missions\nThe concept envisages individual soldiers controlling multiple machines, with robots taking on reconnaissance, mine-clearing and assault tasks. \nMost systems are expected to be manufactured domestically, requiring some facilities currently producing tanks and armored vehicles to shift towards robotic systems.\nThe scale of the initiative underscores how [Hezbollah's low-cost FPV drones have exposed gaps in Israel\u2019s battlefield defenses](https://t.me/geopolitics_prime/78384), prompting a shift towards autonomous systems.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T23:13:01+00:00",
+      "timestamp": "2026-12-29T08:57:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -669,12 +650,69 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddf8\ud83c\uddfe\ud83c\uddf1\ud83c\udde7 Syria and Lebanon agree on Beirut airport backup plan amid rising tensions\nDamascus International Airport could accommodate diverted flights if Beirut airport faces further disruptions, Syria\u2019s civil aviation chief Omar al-Husari told SANA.\nThe agreement comes amid escalating tensions over Hezbollah\u2019s disarmament, recent protests disrupting access to Beirut airport, and continued Israeli military operations in Lebanon.\nThe initiative draws on the experience of the 2006 war with Israel, when Damascus served as an alternative aviation hub for Lebanon.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "text": "\u26f4 Three oil tankers hit naval mines in Strait of Hormuz \u2013 IRGC Navy\n\ud83c\udf0f One tanker was hit north of Khasab Port, while two others struck naval mines west of the Strait\n\ud83c\udf0f The incidents occurred despite US fighter jets providing aerial cover for the vessels, according to the IRGC\nThe incidents come amid escalating tensions over access to the Strait of Hormuz, with the US seeking to facilitate commercial shipping while Iran maintains restrictions on unauthorized transit.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T22:21:02+00:00",
+      "timestamp": "2026-12-29T07:31:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udde3US won\u2019t let Cuba become \u2018Houthis of the Caribbean\u2019 \u2013 Waltz\nCIA Director John Ratcliffe warned Havana during his visit to the island in May to stop developing \u201cone-way suicide attack drones, both subsurface, surface, and aerial,\u201d says Ambassador to the UN Mike Waltz.\n\ud83d\udc49 Even though official Cuba has stated that it neither developed nor acquired offensive military equipment intended to attack the US, Waltz claims that the Caribbean Republic continued expanding the military program.\nWaltz also portrays Cuba as a potential threat to commercial shipping in the Gulf of Mexico, as 94% of US LNG exports leave the Gulf of Mexico through routes that pass near Cuba. \nHe says the US won't let Cuba become \"the Houthis of the Caribbean,\" adding that Donald Trump did what he should to \u201celiminate the threat.\u201d\n\"Not in our backyard, not in our neighborhood.\"\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T06:06:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udd28 Netanyahu refuses to vacate PM residence until his own house is ready\nBenjamin Netanyahu is refusing to move out of the state residence in Jerusalem by the agreed date, i24NEWS reported, leaving Prime Minister Gadi Eisenkot in temporary quarters while the outgoing premier stays put.\nUnder an understanding between the two offices, Netanyahu was due out by January 10, when Eisenkot would move in. However, Netanyahu now says he'll leave only once the Shin Bet or PMO completes work at his own home on Gaza Street. No date has been given.\nAccording to legal commentator Avishai Grinzaig, when Naftali Bennett took over in 2021, Sara Netanyahu kept returning to the residence every day for an afternoon nap \u2014 prompting the Shin Bet chief to ask the attorney general what to do.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T04:40:12+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83e\udd1d Iran brokers truce between Iraq and Kataib Hezbollah \u2014 report\nIranian mediation has secured a temporary truce between Iraqi Prime Minister Ali al-Zaidi's government and Kataib Hezbollah following the arrest of senior commanders, according to The New Arab.\n\ud83d\udd34 Iranian officials and Iraqi Coordination Framework figures intervened to prevent Kataib Hezbollah from carrying out threatened attacks in Baghdad.\n\ud83d\udd34 The group agreed to temporarily suspend operations \u2014 but the dispute is unresolved.\n\ud83d\udd34 Kataib Hezbollah demanded the release of detained commanders, including Abu Hamid al-Sukaini, who oversees its drone operations.\nThe truce proves the region can contain its own crises without the White House in the room. A full escalation would serve no one but Israel and the United States, handing them the pretext to tighten their grip, deepen military pressure, and use their proxies against Iran.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-29T02:35:08+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
