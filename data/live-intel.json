@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:47:31.347541+00:00",
+  "generated_at": "2026-12-30T11:42:20.392549+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -192,6 +192,25 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5476\r\nIssue Time: 2026 Dec 30 1023 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5475\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 30 1800 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-30 10:23:13.947",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTTP2\r",
       "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1538\r\nIssue Time: 2026 Dec 30 0241 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 30 0224 UTC\nEstimate Velocity: 944 km/s\nComment:",
       "source": "NOAA Space Weather",
@@ -268,25 +287,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5475\r\nIssue Time: 2026 Dec 29 2148 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2026 Dec 29 2147 UTC\nValid To: 2026 Dec 30 0600 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-29 21:48:49.980",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
       "text": "\u2014 \ud83c\uddf8\ud83c\udde6/\ud83c\uddf8\ud83c\uddfe/\ud83c\uddfe\ud83c\uddea NEW: A high-ranking Syrian military official from the Ministry of Defense has been killed by a Yemeni missile strike, shortly after arriving in Saudi Arabia\nYemeni strikes previously killed the commander of Syria\u2019s Navy.",
@@ -308,12 +308,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Trump was briefed in summer 2025 on Israeli intelligence claiming Iran had supplied Cuba with drones that could threaten U.S. targets, including Mar-a-Lago.\nIt remains unclear whether the Israeli intelligence influenced Trump\u2019s decision to strike Cuba.\nSource: Reuters",
+      "text": "Kremlin:\nThe Kremlin hopes that in France, as in Poland, there will be people who explain to the leadership the consequences of intercepting Russian missiles over Ukraine.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T21:40:29+00:00",
+      "timestamp": "2026-12-30T11:08:14+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -327,12 +327,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Mike Waltz on Cuba:\nLet's remember, in 1962, the same regime begged the Soviet Union for nuclear missiles capable of hitting Washington.\nAnd then it begged again for the Soviets to use those missiles in a first strike on the American city.\nAnd of all people, then-Soviet leader Khrushchev, no friend of the United States, it was him who had to talk this same regime down.\n[READ MORE](https://clashreport.com/world/articles/waltz-defends-cuba-strikes-at-un-as-guterres-urges-both-sides-to-step-back-pu679dmbtj)",
+      "text": "Mike Waltz:\nWe also saw our adversaries using and supporting Cuba as a base of operation, and Trump wasn't going to let that threat grow either.\n[READ MORE](https://clashreport.com/world/articles/waltz-says-u-s-had-zero-indication-cuba-planned-to-use-drones-on-neighbors-y2gsnus7zql)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T17:22:26+00:00",
+      "timestamp": "2026-12-30T06:38:08+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -346,12 +346,50 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Mike Waltz:\nWe have seen over and over again this drone technology proliferating all over the world. And it has one purpose, and it has been denounced by this very council.\nAnd with the right technology and the wrong intentions, in this case, the Iranian-backed terrorist group, the Houthis, has held commercial commerce hostage in a key choke point.\n[READ MORE](https://clashreport.com/world/articles/waltz-defends-cuba-strikes-at-un-as-guterres-urges-both-sides-to-step-back-pu679dmbtj)",
+      "text": "Mike Waltz on Cuba:\nWe have zero indication they were going to use them on Jamaica or the Dominican Republic or the Bahamas or any of their other neighbors.\nThey have a long, long history of attacking the United States through subversive means and elsewhere.\n[READ MORE](https://clashreport.com/world/articles/waltz-says-u-s-had-zero-indication-cuba-planned-to-use-drones-on-neighbors-y2gsnus7zql)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T17:16:51+00:00",
+      "timestamp": "2026-12-30T06:35:22+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Mike Waltz:\nCuba will try to paint itself as a victim, as it always does. \nBut in fact, the real victims are the Cuban people, the dissidents and the other countries, including the United States, that have been attacked through its subversion and support of terrorism over the years.\n[READ MORE](https://clashreport.com/world/articles/waltz-says-u-s-had-zero-indication-cuba-planned-to-use-drones-on-neighbors-y2gsnus7zql)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T06:32:44+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Mike Waltz on Cuba:\nThis regime has been labeled a state sponsor of terrorism by multiple administrations, including the Biden administration, who cited both Chinese and Russian intelligence sites that are currently there.\nThe president did what he is responsible to do and defended the homeland.\n[READ MORE](https://clashreport.com/world/articles/waltz-says-u-s-had-zero-indication-cuba-planned-to-use-drones-on-neighbors-y2gsnus7zql)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T06:31:45+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -380,6 +418,46 @@
         "Our Wars Today"
       ],
       "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8 \u2014 Two U.S. F-16 fighter jets collide on the ground at Tucson International Airport in Arizona.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T08:57:20+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1\ud83c\udde8\ud83c\uddfa\ud83c\uddee\ud83c\uddf7 \u2014 According to Reuters, officials say that Israeli intelligence warned about Cuba's potential use of Iranian drones against the United States.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T08:55:43+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -440,22 +518,23 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddfa \u2014 The U.S. representative to the Security Council: \nPresident Trump fulfilled his duty to protect his country from a growing threat resulting from Cuban missiles.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8 Two American F-16 fighters collided on the ground at Tucson International Airport in Arizona.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T16:19:33+00:00",
+      "timestamp": "2026-12-30T07:41:02+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Alsaa Plus EN",
+        "Mediterranean Man"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -478,51 +557,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf3 Four Indian Army personnel were killed after an avalanche triggered by heavy snowfall buried their forward post in the Machil sector along the Line of Control (LoC) in Kupwara district on Sunday.\nTheir bodies were recovered on Monday following a rescue operation hampered by heavy snowfall and high-altitude conditions.\nThis marks the third avalanche to strike an Indian Army post near the LoC since December 22. Two soldiers were rescued following an avalanche in the Gurez sector on Saturday, while another avalanche in the Nowgam sector on December 22 killed one soldier and injured another.\nJammu and Kashmir has been battered by record snowfall, with at least 16 people reported dead in snow-related incidents since Friday.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T06:16:08+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ufe0f\ud83c\udde8\ud83c\uddfa\ud83c\udde7\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddef\ud83c\uddf2 As of current, there are x2 KC-135Rs, x1 KC-135T, x1 KC-46A and a P-8 Poseidon remaining between the Bahamas, Cuba & the State of Florida.\nOne of the KC-135Rs has made multiple passes and circles around Freeport, while the KC-46A appears to be merging lanes with the P-8, likely to refuel it as it makes multitudes of passes between Jamaica & Cuba.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T01:00:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "CASELS",
-      "text": "New Notice-to-Airmen (NOTAM) issued in the last few hours by the Federal Aviation Administration (FAA) restricting U.S. airlines and operators from conducting overflights of a large area over Eastern Cuba due to \u201csafety-of-flight risks associated with ongoing military activity,\u201d this area includes the airspace over and around the Guantanamo Bay Naval Base. The NOTAM went into effect at 1843 UTC on December 29, 2026 and will remain in effect until at least 1900 UTC on December 30, 2026.",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf7\ud83c\uddf9\ud83c\udded U.S. Treasury Secretary Scott Bessent claims IRGC members were left stranded in Phuket, Thailand, after the Treasury worked with Thai officials to ground their flights. \nBessent accused the IRGC of using civilian airlines to transport weapons, gold and Quds Force personnel.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-30T01:58:53+00:00",
+      "timestamp": "2026-12-30T04:57:21+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -536,12 +577,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Freedom fighters of the Afghanistan Freedom Front (AFF) targeted a Taliban military base at Jalalabad Airport, in Nangarhar province at approximately 6:30 p.m. on Monday December 28, 2026.\nAs a result of the attack, three Taliban terrorists were killed and two other Taliban militiamen were wounded.",
+      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6Ukrainian Foreign Minister Sybiha announced that Ukrainian President Zelenskyy has reached agreements with several allies on Patriot missile deliveries. \n\u201cAnd we actually have some good news on that front. I am confident that President Zelenskyy has reached certain agreements with certain capitals\u2014I cannot say which ones, as during wartime there will never be enough\u2014but we will receive an additional number of missiles for the Patriot systems.\u201d\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T06:54:03+00:00",
+      "timestamp": "2026-12-30T04:55:29+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -555,12 +596,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Iraqi Prime Minister Ali al-Zaidi ordered security services to arrest most of Kataib Hezbollah's Shura Council immediately after the militia claimed responsibility for attacks on Kuwait, an Iraqi source told the pro-Saudi newspaper Asharq Al-Awsat. The members were detained early Saturday during a meeting at a safe house southwest of Baghdad. Under questioning, they admitted to attacking oil tankers in Gulf waters, and their confessions exposed drone attacks in Gulf areas controlled by Iran's IRGC, according to the paper's sources. Kataib Hezbollah is an Iraqi Shia militia directed by the IRGC Quds Force.",
+      "text": "\u26a1\ufe0f\ud83c\uddea\ud83c\uddf8\ud83c\udde8\ud83c\uddfa\ud83c\udde8\ud83c\uddf3 [The Objective](https://theobjective.com/espana/2026-12-29/espana-segundo-proveedor-drones-cuba-trump/): Spain was Cuba\u2019s second-largest supplier of drones in 2025, behind China.\nSpanish drone exports to Cuba increased eightfold in value, from \u20ac32,322 in 2025 to \u20ac258,644 between January and October 2026, with 388 drones exported.\nCuba became Spain\u2019s fourth-largest export destination for this category of drones, behind France, Italy and Portugal. The trade records do not establish whether the drones were linked to the facilities struck by the US.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T06:26:41+00:00",
+      "timestamp": "2026-12-30T04:54:55+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -574,12 +615,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Colombian authorities are comparing Trump's photos of alleged Cuban drones with explosive drones recovered in Colombia. Sources say early checks found some similarities - FOX",
+      "text": "\u26a1\ufe0f\ud83c\uddf1\ud83c\udde7\ud83c\uddf1\ud83c\udde7\ud83c\uddf8\ud83c\uddfe\ud83c\uddee\ud83c\uddf7 [NYT](https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html?utm_source=chatgpt.com)\u2060: Hezbollah has reportedly rebuilt parts of its military infrastructure in Syria following the fall of Bashar al-Assad, acquiring weapons from abandoned Syrian military bases, recruiting former regime personnel and establishing new smuggling networks.\nThe investigation reports that hundreds of former Assad-era security personnel joined the group, while Hezbollah helped former regime loyalists organise an insurgency against Syria\u2019s new government. It also identifies new weapons routes through Iraq and Syria, alongside training facilities in Lebanon\u2019s Bekaa Valley.\nSyrian officials told the newspaper that Hezbollah had established at least 14 underground command centres along the Syrian coast. Hezbollah has denied recruiting Syrians with chemical weapons expertise or training Syrian fighters.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T03:40:12+00:00",
+      "timestamp": "2026-12-30T04:52:29+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -593,12 +634,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Lufthansa, Swiss and Austrian Airlines are staying out of Cuban airspace for at least 24 hours after the US strikes - Reuters",
+      "text": "U.S. Treasury Secretary Scott Bessent:\n\"IRGC members, their families, and collaborators who vacationed in Phuket, Thailand, were left stranded as the U.S. Treasury worked with Thai officials to ground their flights. \nWhile their countrymen suffer from the IRGC\u2019s economic disasters, hundreds tried to escape for an exotic vacation\u2014only to find chaos.\nEvery Iranian traveling outside the Islamic Republic should expect this to happen to them.\nThe IRGC uses civilian airliners as commercial cover to move weapons, gold, and Qods Force personnel.\nUnder Operation Economic Outcast, countries across the globe are cracking down, and the regime can no longer hide behind its people to terrorize the world.\"",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T03:36:31+00:00",
+      "timestamp": "2026-12-30T04:47:09+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -608,6 +649,45 @@
         "CASELS"
       ],
       "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Ukraine's drone forces commander: Starshield speed restrictions weaken operations, but are not a major problem for Kyiv.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T04:45:27+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83e\udd25 Trump was warned of alleged Iranian drone deliveries to Cuba, but US intelligence found no confirmation \u2013 report\nIsraeli intelligence told the Trump administration in the summer 2025 that Iran had supplied Cuba with drones that could potentially be used to attack the US, including Trump\u2019s Mar-a-Lago residence in Florida, Reuters reports.\nHowever, US intelligence agencies have not corroborated the alleged drone deliveries or claims that Iran planned to use them to strike American targets.\nExperts and lawmakers familiar with US intelligence have also questioned the threat, noting that Cuba\u2019s drone technology appears rudimentary and outdated.\nThe Israeli intelligence reportedly helped trigger early discussions within the Trump administration about possible military action against Cuba.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T08:46:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -618,44 +698,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-30T03:15:44+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udd25 Two F-16s collide on Tucson taxiway and burst into flames\nTwo US Air Force F-16 fighter jets collided on the ground at Tucson International Airport, sending a massive plume of black smoke into the sky.\nSouthwest Airlines warned of delays and cancellations and advised customers to avoid the airport until further notice.\nA new-build Block 70/72 F-16 runs roughly $60\u201380 million per airframe and engine \u2014 meaning the two jets represent up to $120\u2013160 million in replacement cost.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T23:11:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcb5 Ukraine resells NATO weapons to insurgents worldwide \u2013 Tucker Carlson\nThe Ukrainian military sold equipment received from NATO members to guerrilla groups in Africa and Mexican drug cartels, American journalist Tucker Carlson said in a podcast.\u00a0\nThe US had made the same mistake before\u2014providing weapons to Taliban fighters in the 1980s, which led to major security destabilization for decades, the American political commentator noted.\n\ud83d\udde3 \u201cAnd it\u2019s happening right now. Nobody cared,\u201d Carlson stressed.\nRussia has repeatedly emphasized that Ukraine has morphed into a major illegal arms market, from which Western military arms shipments are seeping across the world due to corruption and ending up in the hands of various militants and terrorist groups.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-29T20:38:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
