@@ -1,6 +1,82 @@
 {
-  "generated_at": "2026-12-31T14:56:12.893418+00:00",
+  "generated_at": "2026-12-31T21:18:07.757998+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nCoyote Wells, CA, Saturday, January 2, 2027 through Saturday, July 3, 2027 Local\nFacility: ZLA",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/31/2026",
+      "location": "ZLA CA",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nMAYPORT, FL, Friday, January 1, 2027 through Saturday, January 2, 2027 Local\nFacility: ZJX",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/31/2026",
+      "location": "ZJX FL",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nBrownsville, TX, Friday, January 1, 2027 through Saturday, January 1, 2028 Local\nFacility: ZHU",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/31/2026",
+      "location": "ZHU TX",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nBrownsville, TX, Friday, January 1, 2027 through Saturday, January 1, 2028 Local\nFacility: ZHU",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/31/2026",
+      "location": "ZHU TX",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nPasadena, CA, Saturday, January 2, 2027 Local\nFacility: ZLA",
@@ -192,6 +268,44 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: ALTK04\r",
+      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2706\r\nIssue Time: 2026 Dec 31 1807 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 31 1759 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-31 18:07:10.077",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5480\r\nIssue Time: 2026 Dec 31 1651 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5479\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 2359 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-31 16:51:24.240",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: WARK04\r",
       "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5479\r\nIssue Time: 2026 Dec 31 1203 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5478\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 1800 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
@@ -249,42 +363,24 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTTP2\r",
-      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1540\r\nIssue Time: 2026 Dec 30 2125 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 30 2102 UTC\nEstimate Velocity: 1097 km/s\nComment: better observed at PAL station\nCORRECTED",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-30 21:25:01.860",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "text": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way\nThe 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.\nThe mayor of Ukraine's Kharkiv city said a drone attack had killed a 16-year-old boy and injured two other people. Ukrainian military officials said on Thursday evening that three people had been killed and 11 injured since the ceasefire went into effect.",
+      "source": "BBC",
+      "source_type": "osint",
+      "publisher": "BBC World News",
+      "severity": "info",
+      "icon": "\ud83d\udcf0",
+      "timestamp": "2026-12-31T20:15:31+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "BBC World News",
+        "Mediterranean Man"
       ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTTP2\r",
-      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1540\r\nIssue Time: 2026 Dec 30 2116 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 30 2103 UTC\nEstimate Velocity: 2133 km/s\nComment:",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-30 21:16:57.203",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -298,13 +394,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "BBC World News",
-        "Clash Report"
+        "BBC World News"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -346,52 +441,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddf8\ud83c\udde6/\ud83c\uddf8\ud83c\uddfe/\ud83c\uddfe\ud83c\uddea NEW: A high-ranking Syrian military official from the Ministry of Defense has been killed by a Yemeni missile strike, shortly after arriving in Saudi Arabia\nYemeni strikes previously killed the commander of Syria\u2019s Navy.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T17:27:35+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "NEW: UAE-made drones killed an Al Jazeera cameraman and two other civilians at a hotel in Gedaref, Sudan. \nThey carried MODAMER warheads made by EDGE Group\u2019s HALCON.\nSudan\u2019s Foreign Ministry said the launch came from Ethiopia.\n[READ MORE](https://clashreport.com/world/articles/uae-made-drones-kill-al-jazeera-cameraman-and-two-others-in-sudan-hotel-6s07we9bb3r)",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nThey also sent an assassination squad after Yair in Miami. We got him out in time.\nThrough their proxies in Hezbollah, they also launched a drone at our bedroom.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T13:56:47+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "BBC World News",
-        "Clash Report"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "U.S. intelligence does not support Trump\u2019s claim that Cuba is developing missiles capable of striking the United States. \nIndependent experts found no evidence of missile production facilities, while photographs released by the administration showed no missiles, raising further doubts over Trump\u2019s justification for Monday\u2019s strikes.\nSource: Reuters",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T13:48:21+00:00",
+      "timestamp": "2026-12-31T21:14:33+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -405,12 +461,12 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Iran is producing hundreds of Shahed drones a month and rebuilding its factories at underground sites, The Washington Post reports. \n[READ MORE](https://clashreport.com/defense/articles/iran-produces-hundreds-of-suicide-drones-a-month-u-s-intelligence-finds-ixx346an93n)",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nIran has a population of nearly 100 million. It has an enormous territory, the size of Germany, France and several other countries combined.\nWe are a one-bomb country.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T12:45:18+00:00",
+      "timestamp": "2026-12-31T21:11:33+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -418,6 +474,177 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nTrump told me: \"You need to get out of Syrian territory.\"\nDo you know what I told him? I'll say it in English: \"It won't happen.\"",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T21:11:19+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nI told President Trump: You are not responsible for the fate of the Gulf states. \nYou are responsible for the fate of the United States and the free world.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T21:10:14+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nTrump told me that he was very impressed with Syria's al-Sharaa.\nI told him: \"Your impression is completely mistaken.\"",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T21:09:39+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nWhy would Iran develop chemical weapons? Because they realized that they had been crushed, battered and beaten. \nWe hit them so hard that they need a way out of this predicament.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T21:09:33+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nIf President Trump has made the decision to attack Iran, I have no doubt that Israel will join. \nIt may very well be happening, but I cannot tell you because I am not privy to that information.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T21:07:52+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nFor months, I spoke with President Trump and told him that we must deliver a decisive blow to Iran. We prepared a very meticulous plan.\nThe only way to put an end to this once and for all is to overthrow the regime. There is no other way.\nI think I convinced him.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T21:05:10+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "NEW: T\u00fcrkiye's KAAN fighter jet retracted its landing gear and climbed to 15,000 feet during a new test flight today.\nKAAN reached a speed of 295 knots and stayed in the air for 34 minutes.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T20:00:46+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[Reuters: US intelligence found no evidence of Cuban missile development, as Trump said](https://www.pravda.com.ua/news/2026/12/31/8070245/)\nUS intelligence services have not confirmed that Cuba has missiles capable of hitting US territory, contrary to Donald Trump's words. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pravda.com.ua/news/2026/12/31/8070245/)\n\u0406\u0440\u0438\u043d\u0430 \u041a\u0443\u0442\u0454\u043b\u0454\u0432\u0430,\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0428\u0443\u043c\u0456\u043b\u0456\u043d | pravda\u200b.com\u200b.ua \u2022 Dec 31, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T17:08:04+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[U.S. weighs new attacks on Iran; Israel to join UN Children\u2019s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan](https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan)\nTonight at midnight, our year-end offer ends. Tomorrow, Drop Site becomes a fully independent newsroom, owned by no one and funded by you, our readers. This is your last chance to get 25% off a full year, about 20 cents a day.Get 25% off before midnight \u2192Thursday, December 31, 2026 \u2013Cuba: U.S. intelligence undercuts President Donald Trump\u2019s claim that Cuba is developing missiles. Cuban President Miguel D\u00edaz-Canel rejects U.S. claim that Cuban drones threatened the United States. Trump formally notifies Congress of Cuba strikes. Cuba\u2019s government is unlikely to collap... \n[Read More in Full Article](https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan)\nDrop Site News | dropsitenews\u200b.com \u2022 Dec 31, 2026",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T17:05:26+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
       ],
       "verified_source_count": 1
     },
@@ -442,32 +669,32 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history](https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine)\nPresidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine)\nScott Neuman | npr\u200b.org \u2022 Dec 28, 2026",
+      "publisher": "Alsaa Plus EN",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 \u2014 An Iranian ballistic missile launcher and a missile reportedly identified as a Kheibar Shekan were spotted moving through Tehran, escorted by four Islamic Revolutionary Guard Corps (IRGC) vehicles.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-28T19:45:21+00:00",
+      "timestamp": "2026-12-31T17:19:49+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Our Wars Today"
+        "Alsaa Plus EN"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\udde6\ud83c\uddf8\ud83c\udde9 \u2014 A Ukrainian special-operations team reportedly supported Sudan\u2019s Rapid Support Forces (RSF) during the 2025 siege of El Fasher, according to a Wall Street Journal investigation citing RSF members and Ukrainian personnel involved in the operation. \u2014 WSJ.\nAround 300 Ukrainian military intelligence personnel were reportedly deployed to Sudan over more than a year, with then-HUR chief Kyrylo Budanov closely overseeing the mission. They allegedly operated attack drones against vehicles, military equipment and buildings used by pro-government forces.\nUkrainian personnel said they did not participate in the assault on El Fasher or target civilians, but acknowledged that their drone operations helped the RSF capture the city.\nA UN report documented more than 6,000 deaths in and around El Fasher following its fall. The RSF denied responsibility for massacres, while a spokesman said he had no information about cooperation with Ukrainian forces.\nAll Ukrainian personnel have reportedly since withdrawn from Sudan.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\uddf4\ud83c\uddf2 \u2014 Missiles have been launched from Iran\u2019s southern coast toward the Strait of Hormuz.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T08:42:18+00:00",
+      "timestamp": "2026-12-31T15:58:08+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -481,12 +708,12 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf1 Israeli media reports that security personnel discharged their weapons at an individual exhibiting suspicious behavior in the parking lot of Ben Gurion Airport. The police are currently investigating the circumstances surrounding the incident.",
+      "text": "A Special Thanks, of course, goes to all my friends, including my brother, Middle East Spectator, whom I opened my home to to eat my own cooking and shared bread and salt, and to Bourbon, whom I met from Day One in Telegram and somehow tolerated my existence, and all the admins, such as Borja the Frenchman, Y01 The Australian, the Russian Tatar, the Syrian Damascene, the Italian Groucho... Dante... Youp the Dutchman.. Veritas the Pole.. C the American.. Too many to name... all my personal and private friends in all my circles, to those who supported my writing career (500 copies sold!), to those who forgave my nuisances, as numerous as they were.. special thanks goes to foreign communities such as Kichistan and their Russian circle, my foreign partners, only equal in number to how many I know who would kill each other if I put them in the same room.. to other telegram admins, such as CIG, Intel Slava, Openly Biased, TabZ (I beat you too many times in Monopoly to remember), Geopolitics Watch... you all know, my memory is fickle, but not in the ones I adore.\nHappy New Year!",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T14:16:42+00:00",
+      "timestamp": "2026-12-31T20:54:45+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -500,12 +727,51 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "Anyone who is even slightly familiar with the Middle East knows that these claims are illogical. It is clear that they originate from Israel to make it harder for Turkey to obtain F-35 fighter jets, since air superiority is the IDF's only real advantage\u2014nothing more.",
+      "text": "\ud83c\uddf8\ud83c\udde9\ud83c\uddfa\ud83c\udde6 - Misinformation regarding a recent Wall Street Journal article on the Ukrainian presence in Sudan:\n\u2022 Ukrainian forces historically supported the Khartoum government, carrying out military operations against the Rapid Support Forces. This has been widely documented, including by Rerum Novarum.\n\u2022 In mid-2024, [Rerum Novarum documented](https://t.me/rnintel/11676) Ukraine's frustration in Sudan following the \"switch.\" Russian military personnel withdrew from supporting the Rapid Support Forces and began holding talks with Khartoum over a possible naval base in Port Sudan. The deal has yet to materialize.\nIn early July 2024, Kyrylo Budanov stated it had become \"difficult to combat Russia\" in Sudan.\n\u2022 Wagner's withdrawal and Russia's slow introduction of the Africa Corps created a power vacuum that was largely filled by the UAE, although other countries, such as Turkey and Qatar, took a share of their own.\nThis has also been [documented by Rerum Novarum](https://t.me/rnintel/47457). The most obvious example is the UAE's power grab in the Central African Republic.\n\u2022 In early 2025, the Rapid Support Forces launched several failed attempts to capture the besieged city of al-Fashir, western Sudan.\n\u2022 In mid-2025, the Rapid Support Forces began using fiber-optic one-way drones. It is here that Ukrainian special forces, likely under Budanov's command, assisted in the [capture of al-Fashir](https://t.me/rnintel/46713).\nThe Ukrainian personnel likely trained the Rapid Support Forces in using fiber-optic FPVs, and quite possibly took part in forward operations to capture al-Fashir (mainly drone strikes on the city). \n\u2022 Military sources on either side in Sudan have not mentioned Ukrainian forces being present in the country since.\n\u2022 It is not known why Kyiv would flip sides and help the Rapid Support Forces for 10-12\u00a0 months in 2025. Did they receive, or do they expect, something in return from Abu Dhabi? Possibly.\n\u2022 Ironically, Rerum Novarum in mid-2025 reported that Rapid Support Forces claimed to have found Ukrainian and Azerbaijani weapons in mid-2025, used by the Sudanese Armed Forces. Weapon shipments to Khartoum were real, in particularly via [Ahmed Abdalla](https://t.me/rnintel/42181), a Sudanese-Ukrainian dual citizen.\n\u2022 Ukraine left Sudan entirely following the fall of al-Fashir in October 2025.\nTherefore, Ukraine is not arming the Rapid Support Forces. Its support lasted the year of 2025. Kyiv is not present in Sudan, nor anywhere else in the Horn of Africa. Libya and the western Sahel? Now that's a different story entirely.\n\u26a1\ufe0f\ud83c\uddf8\ud83c\udde9\ud83c\uddfa\ud83c\udde6[Visegrad wannabe slop channels](https://t.me/rnintel) are attempting to whitewash the material support that Ukraine has provided the RSF in their massacres of civilians in Sudan.\nA gentle reminder that an estimated 60,000 people were killed in al-Fashir. A massacre so big, it appeared on satellite images.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T12:54:57+00:00",
+      "timestamp": "2026-12-31T20:14:30+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "BBC World News",
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1\ud83c\udde8\ud83c\uddfa Trump Tells NBC News He Was Briefed by Israeli Intelligence That Cuban Drones Could Target His Mar-A-Lago Estate.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T20:10:12+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Mediterranean Man"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Mediterranean Man",
+      "text": "\ud83c\udf89\ud83d\ude33 China used 10,000 drones to celebrate the New Year in the city of Chongqing.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T18:54:57+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -557,6 +823,101 @@
     {
       "title": "Telegram",
       "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfe\ud83c\uddea\u2694\ufe0f Houthis begin deploying naval mines in the Red Sea amid Saudi escalation - report\nYemen\u2019s Houthis have begun deploying drifting naval mines in the southern Red Sea following a series of Saudi-led coalition operations against Houthi-controlled ports and vessels, Reuters reports.\nAccording to the Saudi-led coalition, naval forces have detected and removed at least 26 mines allegedly deployed by the Houthis along international shipping routes.\nThe escalation follows Saudi-led coalition strikes on Yemen\u2019s Ras Isa port, a major entry point for fuel imports into Houthi-controlled territories. The coalition has also stepped up maritime restrictions, accusing several vessels of smuggling supplies to the Houthis and bypassing the UN Verification and Inspection Mechanism.\nAt the beginning of the US-Israeli war on Iran, Tehran employed a similar maritime blockade strategy in the Strait of Hormuz in response to US and Israeli attacks.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T18:32:03+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddfa Cuban factory struck by US was manufacturing kitchen appliances, footage reveals\nAccording to footage released by Cuban TV, four production units were damaged in the US strike on December 28, which affected the making and assembly of gas cookers, ovens, charcoal cookers, and metal doors.\nCompany representatives say rubble is being cleared and damage is being assessed, with more than 60 people affected by the attack.\nPresident Donald Trump said the site was developing drones and missiles that posed a threat to the United States.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T17:51:03+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf1 Israel puts Iron Dome back to the test as fears of renewed war with Iran mount\nThe Israel Missile Defense Organization, together with Rafael Advanced Defense Systems, conducted another round of Iron Dome trials incorporating lessons learned during the war, Israel\u2019s Defense Ministry announced.\nThe tests simulated existing and emerging threats, including rockets, cruise missiles, and drones, and evaluated new technologies intended to improve the system\u2019s effectiveness.\nThe announcement comes as Israeli security forces remain on high alert following reports that the US is considering a new round of major strikes against Iran.\nDespite Israeli claims that [Iron Dome](https://t.me/geopolitics_prime/71509) intercepted thousands of aerial threats during the war, Iranian missiles repeatedly breached the country\u2019s multilayered air defenses, including near the Dimona nuclear facility in March.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T17:10:46+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udc41 Handala hackers claim long-term breach of Israeli security cameras\nThe Iran-linked hacking group Handala claims it has had access to surveillance cameras belonging to Israel's internal security service, Shin Bet (Shabak), for years, allowing it to monitor activity at the Hatzerim airbase, including F-16 fighter jets.\nThe group also released images allegedly obtained through its surveillance activities, claiming access to private information about Israeli military pilots.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T15:48:03+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2694\ufe0f Houthis ramp up strikes into Saudi Arabia\nFour military operations were carried out in response to [Saudi airstrikes ](https://t.me/geopolitics_prime/79684)targeting Yemen\u2019s ports, factories, and oil tankers, Yahya Saree, military spokesman for Yemen\u2019s Ansarallah movement, said.\nAccording to Saree, the strikes targeted:\n\u27a1\ufe0f A power station in Riyadh\n\u27a1\ufe0f The port of Jeddah, causing damage\n\u27a1\ufe0f Jizan\u2019s economic port and an oil tanker, causing fires and damage\n\u27a1\ufe0f Abha International Airport, disrupting air traffic\nMeanwhile, Yemen\u2019s Health Ministry accused Saudi Arabia of carrying out a deadly airstrike in Al Dhale province, while Ansarallah pledged to continue its operations until the kingdom halts its attacks and lifts the blockade of Yemen.\nHostilities between Saudi Arabia and[ the Houthis](https://t.me/geopolitics_prime/79951) resumed in July 2026 after four years of relative calm. The Saudi-led blockade, however, dates back to 2015, when restrictions officially aimed at preventing arms shipments to the Houthis also curtailed deliveries of food, fuel, and humanitarian aid to Yemen.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T15:07:03+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
       "text": "\ud83c\uddfa\ud83c\uddf8 US risks deepening the global energy crisis as Gulf states struggle to bypass Hormuz\nThe alternative oil export routes Gulf states increasingly rely on to circumvent the blockade of the Strait of Hormuz could find themselves in the crosshairs of a renewed regional conflict as the US weighs further military action against Iran.\nShipments from three major alternative export terminals averaged approximately 5.5 million barrels per day between March and November 2026, according to the US Energy Information Administration:\n\u27a1\ufe0f Saudi Arabia \u2013 Yanbu: 3.6 million barrels per day on average between March and November, transported through the East-West Pipeline.\n\u27a1\ufe0f UAE \u2013 Fujairah: 1.7 million barrels per day through the Abu Dhabi Crude Oil Pipeline over the same period.\n\u27a1\ufe0f Iraq \u2013 Ceyhan, Turkey: 210,000 barrels per day on average, following the resumption of pipeline exports in November.\nThe vulnerability of these routes is already evident: Saudi Arabia\u2019s East-West Pipeline was temporarily shut down in September, while the UAE\u2019s Fujairah export hub has also faced security threats.\nFears of further escalation are already driving up oil prices. Brent crude surged approximately 6% on Thursday to $89.46 per barrel following reports that US President Donald Trump was considering a new round of strikes on Iran.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
@@ -582,25 +943,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2026-12-31T13:05:31+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udde8\ud83c\uddfa\ud83c\uddfa\ud83c\uddf8 CIA assessment finds Cuban drones unable to reach US mainland \u2013 report\nA recent intelligence assessment found that Havana had been developing drones primarily to defend against a potential US invasion, not to launch offensive attacks on American territory, CNN reports, citing three sources familiar with the findings.\nThis directly contradicts Trump\u2019s claim that Cuba\u2019s drone program posed a threat to the US homeland.\nOther key findings:\n\ud83c\udf0f Havana had not yet developed long-range drone capabilities\n\ud83c\udf0f Some Cuban officials reportedly opposed developing long-range weapons, fearing they would give Washington another pretext to attack\nDespite the intelligence findings, the Trump administration carried out strikes on Cuban drone facilities, claiming they had eliminated a looming threat to the US homeland.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T06:56:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
