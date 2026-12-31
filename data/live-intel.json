@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-30T18:45:13.741627+00:00",
+  "generated_at": "2026-12-31T00:11:07.779782+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nLibby AAF, AZ, Sunday, January 3, 2027 through Monday, January 4, 2027 Local\nFacility: ZAB",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "12/30/2026",
+      "location": "ZAB AZ",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nSan Francisco, CA, Thursday, December 31, 2026 Local\nFacility: ZOA",
@@ -211,6 +230,82 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5478\r\nIssue Time: 2026 Dec 30 2222 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5477\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 0600 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-30 22:22:55.750",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTTP2\r",
+      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1540\r\nIssue Time: 2026 Dec 30 2125 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 30 2102 UTC\nEstimate Velocity: 1097 km/s\nComment: better observed at PAL station\nCORRECTED",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-30 21:25:01.860",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTTP2\r",
+      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1540\r\nIssue Time: 2026 Dec 30 2116 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 30 2103 UTC\nEstimate Velocity: 2133 km/s\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-30 21:16:57.203",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WATA20\r",
+      "text": "Space Weather Message Code: WATA20\r\nSerial Number: 1149\r\nIssue Time: 2026 Dec 30 1952 UTC\r\n\r\nWATCH: Geomagnetic Storm Category G1 Predicted \nHighest Storm Level Predicted by Day:\nDec 31: G1 (Minor) Jan 01: G1 (Minor) Jan 02: None (Below G1) \nTHIS SUPERSEDES ANY/ALL PRIOR WATCHES IN EFFECT\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2026-12-30 19:52:12.017",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: ALTK04\r",
       "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2705\r\nIssue Time: 2026 Dec 30 1802 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 30 1759 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
@@ -230,78 +325,40 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3796\r\nIssue Time: 2026 Dec 30 1701 UTC\r\n\r\nALERT: Electron 2MeV Integral Flux exceeded 1,000pfu \nThreshold Reached: 2026 Dec 30 1700 UTC\nStation: GOES-19\nComment:",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf1/\ud83c\uddf8\ud83c\uddfe/\ud83c\uddee\ud83c\uddf7 NEW: Zionist fighter jets are seen conducting maneuvers in southern Syria, likely an exercise\nAll day, there has been a small frenzy in Israeli media about the possibility of a joint U.S.-Israeli attack on Iran.",
+      "source": "Telegram",
+      "source_type": "telegram",
       "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-30 17:01:16.260",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T19:55:42+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "Middle East Spectator"
       ],
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5477\r\nIssue Time: 2026 Dec 30 1700 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5476\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 30 2359 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\ud83c\udde8\ud83c\uddfa\u26a1\ufe0f \u2014 Sources familiar with the matter tell CNN that recent intelligence assessments indicate that the Cuban government believes it can outlast the American economic and military campaign, with one former Trump administration official saying that Cuban officials have seen the Iranian government staying intact following Operation Epic Fury, Operation Economic Outcast, and the U.S. blockade, and believe Cuba can do the same.",
+      "source": "Telegram",
+      "source_type": "telegram",
       "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-30 17:00:01.227",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T19:23:19+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: ALTTP2\r",
-      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1539\r\nIssue Time: 2026 Dec 30 1354 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Dec 30 1309 UTC\nEstimate Velocity: 285 km/s\nComment:",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-30 13:54:45.597",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5476\r\nIssue Time: 2026 Dec 30 1023 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5475\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 30 1800 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-30 10:23:13.947",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
+        "Middle East Spectator"
       ],
       "verified_source_count": 1
     },
@@ -327,7 +384,7 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nThis is the nation-state of the Jewish people, and only Jews have the automatic right to enter its territory.",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nThis is the nation-state of the Jewish people, and only Jews have the automatic right to enter its territory.\n[READ MORE](https://clashreport.com/world/articles/netanyahu-says-calling-jewish-majority-racism-means-zionism-is-racism-rh1abj0romj)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -346,7 +403,7 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nThis state, in its national character, belongs to the Jewish people and to the Jewish people alone.\nThe Jewish people do not have 22 Arab states. There are many more Muslim states.",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nThis state, in its national character, belongs to the Jewish people and to the Jewish people alone.\nThe Jewish people do not have 22 Arab states. There are many more Muslim states.\n[READ MORE](https://clashreport.com/world/articles/netanyahu-says-calling-jewish-majority-racism-means-zionism-is-racism-rh1abj0romj)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -365,7 +422,7 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nZionism is based on a Jewish majority in the Land of Israel and in the State of Israel. \nIf you say that a Jewish majority is racism, you are essentially saying that Zionism is racism.",
+      "text": "Israeli opposition figure Benjamin Netanyahu:\nZionism is based on a Jewish majority in the Land of Israel and in the State of Israel. \nIf you say that a Jewish majority is racism, you are essentially saying that Zionism is racism.\n[READ MORE](https://clashreport.com/world/articles/netanyahu-says-calling-jewish-majority-racism-means-zionism-is-racism-rh1abj0romj)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
@@ -383,39 +440,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Ted Cruz on claims that Cuba's drones pose no threat to the U.S.:\nIt's kind of odd that they had to go and find this guy from Oslo to talk about weapons.\nLast I checked, the United States, we know something about weapons, too. And it's not like the Norwegian mighty military is who you think about as the drone experts of the world.\nBut they found someone to say what The New York Times wanted them to say. They went looking for a quote.",
+      "publisher": "Our Wars Today",
+      "text": "\ud83c\uddee\ud83c\uddf1 \ud83c\uddfa\ud83c\uddf8 \ud83c\udde8\ud83c\uddfa \ud83c\uddee\ud83c\uddf7 #Israel Warned #Trump Of #Cuba Acquisition Of Drones From #Iran Purportedly, Suggested Mar-a-Lago Was Possible Target, Unconfirmed By #UnitedStates Intelligence, #Netanyahu's Office Denies Discussion: \nhttps://www.i24news.tv/en/news/international/artc-israeli-intelligence-warned-trump-of-iranian-drones-in-cuba-mar-a-lago-a-possible-target-report\nMore Coverage: T.me/ourwarstoday \n---\n24/7 LIVE News RSS feed: t.me/ournewsfeedtoday\n---\nFootage: t.me/ourwars\n---\nSupport OWT: https://ko-fi.com/ourwarstoday",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-30T16:29:24+00:00",
+      "timestamp": "2026-12-30T22:01:54+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Ted Cruz on Cuba:\nPresident Trump actually didn't say there was an imminent threat. \nHe didn't say that there is an attack that we have intelligence on that we were acting to prevent.\nWhat he said is they're building drones with the capacity to do enormous damage.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-30T16:15:13+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
+        "Our Wars Today"
       ],
       "verified_source_count": 1
     },
@@ -441,6 +479,25 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
+      "text": "\ud83d\udea8 At least 12 people were killed in a Saudi-led airstrike in Yemen\u2019s southwestern Dhale province, Anis al-Asbahi, a spokesperson for the Houthi-run health ministry, said.\nIn a post on X, al-Asbahi said the strike hit a vehicle near Beit al-Sharji on Wednesday morning, killing 12 civilians: eight children, three women and one man. Ten of the victims were members of the same family - a father, a mother and their eight children. The other two were women who were on the road at the time of the strike, he said.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T21:44:56+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Alsaa Plus EN"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
       "text": "\ud83c\uddf9\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8\ud83c\uddf7\ud83c\uddfa The Russian S-400 missile systems have left Turkey and the US Secretary of Defense has been informed of their transfer.\n\u2014 The Turkish Ministry of Defence",
       "source": "Telegram",
       "source_type": "telegram",
@@ -459,32 +516,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ud83c\uddf0\ud83c\uddf7 On 28 December 2026, a ceremony was held at the HJ Shipbuilding & Construction shipyard in Busan (Republic of Korea) to launch four additional PKMR\u2011class missile patrol ships (second series) with a displacement of 230 tons.\nThe ships are equipped with a 130\u2011mm guided missile system, a 76\u2011mm artillery gun, and a remotely controlled weapon station. Compared with the previous series, they feature upgraded electronic warfare systems with increased resistance to electronic jamming.\nThe delivery of the four patrol ships to the Republic of Korea Navy is scheduled for the period from July to October 2027, after which they will undergo trials before being commissioned into the fleet\u2019s combat force.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-30T13:27:59+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddf1\ud83c\udde7\ud83c\uddee\ud83c\uddf1In a statement, Hezbollah condemned the Israeli attack on a bus near Tripoli in northern Lebanon.\nHezbollah strongly condemns the Israeli aggression that targeted a bus in northern Lebanon, specifically near the city of Tripoli, in a new assault on Lebanon\u2019s sovereignty and the dignity of its people. It affirms that this persistent and dangerous aggression, accompanied by the enemy's false and baseless claims regarding the presence of Hezbollah weapons on the bus, comes in the context of an attempt to impose new equations and return Lebanon to the period prior to March 2. It is intended to send a message by fire that it has freedom of movement and targeting throughout all of Lebanon, and that it can impose its will and commit its crimes without any deterrent or accountability\u2014under cover from the Lebanese authorities and by virtue of their framework agreement, upon which the enemy relies to continue its aggression.\n\u200bThe Lebanese authorities bear responsibility for this reality as a result of their insistence on reckless policies, their capitulatory framework agreement, their vindictive and arbitrary performance, and their irresponsible and unjust decisions, which have deprived Lebanon of its cards of strength, given the enemy what it wants, and unleashed its aggression to strike the Lebanese however and wherever it pleases.\n\u200bIn view of all this, has the time not come for the President of the Republic to realize that the Israeli enemy has nullified the framework agreement, and to announce the suspension of its implementation, as he himself previously promised? Or is he waiting for more Israeli killing crimes against the Lebanese people?\n\u200bIn the same context, the continued adoption of the Israeli narrative by certain media mouthpieces, their promotion of fabricated allegations launched by the enemy, and their incitement against their fellow citizens constitute dangerous behavior that cannot be tolerated. It requires urgent accountability from the concerned parties, and serious measures from the judicial authorities, the long-slumbering Ministry of Information, and the relevant bodies, due to the incitement to sedition and the threat it poses to civil peace and national unity, in addition to providing a free service to the enemy in achieving its objectives.",
+      "text": "\u26a1\ud83c\uddf0\ud83c\uddf5 Kim Jong Un reveals that North Korea deployed mobile and underground ICBM systems in three areas during 2026, marking its first public disclosure.\nHe states that two new strategic missile units will reach combat readiness in January 2027, operating alongside these ICBM systems.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-30T18:27:18+00:00",
+      "timestamp": "2026-12-30T21:52:55+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -498,12 +536,12 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddf1\ud83c\udde7\ud83c\uddee\ud83c\uddf1A bus was targeted with 4 drone missiles on the Beddawi Highway towards the port of Tripoli.",
+      "text": "\u26a1\ud83c\uddf1\ud83c\udde7\ud83c\uddee\ud83c\uddf1In a statement, Hezbollah condemned the Israeli attack on a bus near Tripoli in northern Lebanon.\nHezbollah strongly condemns the Israeli aggression that targeted a bus in northern Lebanon, specifically near the city of Tripoli, in a new assault on Lebanon\u2019s sovereignty and the dignity of its people. It affirms that this persistent and dangerous aggression, accompanied by the enemy's false and baseless claims regarding the presence of Hezbollah weapons on the bus, comes in the context of an attempt to impose new equations and return Lebanon to the period prior to March 2. It is intended to send a message by fire that it has freedom of movement and targeting throughout all of Lebanon, and that it can impose its will and commit its crimes without any deterrent or accountability\u2014under cover from the Lebanese authorities and by virtue of their framework agreement, upon which the enemy relies to continue its aggression.\n\u200bThe Lebanese authorities bear responsibility for this reality as a result of their insistence on reckless policies, their capitulatory framework agreement, their vindictive and arbitrary performance, and their irresponsible and unjust decisions, which have deprived Lebanon of its cards of strength, given the enemy what it wants, and unleashed its aggression to strike the Lebanese however and wherever it pleases.\n\u200bIn view of all this, has the time not come for the President of the Republic to realize that the Israeli enemy has nullified the framework agreement, and to announce the suspension of its implementation, as he himself previously promised? Or is he waiting for more Israeli killing crimes against the Lebanese people?\n\u200bIn the same context, the continued adoption of the Israeli narrative by certain media mouthpieces, their promotion of fabricated allegations launched by the enemy, and their incitement against their fellow citizens constitute dangerous behavior that cannot be tolerated. It requires urgent accountability from the concerned parties, and serious measures from the judicial authorities, the long-slumbering Ministry of Information, and the relevant bodies, due to the incitement to sedition and the threat it poses to civil peace and national unity, in addition to providing a free service to the enemy in achieving its objectives.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-30T14:29:23+00:00",
+      "timestamp": "2026-12-30T18:27:18+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -625,6 +663,63 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2721\ufe0f Only Jews can enter Israel automatically \u2014 Netanyahu\n\"This is the nation-state of the Jewish people, and only Jews have the automatic right to enter its territory,\" former Israeli PM Benjamin Netanyahu says.\nA \"river of infiltrators\" attempted to come to Israel and settle there, he adds, while his government prevented this.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-31T00:06:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udc41 Israeli airforce conducts drills over Southern Syria\nThe jets can be seen flying over the country a manner that suggests military exercises.\nSimilar movements were conducted before Israeli army launched operations against Iran, as Israeli forces use neighbouring countries\u2019 airspace on their route to Iran\u2019s territory.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T23:05:09+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf1 Israel\u2019s new prime minister is stuck in a hotel as Netanyahu refuses to move out\nGadi Eisenkot has been unable to move into the official prime minister\u2019s residence in Jerusalem nearly three weeks after taking office, i24NEWS reported.\nHis predecessor, Benjamin Netanyahu, had agreed to vacate the property by January 10 but now insists on staying until security upgrades at his private home are completed. The work has reportedly yet to begin.\nSince his electoral defeat, Netanyahu has encouraged protests against Eisenkot\u2019s government, criticizing its reliance on Arab parties for parliamentary support.\nThe demonstrations have turned violent for three consecutive weekends, with clashes between protesters and police and attacks on Palestinian citizens of Israel.\nEisenkot has pledged to uphold the right to protest while taking a firm stance against violence and incitement.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2026-12-30T20:01:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
