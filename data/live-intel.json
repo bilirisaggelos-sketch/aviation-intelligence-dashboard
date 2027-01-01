@@ -1,6 +1,25 @@
 {
-  "generated_at": "2027-01-01T09:51:47.427219+00:00",
+  "generated_at": "2027-01-01T18:02:03.250078+00:00",
   "events": [
+    {
+      "title": "FAA SECURITY",
+      "text": "FAA SECURITY TFR\nMCGREGOR, TX\nFacility: ZFW",
+      "source": "FAA",
+      "source_type": "official",
+      "publisher": "Federal Aviation Administration",
+      "severity": "critical",
+      "icon": "\ud83d\udea8",
+      "timestamp": "01/01/2027",
+      "location": "ZFW TX",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
     {
       "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nCalexico, CA, Saturday, January 2, 2027 through Saturday, July 3, 2027 Local\nFacility: ZLA",
@@ -136,25 +155,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nLas Vegas, NV, Thursday, December 31, 2026 Local\nFacility: ZLA",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/29/2026",
-      "location": "ZLA NV",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nLansing, MI, Friday, January 1, 2027 Local\nFacility: ZOB",
       "source": "FAA",
       "source_type": "official",
@@ -188,6 +188,25 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5482\r\nIssue Time: 2027 Jan 01 1650 UTC\r\n\r\nWARNING: Geomagnetic K-index of 4 expected \nValid From: 2027 Jan 01 1650 UTC\nValid To: 2027 Jan 01 2359 UTC\nWarning Conditions: Onset\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2027-01-01 16:50:57.897",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -268,25 +287,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5479\r\nIssue Time: 2026 Dec 31 1203 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5478\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 1800 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-31 12:03:44.800",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan\nAl-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
       "source": "BBC",
@@ -304,6 +304,69 @@
         "BBC World News"
       ],
       "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7/\ud83c\uddf8\ud83c\udde6 WATCH: Footage revealed for the first time shows an Iranian drone destroying an American E-3 \u2018Sentry\u2019 AWACS aircraft at Prince Sultan Airbase, Saudi Arabia",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T15:10:25+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Clash Report",
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 4
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf7 NEW: Crowds of mourners flock towards the martyrs cemetery in Kerman, where IRGC Quds Force General Qassem Soleimani is buried\nOn January 3rd, a few hours after midnight, it will be his seven years martyrdom anniversary, after he was cowardly assassinated by the U.S. in a drone strike near Baghdad Airport.\nSoleimani was Iran\u2019s most brilliant general, and played a key part in destroying the ISIS terrorist organization in Iraq and Syria.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T14:04:42+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "WATCH: An Iranian Shahed-136 drone strikes a U.S. E-3 Sentry AWACS at Prince Sultan Air Base in Saudi Arabia in March 2026.\n[READ MORE](https://clashreport.com/defense/articles/archival-footage-shows-iranian-shahed-136-striking-u-s-e-3-awacs-in-saudi-base-jwayshe0y4r)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T15:13:39+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Clash Report",
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 4
     },
     {
       "title": "Telegram",
@@ -365,6 +428,28 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
+      "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddfa\ud83c\uddf8\ud83c\uddf8\ud83c\udde6 \u2014 An Iranian Shahed-136 drone strikes a U.S. E-3 Sentry AWACS at Prince Sultan Air Base in Saudi Arabia in March 2026.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T15:20:05+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Clash Report",
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 4
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Alsaa Plus EN",
       "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddfa\ud83c\uddf8 \u2014 Iranian media: Air defense systems thwart missile attacks targeting several areas in southern Iran.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
@@ -374,12 +459,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Alsaa Plus EN",
+        "CASELS"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -393,12 +479,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Alsaa Plus EN",
+        "CASELS"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -412,48 +499,49 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Alsaa Plus EN",
+        "CASELS"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 \u2014 An Iranian ballistic missile launcher and a missile reportedly identified as a Kheibar Shekan were spotted moving through Tehran, escorted by four Islamic Revolutionary Guard Corps (IRGC) vehicles.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "publisher": "Mediterranean Man",
+      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8\ud83c\uddf8\ud83c\udde6 Recent scenes published for the first time of an Iranian drone targeting an American 3G early warning aircraft in Saudi Arabia.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T17:19:49+00:00",
+      "timestamp": "2027-01-01T15:03:08+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\uddf4\ud83c\uddf2 \u2014 Missiles have been launched from Iran\u2019s southern coast toward the Strait of Hormuz.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "publisher": "Mediterranean Man",
+      "text": "About the Wall Street Journal report that Ukrainian Special Forces supported RSF elements with training and drone technology during their battles in Darfur, especially in the siege of a certain city that led to the mass murder of tens of thousands of civilians.\nI, of course, have no love for such antics. I have Sudanese friends, one I even managed to bring over the border along his family, where their female relatives were abused by these thugs, but the concept itself is not surprising.\nIt was always about what we ascribed value to, first it was bronze and silver and iron and now its gold and the dollar, the RSF have an abundance of these shiny things, and that is why they worked with the Russians (until Prigozhin and Utkin went skydiving and the Russians switched), and now the Emiratis (the Jewelry shops in Dubai have to get their gold from somewhere), and petty separatists and African statesmen from Kenya or Ethiopia who want to buy another G-Wagon.\nI am not obviously justifying the Ukrainians here, strategically they have lost a PR battle, still aided a criminal group that will *still* work with the Russians (and still do, the RSF maintain connections with certain corporations working in Central Africa), and the Emirati government knows no God but the New York Stock Exchange, I do not know if what deals they made for their gold or with the Emiratis, if any, is going to be worth it.\nWhat was the use? I have no idea, I doubt they themselves know.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T15:58:08+00:00",
+      "timestamp": "2027-01-01T10:11:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN"
+        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
@@ -488,10 +576,90 @@
       "location": "Global",
       "lat": null,
       "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "CASELS"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf1\ud83d\udcf9 Israel targets residential areas in southern Lebanon with explosive-laden drones\n Israeli forces detonated six one-way attack drones in Qabrikha and three others along the Shoukine\u2013Mayfadoun road, Al Mayadeen reports.\nThe attacks targeted a residential building, while Israeli artillery shelled several border towns and drones flew over Beirut\u2019s southern suburbs.\nSince March 2, 2026, Israeli attacks have left thousands dead or injured and displaced approximately 1.5 million Lebanese citizens.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T17:25:34+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "CASELS"
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udd0d\ud83d\udcd1 Newly surfaced video captures Iranian strike on US AWACS aircraft\nNearly a year after the Iranian attack on Prince Sultan Air Base in Saudi Arabia, footage has emerged showing an Iranian drone destroying a US Air Force E-3G Sentry on March 27, 2026.\nThe incident marked the first combat loss of an E-3 aircraft in nearly five decades of service since its introduction in March 1977.\nThe loss compounded existing readiness problems for the US Air Force, which had already reduced its E-3 fleet from 31 to 16 aircraft between 2023 and 2024, leaving just 15 following the Iranian strike.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T16:24:01+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "VERIFIED",
+      "verification_confidence": 90,
+      "verified_sources": [
+        "Alsaa Plus EN",
+        "Clash Report",
+        "Geopolitics Prime",
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 4
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\uddee\ud83c\uddf7\ud83c\udde8\ud83c\uddfa Iran dismisses US allegations of supplying offensive weapons to Cuba\n\ud83d\udd0a\u201cThey have claimed that the Cubans received drones and what they call offensive weapons from Iran. This is absolutely a lie,\u201d Iranian Foreign Ministry spokesman Esmaeil Baqaei said.\nThe US cited the alleged Iranian military involvement to justify its strikes on Havana, with the White House claiming Cuba had become a base for hostile activities against the United States.\nReuters previously reported that Donald Trump had received Israeli intelligence suggesting Iran had supplied Cuba with attack drones. However, former Israeli Prime Minister Benjamin Netanyahu\u2019s office also denied that he had discussed threats from Cuba with Trump, dismissing the report as \u201ccompletely fake news.\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T14:18:58+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcacIDF kills 17 Palestinians on the first day of 2027 - report \nAmong the victims were seven members of the same family, including two children aged just four and 15, who were killed when an Israeli strike hit their home in Gaza City\u2019s Al-Tuffah neighborhood, Palestinian media reported.\nGaza\u2019s Health Ministry called it the deadliest day since Israeli PM Gadi Eisenkot took office on December 10, 2026.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T13:21:09+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -504,44 +672,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2027-01-01T08:40:21+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcf9 Several US aerial refuelers land in Tel Aviv\nThe flights were conducted over the last hours and can be tracked via flight trackers, Fox News reporter Trey Yingst writes on X.\nAmerican and Israeli media report the US is mulling launching another war against Iran, in which such refuelers would play a crucial logistical role.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T03:55:13+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udc41 Netanyahu admits he convinced US to attack Iran\n\"For months, I spoke with President Trump and told him that we must deliver a decisive blow to Iran. We prepared a very meticulous plan\u2026 I think I convinced him,\" former Israeli PM Benjamin Netanyahu says.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T00:52:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
