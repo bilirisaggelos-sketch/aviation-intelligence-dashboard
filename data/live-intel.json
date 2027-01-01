@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:02:03.250078+00:00",
+  "generated_at": "2027-01-01T23:45:16.130955+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -155,25 +155,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nLansing, MI, Friday, January 1, 2027 Local\nFacility: ZOB",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/29/2026",
-      "location": "ZOB MI",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nSanta Fe, NM, Friday, January 1, 2027 through Friday, January 1, 2027 Local\nFacility: ZAB",
       "source": "FAA",
       "source_type": "official",
@@ -188,6 +169,44 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: WARK04\r",
+      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5483\r\nIssue Time: 2027 Jan 01 2333 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5482\nValid From: 2027 Jan 01 1650 UTC\nNow Valid Until: 2027 Jan 02 1200 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2027-01-01 23:33:56.887",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTK04\r",
+      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2707\r\nIssue Time: 2027 Jan 01 2103 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2027 Jan 01 2058 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2027-01-01 21:03:15.020",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -249,52 +268,14 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTK04\r",
-      "text": "Space Weather Message Code: ALTK04\r\nSerial Number: 2706\r\nIssue Time: 2026 Dec 31 1807 UTC\r\n\r\nALERT: Geomagnetic K-index of 4 \nThreshold Reached: 2026 Dec 31 1759 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nComment: \r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-31 18:07:10.077",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5480\r\nIssue Time: 2026 Dec 31 1651 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5479\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2026 Dec 31 2359 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-31 16:51:24.240",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan\nAl-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "text": "Cuba says drones targeted in US strikes were for 'defensive' use\nThe head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "source": "BBC",
       "source_type": "osint",
       "publisher": "BBC World News",
       "severity": "info",
       "icon": "\ud83d\udcf0",
-      "timestamp": "2026-12-31T10:52:37+00:00",
+      "timestamp": "2027-01-01T18:18:02+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -308,34 +289,50 @@
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7/\ud83c\uddf8\ud83c\udde6 WATCH: Footage revealed for the first time shows an Iranian drone destroying an American E-3 \u2018Sentry\u2019 AWACS aircraft at Prince Sultan Airbase, Saudi Arabia",
+      "text": "The initial wave of U.S.-Israeli missiles over Iraq tonight.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T15:10:25+00:00",
+      "timestamp": "2027-01-01T23:35:13+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "Clash Report",
-        "Geopolitics Prime",
         "Middle East Spectator"
       ],
-      "verified_source_count": 4
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014 \ud83c\uddee\ud83c\uddf7 NEW: Crowds of mourners flock towards the martyrs cemetery in Kerman, where IRGC Quds Force General Qassem Soleimani is buried\nOn January 3rd, a few hours after midnight, it will be his seven years martyrdom anniversary, after he was cowardly assassinated by the U.S. in a drone strike near Baghdad Airport.\nSoleimani was Iran\u2019s most brilliant general, and played a key part in destroying the ISIS terrorist organization in Iraq and Syria.",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7 Missiles descending upon Israel",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T14:04:42+00:00",
+      "timestamp": "2027-01-01T23:29:52+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 President Trump on Truth Social:\n\u2018This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been done long ago by previous Presidents, but none had the courage or will to do so! The longterm and continuous attacks by Iran on America, and other Nations, have been going on for 47 years. Thousands of American Soldiers have been killed during this period of time, not to mention the vast numbers of Soldiers, and others, who have been decimated by Iran\u2019s favorite weapon, the Roadside Bomb (IED). Because of Iran and its leadership, especially General Qasem Soleimani, thousands of people are without legs, arms, and suffered wounds so grave that their lives have been destroyed by the angry, and completely violent, actions of Iran. Most importantly, Iran was weeks away from having a Nuclear Weapon until our Great B-2 Bombers attacked them, in Operation Midnight Hammer, in June 21/22, 2025. Additionally, and very importantly, we terminated Barack Hussein Obama\u2019s JCPOA or, as it is termed by some, The United States Nuclear Surrender to Iran Act.\u201d\nIran\u2019s increasingly brazen conduct in recent months includes \u2014 A vast lethal plotting and assassination campaign targeting the President, his Cabinet, U.S. Lawmakers, their families, and our Military personnel, a rapid development of chemical weapons, including plans to disperse aerosolized fentanyl over large population centers, ever escalating attacks on Global Shipping and World Commerce, including the mining and closure of the Hormuz Strait, in order to create a World Oil and Energy Shortage, a renewed drive for a Nuclear Weapon, planned terrorist attacks utilizing jihadist cells across the West, seeking longer range missiles that can strike Western Capitals, developing attack drones that can be smuggled to terrorists all across the Globe and, most recently, 75,000 Iranian protestors have been killed, with many more being viciously and unjustly imprisoned.\nI urge Congress and the World to review specific Intelligence, which I have recently declassified. In doing so, it will be clear to all that I had an absolute duty to act. The IRGC is the Global Fountainhead of Islamic Terror, and it is their strong desire to kill us all. This \u201ccancer\u201d must be eradicated. It has been a scourge on the World for far too long, starting with the storming of the U.S. Embassy and taking our Diplomats hostage in 1979, the bombing of our Great Marines (killing 241) in 1983, and the bombing of the USS Cole in 2000, killing 17 Americans.\nThese religious fanatics have sown chaos, death, and destruction across the entire Middle East ever since, and are committed to becoming even more dangerous. Most importantly, the World\u2019s largest State Sponsor of Terrorism can NEVER have a Nuclear Weapon. Diplomacy was given a chance, MANY TIMES over. The \u201cSupreme Leader\u201d and IRGC squandered the many attempts at negotiating a fair and equitable agreement, in addition to breaking numerous commitments along the way.\nPLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED! After decades of Iranian murder, terror, and extortion, the long wait is over. Most importantly, IRAN WILL NEVER HAVE A NUCLEAR WEAPON! President DONALD J. TRUMP\u2019",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:22:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -349,24 +346,136 @@
     {
       "title": "Telegram",
       "publisher": "Clash Report",
-      "text": "WATCH: An Iranian Shahed-136 drone strikes a U.S. E-3 Sentry AWACS at Prince Sultan Air Base in Saudi Arabia in March 2026.\n[READ MORE](https://clashreport.com/defense/articles/archival-footage-shows-iranian-shahed-136-striking-u-s-e-3-awacs-in-saudi-base-jwayshe0y4r)",
+      "text": "BREAKING: House Democratic Leader Hakeem Jeffries:\nHouse Democrats will advance binding legislation to end the reckless and costly war of choice in Iran.\nEarly. Next. Week. \nWe will deploy every tool available to stop this endless war that has skyrocketed costs on everyday Americans.\n[READ MORE](https://clashreport.com/world/articles/jeffries-says-house-democrats-will-move-to-end-iran-war-next-week-tscyjbtvi0g)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T15:13:39+00:00",
+      "timestamp": "2027-01-01T23:39:51+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "Clash Report",
-        "Geopolitics Prime",
-        "Middle East Spectator"
+        "Clash Report"
       ],
-      "verified_source_count": 4
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "WATCH: Massive wave of cruise missiles flies over Iraq toward Iran.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:30:55+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "BREAKING: Missile launches from Iran toward Israel.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:25:27+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "BREAKING: IDF:\nThe IDF has identified missiles launched from Iran toward Israeli territory a short while ago.\nDefense systems are operating to intercept the threat.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:23:48+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Airspace over Baghdad International Airport has been closed, an Iraqi security official told Al Jazeera.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:13:50+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "CASELS",
+        "Clash Report"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "\ud83c\uddfa\ud83c\uddf8 \ud83c\uddee\ud83c\uddf1 \ud83c\uddee\ud83c\uddf7 #BREAKING #UnitedStates and #Israel Launch Major Strikes Attacking #Iran, Diplomatic Effort Fails, Economic Pressure Campaign Unsuccessful As War Resumes: \nAxios: The U.S. and Israeli militaries conducted strikes against multiple targets in Iran on Friday, U.S. and Israeli officials said.\nWhy it matters: The resumption of major combat operations comes after months of economic pressure and diplomatic efforts failed to end the war.\nIranian state media reported the strikes took place in Tehran, Qom, Isfahan, Karaj and several other cities.\nThe strikes came after Trump met with his national security team on Friday and less than 48 hours before the new Democratic-controlled Congress is sworn in. Democratic leaders said they will push to end the war with Iran.\nBehind the scenes: A U.S. official said President Trump decided on Thursday evening to resume the fighting.\nBut during internal consultations over the past 24 hours, several of his aides tried to persuade him to change his mind and held out hope he would.\nFlashback: The U.S. and Israel launched the war against Iran in February 2026 with the hope of toppling the regime.\nMajor combat operations lasted for six weeks. In mid-June, the U.S. and Iran reached a ceasefire that quickly collapsed.\nThe two countries have engaged in a combination of skirmishes in the Strait of Hormuz and multiple rounds of direct and indirect negotiations. A U.S. naval blockade has punished the country's economy without causing its leadership to capitulate.\nThe economic pressure on Iran hasn't coerced the regime to make concessions on its nuclear program, either.\nInstead, Iran has increased its demands and threatened a regional war if the U.S. resumed strikes.\nWhat he's saying: Iran's Supreme National Security Council secretary Mohsen Rezaei wrote in a post on X Friday night local time: \"The enemy should know that in the event of any new aggression against Iran, it will face a new level of offensive power and capability from the armed forces of the Islamic Republic of Iran that it has never experienced before. You will bear responsibility for an unprecedented global economic crisis.\"\nVia https://www.axios.com/2027/01/01/us-strikes-iran-major-combat\nMore Coverage: T.me/ourwarstoday \n---\n24/7 LIVE News RSS feed: t.me/ournewsfeedtoday\n---\nFootage: t.me/ourwars\n---\nSupport OWT: https://ko-fi.com/ourwarstoday",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:11:28+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Our Wars Today",
+      "text": "[On the first day of the year, 44 battles took place at the front](https://www.pravda.com.ua/news/2027/01/01/8070400/)\nSince the beginning of January 1, the Russians have used 4,624 kamikaze drones and shelled the positions of the Armed Forces and populated areas 761 times - General Staff - Join Telegrams: t.me/ourwarstoday - Live: t.me/ournewsfeedtoday - Footage: t.me/ourwars - Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pravda.com.ua/news/2027/01/01/8070400/)\n\u0410\u043d\u0430\u0441\u0442\u0430\u0441\u0456\u044f \u041f\u0440\u043e\u0446 | pravda\u200b.com\u200b.ua \u2022 Jan 1, 2027",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T22:57:24+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Our Wars Today"
+      ],
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -428,94 +537,50 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddfa\ud83c\uddf8\ud83c\uddf8\ud83c\udde6 \u2014 An Iranian Shahed-136 drone strikes a U.S. E-3 Sentry AWACS at Prince Sultan Air Base in Saudi Arabia in March 2026.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddee\ud83c\uddf1 \u2014 Missiles launched from Iran toward Tel Aviv.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T15:20:05+00:00",
+      "timestamp": "2027-01-01T23:41:33+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "Clash Report",
-        "Geopolitics Prime",
-        "Middle East Spectator"
+        "Alsaa Plus EN"
       ],
-      "verified_source_count": 4
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddfa\ud83c\uddf8 \u2014 Iranian media: Air defense systems thwart missile attacks targeting several areas in southern Iran.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1\u274c\ud83c\uddee\ud83c\uddf7 \u2014 Missiles launched from Bahrain and Kuwait toward Iran.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T00:03:19+00:00",
+      "timestamp": "2027-01-01T23:05:14+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "CASELS"
+        "Alsaa Plus EN"
       ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\u26a1\ufe0f\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf6 \u2014 USAF fighter jets flying over cities in northern Iraq.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T23:38:07+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "CASELS"
-      ],
-      "verified_source_count": 2
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddfa\ud83c\uddf8\u274c\ud83c\uddee\ud83c\uddf7 \u2014 Heavy explosions near Bandar Abbas Airport in southern Iran.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T23:10:30+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
-      "verified_sources": [
-        "Alsaa Plus EN",
-        "CASELS"
-      ],
-      "verified_source_count": 2
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf7\ud83c\uddfa\ud83c\uddf8\ud83c\uddf8\ud83c\udde6 Recent scenes published for the first time of an Iranian drone targeting an American 3G early warning aircraft in Saudi Arabia.",
+      "text": "\u2014 \ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7 BREAKING: Sirens are now being reported in northern and central Israel, due to impending Iranian missile attacks.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T15:03:08+00:00",
+      "timestamp": "2027-01-01T23:36:06+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -529,12 +594,12 @@
     {
       "title": "Telegram",
       "publisher": "Mediterranean Man",
-      "text": "About the Wall Street Journal report that Ukrainian Special Forces supported RSF elements with training and drone technology during their battles in Darfur, especially in the siege of a certain city that led to the mass murder of tens of thousands of civilians.\nI, of course, have no love for such antics. I have Sudanese friends, one I even managed to bring over the border along his family, where their female relatives were abused by these thugs, but the concept itself is not surprising.\nIt was always about what we ascribed value to, first it was bronze and silver and iron and now its gold and the dollar, the RSF have an abundance of these shiny things, and that is why they worked with the Russians (until Prigozhin and Utkin went skydiving and the Russians switched), and now the Emiratis (the Jewelry shops in Dubai have to get their gold from somewhere), and petty separatists and African statesmen from Kenya or Ethiopia who want to buy another G-Wagon.\nI am not obviously justifying the Ukrainians here, strategically they have lost a PR battle, still aided a criminal group that will *still* work with the Russians (and still do, the RSF maintain connections with certain corporations working in Central Africa), and the Emirati government knows no God but the New York Stock Exchange, I do not know if what deals they made for their gold or with the Emiratis, if any, is going to be worth it.\nWhat was the use? I have no idea, I doubt they themselves know.",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7 Missiles descending upon Israel",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T10:11:23+00:00",
+      "timestamp": "2027-01-01T23:30:44+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -548,12 +613,32 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "For the first time since cross-border rocket fire began in 2001, Israel has gone an entire calendar year without a single rocket fired from Gaza crossing into Israeli territory, according to the Israeli military\u2019s 2026 annual report.",
+      "text": "BREAKING: Airspace at Israel's Ben Gurion Airport has been closed for landings - N12",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T08:53:43+00:00",
+      "timestamp": "2027-01-01T23:09:33+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "CASELS",
+        "Clash Report"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "Picture from west Tehran, where seven strikes were reported toward the Havaniroz (Iranian Army Aviation) area",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:09:25+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -567,22 +652,59 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1 Initial report of a suspected security incident at Ben Gurion Airport. A vehicle reportedly attempted to breach a security barrier and shots were fired. Flights have been suspended.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
+      "text": "BREAKING: Iraq has closed its airspace for 24 hours for security reasons, until 22:57 UTC on January 2",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T00:34:56+00:00",
+      "timestamp": "2027-01-01T23:09:23+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "PARTIALLY VERIFIED",
-      "verification_confidence": 65,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
         "CASELS"
       ],
-      "verified_source_count": 2
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "A missile base in Kermanshah has been reportedly targeted with shock waves being felt as a result.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:05:25+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\ud83d\udea8\ud83c\uddee\ud83c\uddf6NOW: Iraq has closed its airspace to all civilian traffic",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:04:24+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -615,15 +737,12 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "VERIFIED",
-      "verification_confidence": 90,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
       "verified_sources": [
-        "Alsaa Plus EN",
-        "Clash Report",
-        "Geopolitics Prime",
-        "Middle East Spectator"
+        "Geopolitics Prime"
       ],
-      "verified_source_count": 4
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -653,25 +772,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2027-01-01T13:21:09+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\udde8\ud83c\uddf3\ud83d\udd2b China Gives Its Forces a Shared Live View of the Battlefield\nChinese commanders taking part in a joint military exercise could follow the same live picture of the battlefield on their screens. Previously, officers relied on separate displays, leaving them to piece together what was happening on land, at sea and in the air.\nChina\u2019s People\u2019s Liberation Army (PLA) is also cutting the time it takes to update some of its most frequently used training data. A commander told PLA Daily in a December 27 report that updates once made weekly or daily are moving to intervals of hours or even minutes.\nThe two changes tackle a problem that has long complicated joint exercises. Radars, drones and command networks generate vast amounts of information, but the services recorded it in different formats and some of their systems couldn\u2019t communicate. By the time commanders had a complete picture, events on the ground could already have overtaken them.\nA unit of the PLA\u2019s Information Support Force led the effort to get the services to agree on common standards. Under the new rules, units manage their own data and share exercise records through a common database in a format other services can use.\nAn earlier drill gives a sense of what commanders can now see at a glance. In December 2025, PLA Daily described how officers in a single command post could track advancing ground troops and the movements of naval vessels while checking the status of aircraft assigned to provide fire support.\nThat common picture also gives units a way to retrace what went wrong. Staff document problems that surface during a drill and send the relevant units case studies they can use to plan the next exercise.\nMilitary analyst Wang Yunfei told the Global Times that common standards are especially important when troops work alongside drones. If a drone spots a target, its coordinates have to reach the crew of the aircraft assigned to strike it in a format their equipment can read.\nEven accurate coordinates are little use if they reach the aircrew after the target has moved. With a shared record of the exercise, Chinese commanders can look for where the delay occurred, change how the two units work together and test the fix in the next drill.\n us on X](https://x.com/NewRulesGeo?t=6cJ2ZyQr-1f_lBvKPNggKw&s=09)",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T08:40:21+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
