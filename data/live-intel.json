@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:02:04.309900+00:00",
+  "generated_at": "2027-01-01T09:51:47.427219+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -136,25 +136,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nSan Francisco, CA, Thursday, December 31, 2026 Local\nFacility: ZOA",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/30/2026",
-      "location": "ZOA CA",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nLas Vegas, NV, Thursday, December 31, 2026 Local\nFacility: ZLA",
       "source": "FAA",
       "source_type": "official",
@@ -193,63 +174,6 @@
     },
     {
       "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nCaldwell, ID, Thursday, December 31, 2026 Local\nFacility: ZLC",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/27/2026",
-      "location": "ZLC ID",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nSalt Lake City, UT, Thursday, December 31, 2026 through Thursday, December 31, 2026 Local\nFacility: ZLC",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/26/2026",
-      "location": "ZLC UT",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
-      "text": "FAA SECURITY TFR\nNashville, TN, Thursday, December 31, 2026 through Friday, January 1, 2027 Local\nFacility: ZME",
-      "source": "FAA",
-      "source_type": "official",
-      "publisher": "Federal Aviation Administration",
-      "severity": "critical",
-      "icon": "\ud83d\udea8",
-      "timestamp": "12/26/2026",
-      "location": "ZME TN",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "Federal Aviation Administration"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "FAA SECURITY",
       "text": "FAA SECURITY TFR\nSanta Fe, NM, Friday, January 1, 2027 through Friday, January 1, 2027 Local\nFacility: ZAB",
       "source": "FAA",
       "source_type": "official",
@@ -264,6 +188,25 @@
       "verification_confidence": 100,
       "verified_sources": [
         "Federal Aviation Administration"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTEF3\r",
+      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3798\r\nIssue Time: 2027 Jan 01 0501 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3797\nBegin Time: 2026 Dec 30 1700 UTC\nYesterday Maximum 2MeV Flux: 5431 pfu\nMax time: 2026 Dec 31 1610 UTC",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2027-01-01 05:01:35.243",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
       ],
       "verified_source_count": 1
     },
@@ -344,25 +287,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3797\r\nIssue Time: 2026 Dec 31 1200 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3796\nBegin Time: 2026 Dec 30 1700 UTC\nYesterday Maximum 2MeV Flux: 1184 pfu\nMax time: 2026 Dec 30 1850 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-31 12:00:15.473",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "text": "Al Jazeera cameraman killed in drone strike on hotel in Sudan\nAl-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
       "source": "BBC",
@@ -378,82 +302,6 @@
       "verification_confidence": 30,
       "verified_sources": [
         "BBC World News"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Zelensky:\nIn 2026, Ukrainian ballistic missile capability was born. And this is not simply a development project. \nThis is a Ukrainian ballistic missile that is already hitting enemy targets.\nNext year, we will move toward its regular use.\nUkraine is now in the world's club of ballistic missile nations, which includes only 13 countries. We are among them.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T22:32:19+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nThey also sent an assassination squad after Yair in Miami. We got him out in time.\nThrough their proxies in Hezbollah, they also launched a drone at our bedroom.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T21:14:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nIran has a population of nearly 100 million. It has an enormous territory, the size of Germany, France and several other countries combined.\nWe are a one-bomb country.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T21:11:33+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Israeli opposition figure Benjamin Netanyahu:\nTrump told me: \"You need to get out of Syrian territory.\"\nDo you know what I told him? I'll say it in English: \"It won't happen.\"",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T21:11:19+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
       ],
       "verified_source_count": 1
     },
@@ -611,20 +459,20 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u26a1\ud83c\uddee\ud83c\uddf7 Missiles from Iran were launched toward violating ships in the Strait of Hormuz.",
+      "publisher": "CASELS",
+      "text": "For the first time since cross-border rocket fire began in 2001, Israel has gone an entire calendar year without a single rocket fired from Gaza crossing into Israeli territory, according to the Israeli military\u2019s 2026 annual report.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T23:09:53+00:00",
+      "timestamp": "2027-01-01T08:53:43+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "Mediterranean Man"
+        "CASELS"
       ],
       "verified_source_count": 1
     },
@@ -649,39 +497,39 @@
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\ud83c\uddfa\ud83c\udde6\u26a1\ud83c\uddf7\ud83c\uddfa\nSummary of enemy activity during 2026.\nCompared to the previous year, the number of drones used increased by 1.3 times, and the proportion of jet-powered drones among those used exceeds 80%.\nIn total, during 2026, 70,150 drones and 3,526 missiles were used, with an estimated value of $21.7 billion.\nThe enemy used a significant number of ballistic missiles, including establishing production of hypersonic \"Zircon\" missiles, the active use of which began in the second half of the year.\nIn addition, at least 2 hypersonic \"Khinzhal\" missiles were used against the Lviv region on December 30, after a pause in their use since June.\nRussian strategic aviation carried out approximately 400 training flights and 850 flights for redeployment between airfields, as well as 30 combat missions.\nInterestingly, Ukrainian defense forces also managed to destroy 2 Tu-95MS aircraft at the \"Engels-2\" airbase, after which this airfield was almost not used for strategic aviation.\nThe maps show the amount of weapons used, as well as the routes of missiles and long-range aircraft during the year.\nSources: Ukrainian Air Force, Ukrainian Ministry of Defense Intelligence, Ukrainian General Staff, and Strategic Aviation's own analysis.\n\ud83d\ude80 This analysis was compiled and prepared by the channel",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83c\udde8\ud83c\uddf3\ud83d\udd2b China Gives Its Forces a Shared Live View of the Battlefield\nChinese commanders taking part in a joint military exercise could follow the same live picture of the battlefield on their screens. Previously, officers relied on separate displays, leaving them to piece together what was happening on land, at sea and in the air.\nChina\u2019s People\u2019s Liberation Army (PLA) is also cutting the time it takes to update some of its most frequently used training data. A commander told PLA Daily in a December 27 report that updates once made weekly or daily are moving to intervals of hours or even minutes.\nThe two changes tackle a problem that has long complicated joint exercises. Radars, drones and command networks generate vast amounts of information, but the services recorded it in different formats and some of their systems couldn\u2019t communicate. By the time commanders had a complete picture, events on the ground could already have overtaken them.\nA unit of the PLA\u2019s Information Support Force led the effort to get the services to agree on common standards. Under the new rules, units manage their own data and share exercise records through a common database in a format other services can use.\nAn earlier drill gives a sense of what commanders can now see at a glance. In December 2025, PLA Daily described how officers in a single command post could track advancing ground troops and the movements of naval vessels while checking the status of aircraft assigned to provide fire support.\nThat common picture also gives units a way to retrace what went wrong. Staff document problems that surface during a drill and send the relevant units case studies they can use to plan the next exercise.\nMilitary analyst Wang Yunfei told the Global Times that common standards are especially important when troops work alongside drones. If a drone spots a target, its coordinates have to reach the crew of the aircraft assigned to strike it in a format their equipment can read.\nEven accurate coordinates are little use if they reach the aircrew after the target has moved. With a shared record of the exercise, Chinese commanders can look for where the delay occurred, change how the two units work together and test the fix in the next drill.\n us on X](https://x.com/NewRulesGeo?t=6cJ2ZyQr-1f_lBvKPNggKw&s=09)",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T00:29:31+00:00",
+      "timestamp": "2027-01-01T08:40:21+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "CASELS"
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
-      "publisher": "CASELS",
-      "text": "\ud83c\uddf8\ud83c\udde9\ud83c\uddfa\ud83c\udde6 - Misinformation regarding a recent Wall Street Journal article on the Ukrainian presence in Sudan:\n\u2022 Ukrainian forces historically supported the Khartoum government, carrying out military operations against the Rapid Support Forces. This has been widely documented, including by Rerum Novarum.\n\u2022 In mid-2024, [Rerum Novarum documented](https://t.me/rnintel/11676) Ukraine's frustration in Sudan following the \"switch.\" Russian military personnel withdrew from supporting the Rapid Support Forces and began holding talks with Khartoum over a possible naval base in Port Sudan. The deal has yet to materialize.\nIn early July 2024, Kyrylo Budanov stated it had become \"difficult to combat Russia\" in Sudan.\n\u2022 Wagner's withdrawal and Russia's slow introduction of the Africa Corps created a power vacuum that was largely filled by the UAE, although other countries, such as Turkey and Qatar, took a share of their own.\nThis has also been [documented by Rerum Novarum](https://t.me/rnintel/47457). The most obvious example is the UAE's power grab in the Central African Republic.\n\u2022 In early 2025, the Rapid Support Forces launched several failed attempts to capture the besieged city of al-Fashir, western Sudan.\n\u2022 In mid-2025, the Rapid Support Forces began using fiber-optic one-way drones. It is here that Ukrainian special forces, likely under Budanov's command, assisted in the [capture of al-Fashir](https://t.me/rnintel/46713).\nThe Ukrainian personnel likely trained the Rapid Support Forces in using fiber-optic FPVs, and quite possibly took part in forward operations to capture al-Fashir (mainly drone strikes on the city). \n\u2022 Military sources on either side in Sudan have not mentioned Ukrainian forces being present in the country since.\n\u2022 It is not known why Kyiv would flip sides and help the Rapid Support Forces for 10-12 months in 2025. Did they receive, or do they expect, something in return from Abu Dhabi? Possibly.\n\u2022 Ironically, Rerum Novarum in mid-2025 reported that Rapid Support Forces claimed to have found Ukrainian and Azerbaijani weapons in mid-2025, used by the Sudanese Armed Forces. Weapon shipments to Khartoum were real, in particularly via [Ahmed Abdalla](https://t.me/rnintel/42181), a Sudanese-Ukrainian dual citizen.\n\u2022 Ukraine left Sudan entirely following the fall of al-Fashir in October 2025.\nTherefore, Ukraine is not arming the Rapid Support Forces. Its support lasted the year of 2025. Kyiv is not present in Sudan, nor anywhere else in the Horn of Africa. Libya and the western Sahel? Now that's a different story entirely.",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcf9 Several US aerial refuelers land in Tel Aviv\nThe flights were conducted over the last hours and can be tracked via flight trackers, Fox News reporter Trey Yingst writes on X.\nAmerican and Israeli media report the US is mulling launching another war against Iran, in which such refuelers would play a crucial logistical role.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T00:28:58+00:00",
+      "timestamp": "2027-01-01T03:55:13+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "UNVERIFIED",
       "verification_confidence": 30,
       "verified_sources": [
-        "CASELS"
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -694,101 +542,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2027-01-01T00:52:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfe\ud83c\uddea\u2694\ufe0f Houthis begin deploying naval mines in the Red Sea amid Saudi escalation - report\nYemen\u2019s Houthis have begun deploying drifting naval mines in the southern Red Sea following a series of Saudi-led coalition operations against Houthi-controlled ports and vessels, Reuters reports.\nAccording to the Saudi-led coalition, naval forces have detected and removed at least 26 mines allegedly deployed by the Houthis along international shipping routes.\nThe escalation follows Saudi-led coalition strikes on Yemen\u2019s Ras Isa port, a major entry point for fuel imports into Houthi-controlled territories. The coalition has also stepped up maritime restrictions, accusing several vessels of smuggling supplies to the Houthis and bypassing the UN Verification and Inspection Mechanism.\nAt the beginning of the US-Israeli war on Iran, Tehran employed a similar maritime blockade strategy in the Strait of Hormuz in response to US and Israeli attacks.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T18:32:03+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddfa Cuban factory struck by US was manufacturing kitchen appliances, footage reveals\nAccording to footage released by Cuban TV, four production units were damaged in the US strike on December 28, which affected the making and assembly of gas cookers, ovens, charcoal cookers, and metal doors.\nCompany representatives say rubble is being cleared and damage is being assessed, with more than 60 people affected by the attack.\nPresident Donald Trump said the site was developing drones and missiles that posed a threat to the United States.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T17:51:03+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf1 Israel puts Iron Dome back to the test as fears of renewed war with Iran mount\nThe Israel Missile Defense Organization, together with Rafael Advanced Defense Systems, conducted another round of Iron Dome trials incorporating lessons learned during the war, Israel\u2019s Defense Ministry announced.\nThe tests simulated existing and emerging threats, including rockets, cruise missiles, and drones, and evaluated new technologies intended to improve the system\u2019s effectiveness.\nThe announcement comes as Israeli security forces remain on high alert following reports that the US is considering a new round of major strikes against Iran.\nDespite Israeli claims that [Iron Dome](https://t.me/geopolitics_prime/71509) intercepted thousands of aerial threats during the war, Iranian missiles repeatedly breached the country\u2019s multilayered air defenses, including near the Dimona nuclear facility in March.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T17:10:46+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udc41 Handala hackers claim long-term breach of Israeli security cameras\nThe Iran-linked hacking group Handala claims it has had access to surveillance cameras belonging to Israel's internal security service, Shin Bet (Shabak), for years, allowing it to monitor activity at the Hatzerim airbase, including F-16 fighter jets.\nThe group also released images allegedly obtained through its surveillance activities, claiming access to private information about Israeli military pilots.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T15:48:03+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\u2694\ufe0f Houthis ramp up strikes into Saudi Arabia\nFour military operations were carried out in response to [Saudi airstrikes ](https://t.me/geopolitics_prime/79684)targeting Yemen\u2019s ports, factories, and oil tankers, Yahya Saree, military spokesman for Yemen\u2019s Ansarallah movement, said.\nAccording to Saree, the strikes targeted:\n\u27a1\ufe0f A power station in Riyadh\n\u27a1\ufe0f The port of Jeddah, causing damage\n\u27a1\ufe0f Jizan\u2019s economic port and an oil tanker, causing fires and damage\n\u27a1\ufe0f Abha International Airport, disrupting air traffic\nMeanwhile, Yemen\u2019s Health Ministry accused Saudi Arabia of carrying out a deadly airstrike in Al Dhale province, while Ansarallah pledged to continue its operations until the kingdom halts its attacks and lifts the blockade of Yemen.\nHostilities between Saudi Arabia and[ the Houthis](https://t.me/geopolitics_prime/79951) resumed in July 2026 after four years of relative calm. The Saudi-led blockade, however, dates back to 2015, when restrictions officially aimed at preventing arms shipments to the Houthis also curtailed deliveries of food, fuel, and humanitarian aid to Yemen.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T15:07:03+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
