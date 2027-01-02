@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:45:16.130955+00:00",
+  "generated_at": "2027-01-02T03:44:18.029925+00:00",
   "events": [
     {
       "title": "FAA SECURITY",
@@ -173,6 +173,44 @@
       "verified_source_count": 1
     },
     {
+      "title": "Space Weather Message Code: ALTTP2\r",
+      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1542\r\nIssue Time: 2027 Jan 02 0202 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2027 Jan 02 0120 UTC\nEstimate Velocity: 869 km/s\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2027-01-02 02:02:29.270",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Space Weather Message Code: ALTTP2\r",
+      "text": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1541\r\nIssue Time: 2027 Jan 01 2359 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2027 Jan 01 2332 UTC\nEstimate Velocity: 839 km/s\nComment:",
+      "source": "NOAA Space Weather",
+      "source_type": "official",
+      "publisher": "NOAA Space Weather Prediction Center",
+      "severity": "warning",
+      "icon": "\ud83d\udef0\ufe0f",
+      "timestamp": "2027-01-01 23:59:56.810",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "OFFICIAL",
+      "verification_confidence": 100,
+      "verified_sources": [
+        "NOAA Space Weather Prediction Center"
+      ],
+      "verified_source_count": 1
+    },
+    {
       "title": "Space Weather Message Code: WARK04\r",
       "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5483\r\nIssue Time: 2027 Jan 01 2333 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5482\nValid From: 2027 Jan 01 1650 UTC\nNow Valid Until: 2027 Jan 02 1200 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
       "source": "NOAA Space Weather",
@@ -230,44 +268,6 @@
       "verified_source_count": 1
     },
     {
-      "title": "Space Weather Message Code: ALTEF3\r",
-      "text": "Space Weather Message Code: ALTEF3\r\nSerial Number: 3798\r\nIssue Time: 2027 Jan 01 0501 UTC\r\n\r\nCONTINUED ALERT: Electron 2MeV Integral Flux exceeded 1,000pfu\nContinuation of Serial Number: 3797\nBegin Time: 2026 Dec 30 1700 UTC\nYesterday Maximum 2MeV Flux: 5431 pfu\nMax time: 2026 Dec 31 1610 UTC",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2027-01-01 05:01:35.243",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Space Weather Message Code: WARK04\r",
-      "text": "Space Weather Message Code: WARK04\r\nSerial Number: 5481\r\nIssue Time: 2026 Dec 31 2306 UTC\r\n\r\nEXTENDED WARNING: Geomagnetic K-index of 4 expected\nExtension to Serial Number: 5480\nValid From: 2026 Dec 29 2147 UTC\nNow Valid Until: 2027 Jan 01 1200 UTC\nWarning Condition: Persistence\n\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 65 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nAurora - Aurora may be visible at high latitudes such as Canada and Alaska.",
-      "source": "NOAA Space Weather",
-      "source_type": "official",
-      "publisher": "NOAA Space Weather Prediction Center",
-      "severity": "warning",
-      "icon": "\ud83d\udef0\ufe0f",
-      "timestamp": "2026-12-31 23:06:57.070",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "OFFICIAL",
-      "verification_confidence": 100,
-      "verified_sources": [
-        "NOAA Space Weather Prediction Center"
-      ],
-      "verified_source_count": 1
-    },
-    {
       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "text": "Cuba says drones targeted in US strikes were for 'defensive' use\nThe head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
       "source": "BBC",
@@ -289,12 +289,12 @@
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "The initial wave of U.S.-Israeli missiles over Iraq tonight.",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf7/\ud83c\uddee\ud83c\uddf1 Sejjil heavy missiles on their way to strike the Zionist entity\nSeen from Iraq.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:35:13+00:00",
+      "timestamp": "2027-01-02T03:22:07+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -308,12 +308,12 @@
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7 Missiles descending upon Israel",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf7/\ud83c\uddee\ud83c\uddf1 BREAKING: Launches of two-stage heavy \u2018Sejjil\u2019 missiles",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:29:52+00:00",
+      "timestamp": "2027-01-02T03:21:27+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -327,117 +327,79 @@
     {
       "title": "Telegram",
       "publisher": "Middle East Spectator",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf7 President Trump on Truth Social:\n\u2018This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era. This should have been done long ago by previous Presidents, but none had the courage or will to do so! The longterm and continuous attacks by Iran on America, and other Nations, have been going on for 47 years. Thousands of American Soldiers have been killed during this period of time, not to mention the vast numbers of Soldiers, and others, who have been decimated by Iran\u2019s favorite weapon, the Roadside Bomb (IED). Because of Iran and its leadership, especially General Qasem Soleimani, thousands of people are without legs, arms, and suffered wounds so grave that their lives have been destroyed by the angry, and completely violent, actions of Iran. Most importantly, Iran was weeks away from having a Nuclear Weapon until our Great B-2 Bombers attacked them, in Operation Midnight Hammer, in June 21/22, 2025. Additionally, and very importantly, we terminated Barack Hussein Obama\u2019s JCPOA or, as it is termed by some, The United States Nuclear Surrender to Iran Act.\u201d\nIran\u2019s increasingly brazen conduct in recent months includes \u2014 A vast lethal plotting and assassination campaign targeting the President, his Cabinet, U.S. Lawmakers, their families, and our Military personnel, a rapid development of chemical weapons, including plans to disperse aerosolized fentanyl over large population centers, ever escalating attacks on Global Shipping and World Commerce, including the mining and closure of the Hormuz Strait, in order to create a World Oil and Energy Shortage, a renewed drive for a Nuclear Weapon, planned terrorist attacks utilizing jihadist cells across the West, seeking longer range missiles that can strike Western Capitals, developing attack drones that can be smuggled to terrorists all across the Globe and, most recently, 75,000 Iranian protestors have been killed, with many more being viciously and unjustly imprisoned.\nI urge Congress and the World to review specific Intelligence, which I have recently declassified. In doing so, it will be clear to all that I had an absolute duty to act. The IRGC is the Global Fountainhead of Islamic Terror, and it is their strong desire to kill us all. This \u201ccancer\u201d must be eradicated. It has been a scourge on the World for far too long, starting with the storming of the U.S. Embassy and taking our Diplomats hostage in 1979, the bombing of our Great Marines (killing 241) in 1983, and the bombing of the USS Cole in 2000, killing 17 Americans.\nThese religious fanatics have sown chaos, death, and destruction across the entire Middle East ever since, and are committed to becoming even more dangerous. Most importantly, the World\u2019s largest State Sponsor of Terrorism can NEVER have a Nuclear Weapon. Diplomacy was given a chance, MANY TIMES over. The \u201cSupreme Leader\u201d and IRGC squandered the many attempts at negotiating a fair and equitable agreement, in addition to breaking numerous commitments along the way.\nPLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF IRAN, IN ANY WAY, SHAPE, OR FORM, ATTACKS REGIONAL ENERGY, THEIR ENERGY, AND OTHER ELEMENTS OF THE IRANIAN INFASTRUCTURE AND ECONOMY, WILL BE SIMULTANEOUSLY OBLITERATED! After decades of Iranian murder, terror, and extortion, the long wait is over. Most importantly, IRAN WILL NEVER HAVE A NUCLEAR WEAPON! President DONALD J. TRUMP\u2019",
+      "text": "Zero Iranian missile bases were knocked out of operation in this opening round of strikes.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:22:32+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Middle East Spectator"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "BREAKING: House Democratic Leader Hakeem Jeffries:\nHouse Democrats will advance binding legislation to end the reckless and costly war of choice in Iran.\nEarly. Next. Week. \nWe will deploy every tool available to stop this endless war that has skyrocketed costs on everyday Americans.\n[READ MORE](https://clashreport.com/world/articles/jeffries-says-house-democrats-will-move-to-end-iran-war-next-week-tscyjbtvi0g)",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:39:51+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "WATCH: Massive wave of cruise missiles flies over Iraq toward Iran.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:30:55+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "BREAKING: Missile launches from Iran toward Israel.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:25:27+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "BREAKING: IDF:\nThe IDF has identified missiles launched from Iran toward Israeli territory a short while ago.\nDefense systems are operating to intercept the threat.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:23:48+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Clash Report"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Clash Report",
-      "text": "Airspace over Baghdad International Airport has been closed, an Iraqi security official told Al Jazeera.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:13:50+00:00",
+      "timestamp": "2027-01-02T03:19:29+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
       "verification_status": "PARTIALLY VERIFIED",
       "verification_confidence": 65,
       "verified_sources": [
-        "CASELS",
-        "Clash Report"
+        "Middle East Spectator",
+        "Our Wars Today"
       ],
       "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Middle East Spectator",
+      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf7/\ud83c\uddfa\ud83c\uddf8/\ud83c\uddee\ud83c\uddf1 WATCH: The IRGC has released footage of launching missiles and drones as part of wave 2 of \u2018Operation Fath Al-Mubeen\u2019 (Manifest Victory)",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-02T03:07:23+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Middle East Spectator"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "Trump said economic sanctions alone would take too long to defeat Iran, describing himself as \u201cmore of a kinetic person.\u201d\n\u201cDon\u2019t forget, they\u2019re a barter state. ... They don\u2019t need money to the same extent as other places need.\u201d\nSource: NYT",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-02T02:42:12+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Clash Report",
+      "text": "CENTCOM:\nVideo of U.S. Navy destroyers launching Tomahawk Land Attack Missiles during the opening moments of the resumption of Operation Epic Fury.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-02T02:26:37+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Clash Report"
+      ],
+      "verified_source_count": 1
     },
     {
       "title": "Telegram",
@@ -451,12 +413,13 @@
       "location": "Global",
       "lat": null,
       "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
       "verified_sources": [
+        "Middle East Spectator",
         "Our Wars Today"
       ],
-      "verified_source_count": 1
+      "verified_source_count": 2
     },
     {
       "title": "Telegram",
@@ -479,70 +442,13 @@
     },
     {
       "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[Reuters: US intelligence found no evidence of Cuban missile development, as Trump said](https://www.pravda.com.ua/news/2026/12/31/8070245/)\nUS intelligence services have not confirmed that Cuba has missiles capable of hitting US territory, contrary to Donald Trump's words. \u2013 Join Telegrams: t.me/ourwarstoday \u2013 Live: t.me/ournewsfeedtoday \u2013 Footage: t.me/ourwars \u2013 Support OWT: https://ko-fi.com/ourwarstoday \n[Read More in Full Article](https://www.pravda.com.ua/news/2026/12/31/8070245/)\n\u0406\u0440\u0438\u043d\u0430 \u041a\u0443\u0442\u0454\u043b\u0454\u0432\u0430,\u041e\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0428\u0443\u043c\u0456\u043b\u0456\u043d | pravda\u200b.com\u200b.ua \u2022 Dec 31, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T17:08:04+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "[U.S. weighs new attacks on Iran; Israel to join UN Children\u2019s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan](https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan)\nTonight at midnight, our year-end offer ends. Tomorrow, Drop Site becomes a fully independent newsroom, owned by no one and funded by you, our readers. This is your last chance to get 25% off a full year, about 20 cents a day.Get 25% off before midnight \u2192Thursday, December 31, 2026 \u2013Cuba: U.S. intelligence undercuts President Donald Trump\u2019s claim that Cuba is developing missiles. Cuban President Miguel D\u00edaz-Canel rejects U.S. claim that Cuban drones threatened the United States. Trump formally notifies Congress of Cuba strikes. Cuba\u2019s government is unlikely to collap... \n[Read More in Full Article](https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan)\nDrop Site News | dropsitenews\u200b.com \u2022 Dec 31, 2026",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-31T17:05:26+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Our Wars Today",
-      "text": "\ud83c\uddee\ud83c\uddf1 \ud83c\uddfa\ud83c\uddf8 \ud83c\udde8\ud83c\uddfa \ud83c\uddee\ud83c\uddf7 #Israel Warned #Trump Of #Cuba Acquisition Of Drones From #Iran Purportedly, Suggested Mar-a-Lago Was Possible Target, Unconfirmed By #UnitedStates Intelligence, #Netanyahu's Office Denies Discussion: \nhttps://www.i24news.tv/en/news/international/artc-israeli-intelligence-warned-trump-of-iranian-drones-in-cuba-mar-a-lago-a-possible-target-report\nMore Coverage: T.me/ourwarstoday \n---\n24/7 LIVE News RSS feed: t.me/ournewsfeedtoday\n---\nFootage: t.me/ourwars\n---\nSupport OWT: https://ko-fi.com/ourwarstoday",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2026-12-30T22:01:54+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Our Wars Today"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddee\ud83c\uddf1 \u2014 Missiles launched from Iran toward Tel Aviv.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddee\ud83c\uddf1 \u2014 Missile launches from Iran toward Israel.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:41:33+00:00",
+      "timestamp": "2027-01-02T03:19:24+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -556,12 +462,12 @@
     {
       "title": "Telegram",
       "publisher": "Alsaa Plus EN",
-      "text": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1\u274c\ud83c\uddee\ud83c\uddf7 \u2014 Missiles launched from Bahrain and Kuwait toward Iran.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
+      "text": "\ud83c\uddee\ud83c\uddf7\u274c\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1 \u2014 A US/Israeli drone has been shot down over Kermanshah Province, Iran.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook \n\u26aa\ufe0f",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:05:14+00:00",
+      "timestamp": "2027-01-02T02:47:04+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -569,56 +475,37 @@
       "verification_confidence": 30,
       "verified_sources": [
         "Alsaa Plus EN"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u2014 \ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7 BREAKING: Sirens are now being reported in northern and central Israel, due to impending Iranian missile attacks.",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:36:06+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Mediterranean Man",
-      "text": "\u2014\u2757\ufe0f\ud83c\uddee\ud83c\uddf1/\ud83c\uddee\ud83c\uddf7 Missiles descending upon Israel",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:30:44+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Mediterranean Man"
       ],
       "verified_source_count": 1
     },
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "BREAKING: Airspace at Israel's Ben Gurion Airport has been closed for landings - N12",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\uddf5\ud83c\uddf8 Footage shows Iranian missiles in the skies over the West Bank.",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:09:33+00:00",
+      "timestamp": "2027-01-02T03:37:14+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "CASELS",
+      "text": "\u26a1\ufe0f\ud83c\uddf1\ud83c\udde7\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf1 Footage filmed in Lebanon shows missiles from Iran heading toward Israel.",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-02T03:28:35+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -626,19 +513,19 @@
       "verification_confidence": 65,
       "verified_sources": [
         "CASELS",
-        "Clash Report"
+        "Geopolitics Prime"
       ],
       "verified_source_count": 2
     },
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "Picture from west Tehran, where seven strikes were reported toward the Havaniroz (Iranian Army Aviation) area",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf1\ud83c\uddee\ud83c\uddf7CCTV footage of Iranian ballistic missiles being intercepted over Tel Aviv during the most recent wave.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:09:25+00:00",
+      "timestamp": "2027-01-02T03:28:04+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -652,12 +539,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "BREAKING: Iraq has closed its airspace for 24 hours for security reasons, until 22:57 UTC on January 2",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7 Missile launches from Iran are continuing.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:09:23+00:00",
+      "timestamp": "2027-01-02T03:28:01+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -671,12 +558,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "A missile base in Kermanshah has been reportedly targeted with shock waves being felt as a result.",
+      "text": "\u26a1\ufe0f\ud83c\uddee\ud83c\uddf7\ud83c\uddee\ud83c\uddf1 Iranian ballistic missiles were intercepted over Tel Aviv.\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:05:25+00:00",
+      "timestamp": "2027-01-02T03:27:32+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -690,12 +577,12 @@
     {
       "title": "Telegram",
       "publisher": "CASELS",
-      "text": "\ud83d\udea8\ud83c\uddee\ud83c\uddf6NOW: Iraq has closed its airspace to all civilian traffic",
+      "text": "\u26a1\ud83c\uddfa\ud83c\uddf8\ud83c\uddee\ud83c\uddf1\ud83c\uddee\ud83c\uddf7 The US Navy, specifically the USS Paul Ignatius (DDG-117), is likely aiding in Israel's defense against Iranian ballistic threats.\nLaunches of interceptor missiles have been observed from the Mediterranean, likely indicating the ship's use of its SM-3 Exo atmospheric interceptors.\nThe USS Paul Ignatius is an Arleigh Burke-class destroyer and is the only known US Navy ship present in the Mediterranean Sea.\n[\n\ud83d\udca7 Rainbet.com the #1 Non-KYC Crypto Casino & Sportsbook +18",
       "source": "Telegram",
       "source_type": "telegram",
       "severity": "warning",
       "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T23:04:24+00:00",
+      "timestamp": "2027-01-02T03:22:49+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
@@ -703,6 +590,45 @@
       "verification_confidence": 30,
       "verified_sources": [
         "CASELS"
+      ],
+      "verified_source_count": 1
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\ud83d\udcf9 Footage shows massive amount of US, Israeli missiles over Iraq heading towards Iran\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-02T01:08:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "PARTIALLY VERIFIED",
+      "verification_confidence": 65,
+      "verified_sources": [
+        "CASELS",
+        "Geopolitics Prime"
+      ],
+      "verified_source_count": 2
+    },
+    {
+      "title": "Telegram",
+      "publisher": "Geopolitics Prime",
+      "text": "\u2694\ufe0f Retaliatory Iranian strikes against Israel begin\nThe footage shows Iran\u2019s missiles entering Israeli airspace, preliminary reports of impacts.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
+      "source": "Telegram",
+      "source_type": "telegram",
+      "severity": "warning",
+      "icon": "\ud83d\udce2",
+      "timestamp": "2027-01-01T23:49:02+00:00",
+      "location": "Global",
+      "lat": null,
+      "lon": null,
+      "verification_status": "UNVERIFIED",
+      "verification_confidence": 30,
+      "verified_sources": [
+        "Geopolitics Prime"
       ],
       "verified_source_count": 1
     },
@@ -734,44 +660,6 @@
       "severity": "warning",
       "icon": "\ud83d\udce2",
       "timestamp": "2027-01-01T16:24:01+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83c\uddee\ud83c\uddf7\ud83c\udde8\ud83c\uddfa Iran dismisses US allegations of supplying offensive weapons to Cuba\n\ud83d\udd0a\u201cThey have claimed that the Cubans received drones and what they call offensive weapons from Iran. This is absolutely a lie,\u201d Iranian Foreign Ministry spokesman Esmaeil Baqaei said.\nThe US cited the alleged Iranian military involvement to justify its strikes on Havana, with the White House claiming Cuba had become a base for hostile activities against the United States.\nReuters previously reported that Donald Trump had received Israeli intelligence suggesting Iran had supplied Cuba with attack drones. However, former Israeli Prime Minister Benjamin Netanyahu\u2019s office also denied that he had discussed threats from Cuba with Trump, dismissing the report as \u201ccompletely fake news.\u201d\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T14:18:58+00:00",
-      "location": "Global",
-      "lat": null,
-      "lon": null,
-      "verification_status": "UNVERIFIED",
-      "verification_confidence": 30,
-      "verified_sources": [
-        "Geopolitics Prime"
-      ],
-      "verified_source_count": 1
-    },
-    {
-      "title": "Telegram",
-      "publisher": "Geopolitics Prime",
-      "text": "\ud83d\udcacIDF kills 17 Palestinians on the first day of 2027 - report \nAmong the victims were seven members of the same family, including two children aged just four and 15, who were killed when an Israeli strike hit their home in Gaza City\u2019s Al-Tuffah neighborhood, Palestinian media reported.\nGaza\u2019s Health Ministry called it the deadliest day since Israeli PM Gadi Eisenkot took office on December 10, 2026.\n\ud83d\udc4d [Substack](https://geopoliticsprime.substack.com/) | [Chat](https://t.me/+HLrnOk92f31mYzIy) |",
-      "source": "Telegram",
-      "source_type": "telegram",
-      "severity": "warning",
-      "icon": "\ud83d\udce2",
-      "timestamp": "2027-01-01T13:21:09+00:00",
       "location": "Global",
       "lat": null,
       "lon": null,
